@@ -11,6 +11,413 @@
     "source_name": "nature.com"
   },
   {
+    "id": 21835,
+    "title": "Hyundai’s Motional launches fully driverless robotaxi service in Las Vegas",
+    "source_url": "https://www.koreaherald.com/article/10959396",
+    "summary": "Hyundai Motor Group’s autonomous driving joint venture Motional has rolled out a fully driverless robotaxi service in Las Vegas, as the company accelerates its push to close the gap with global rivals like Tesla.\nIt also meets US Federal Motor Vehicle Safety Standards.\nPrior to launch, the vehicle completed extensive autonomous safety validation, including safety testing for its Las Vegas operating area and received an independent evaluation from TUV SUD, a German-based certification company, based on autonomous vehicle safety consortium standards.\nIt also fully complies with Uber’s autonomous safety guidelines.\nMotional is ramping up its autonomous driving push just as Tesla scales up its robotaxi service foothold within the US.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-04T14:05:09+09:00",
+    "slug": "hyundais-motional-launches-fully-driverless-robotaxi-service-in-las-vegas-the-korea-herald",
+    "extraction_method": "newspaper4k",
+    "source_name": "koreaherald.com"
+  },
+  {
+    "id": 21840,
+    "title": "Hyundai-Backed Motional Launches Driverless Robotaxi Service in Las Vegas",
+    "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282925",
+    "summary": "Motional has accumulated more than 1 million miles of autonomous driving in Las Vegas, building experience in the city’s complex traffic conditions.\nUsers can increase their chances of being matched with an autonomous vehicle by selecting the option in the app’s Ride Preferences settings.\nOn-screen information and audio guidance are available in four languages: English, Spanish, French, and Korean.\nThe IONIQ 5 robotaxi combines Hyundai Motor Group’s vehicle manufacturing capabilities with Motional’s autonomous driving software.\nIt uses more than 30 sensors, including LiDAR, radar, and cameras, to monitor its surroundings in 360 degrees.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-04T12:26:16+09:00",
+    "slug": "hyundai-backed-motional-launches-driverless-robotaxi-service-in-las-vegas-businesskorea",
+    "extraction_method": "newspaper4k",
+    "source_name": "businesskorea.co.kr"
+  },
+  {
+    "id": 21844,
+    "title": "Crunchyroll partners with Visteon to bring anime entertainment to connected cars in India",
+    "source_url": "https://www.medianews4u.com/crunchyroll-partners-with-visteon-to-bring-anime-entertainment-to-connected-cars-in-india/",
+    "summary": "Mumbai: Crunchyroll, the anime streaming platform, has partnered with automotive technology company Visteon to bring anime entertainment to connected vehicles in India through Visteon’s AllGo App Store.\nThe Crunchyroll app is now available in vehicles from India’s largest car manufacturer, allowing subscribers to access their favourite anime series and films through in-vehicle infotainment screens.\nThrough Visteon’s AllGo App Store, the company also aims to extend the app’s availability across additional vehicle models and automotive brands as connected-car adoption increases.\nWe’re excited to work with Crunchyroll to bring one of the world’s most recognized anime brands to connected vehicles through the AllGo App Store.”\nIn India, Crunchyroll offers access to more than 1,000 anime titles, including over 160 titles with Hindi, Tamil and Telugu dubs.",
+    "category": "Connected Car",
+    "published_date": "2026-12-04T11:19:59+05:30",
+    "slug": "crunchyroll-partners-with-visteon-to-bring-anime-entertainment-to-connected-cars-in-india",
+    "extraction_method": "newspaper4k",
+    "source_name": "medianews4u.com"
+  },
+  {
+    "id": 21831,
+    "title": "RideFlux Selected as Lead Institution for National Core Project on E2E Autonomous Driving",
+    "source_url": "https://www.mk.co.kr/en/it/12226010",
+    "summary": "Autonomous-driving startup RideFlux will lead a national project worth a total of 38 billion won to develop next-generation end-to-end (E2E) autonomous-driving artificial intelligence and conduct large-scale testing on public roads.\nRideFlux said Dec. 4 it had been selected as the lead research and development institution for “Deep Learning-Based Development of a Next-Generation Autonomous Driving Architecture,” a core autonomous-driving project under the AX Demonstration Valley Development (R&D) program.\nRideFlux will oversee the project, from developing an end-to-end (E2E) autonomous-driving model to installing it in vehicles and conducting public-road tests.\nDuring the selection process, RideFlux received favorable reviews for plans to develop and test a next-generation autonomous-driving model that aligned with the project’s goals.\nE2E autonomous driving uses a single artificial intelligence model to connect sensor inputs with driving decisions and vehicle control.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-04T10:30:24+09:00",
+    "slug": "rideflux-selected-as-lead-institution-for-national-core-project-on-e2e-autonomous-driving",
+    "extraction_method": "newspaper4k",
+    "source_name": "mk.co.kr"
+  },
+  {
+    "id": 21864,
+    "title": "Jaishankar meets Anthropic Global Affairs Chief Tino Cuellar, discusses technology collaborations",
+    "source_url": "https://telecom.economictimes.indiatimes.com/amp/news/policy/jaishankar-meets-anthropic-global-affairs-chief-tino-cuellar-discusses-technology-collaborations/136437842",
+    "summary": "ANI Updated On Dec 4, 2026 at 07:46 AM IST",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-04T07:46:36+05:30",
+    "slug": "jaishankar-meets-anthropic-global-affairs-chief-tino-cuellar-discusses-technology-collaborations-et",
+    "extraction_method": "newspaper4k",
+    "source_name": "telecom.economictimes.indiatimes.com"
+  },
+  {
+    "id": 21862,
+    "title": "Europe calls to beef up cybersecurity against AI, quantum threats",
+    "source_url": "https://telecom.economictimes.indiatimes.com/amp/news/internet/europe-calls-to-beef-up-cybersecurity-against-ai-quantum-threats/136437726",
+    "summary": "Raziye Akkoc with Lucie Lequier in London AFP Updated On Dec 4, 2026 at 07:40 AM IST",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-04T07:40:36+05:30",
+    "slug": "europe-calls-to-beef-up-cybersecurity-against-ai-quantum-threats-et-telecom",
+    "extraction_method": "newspaper4k",
+    "source_name": "telecom.economictimes.indiatimes.com"
+  },
+  {
+    "id": 21866,
+    "title": "Easily Manage and Publish Sensor Data for Smart Cities and More: SensorThings API 2.0 Released",
+    "source_url": "https://idw-online.de/en/news882031",
+    "summary": "Share on: 12/03/2026 11:57 Easily Manage and Publish Sensor Data for Smart Cities and More: SensorThings API 2.0 Released Lena Kaul Presse und Kommunikation Fraunhofer-Institut für Optronik, Systemtechnik und Bildauswertung IOSB Version 2.0 of the OGC SensorThings Application Programming Interface (API) has been released.\nThe standard enables the consistent interconnection of internet of things (IoT) sensors, data and applications and makes them easily accessible via any web browser.\nThe SensorThings API was already based on OData in version 1.0; version 2.0 aligns the API more closely with OData.\nFraunhofer IOSB Combines Standardization and Application Fraunhofer IOSB is involved in both the further development of the standard and its practical implementation.\nWith the FROST server (Fraunhofer Open Source SensorThings API Server), the institute offers an open-source reference implementation of the SensorThings API, in which version 2.0 has already been implemented.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-04T06:32:06",
+    "slug": "easily-manage-and-publish-sensor-data-for-smart-cities-and-more-sensorthings-api-20-released",
+    "extraction_method": "newspaper4k",
+    "source_name": "idw-online.de"
+  },
+  {
+    "id": 21865,
+    "title": "The OT Visibility Gap: Comparing Security Platforms That Go Beyond Passive Network Monitoring",
+    "source_url": "https://www.siliconindia.com/news/general/the-ot-visibility-gap-comparing-security-platforms-that-go-beyond-passive-network-monitoring-nid-243367-cid-1.html",
+    "summary": "Full coverage combines passive network sensors, safe active queries, endpoint or embedded sensors, and wireless spectrum monitoring.\nWhy Passive Monitoring Alone Leaves Gaps Passive network sensors are the safe starting point for OT visibility.\nOTbase OTbase is OT asset inventory software for asset owners and engineering and maintenance teams.\nTenable One OT Exposure Tenable One OT Exposure is Tenable's OT exposure management product, formerly known as Tenable OT Security.\nIt was the only platform with all four native capabilities: passive network sensors, active queries, OT endpoint and embedded sensors, and wireless spectrum monitoring.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-04T06:31:39",
+    "slug": "the-ot-visibility-gap-comparing-security-platforms-that-go-beyond-passive-network-monitoring",
+    "extraction_method": "newspaper4k",
+    "source_name": "siliconindia.com"
+  },
+  {
+    "id": 21860,
+    "title": "ESA ESEC",
+    "source_url": "https://www.esa.int/sv/articles/about-us/directorates/operations/esa-ground-stations/esa-esec",
+    "summary": "Vi använder cookies som är nödvändiga för att du ska kunna komma åt vår webbplats och/eller för att kunna tillhandahålla våra tjänster, möjliggöra för dig att dela vårt webbplatsinnehåll via dina sociala mediekonton och låta oss mäta och förbättra webbplatsens prestanda.\nVi använder cookies som är nödvändiga för att du ska kunna komma åt vår webbplats och/eller för att kunna tillhandahålla våra tjänster, möjliggöra för dig att dela vårt webbplatsinnehåll via dina sociala mediekonton och låta oss mäta och förbättra webbplatsens prestanda.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-04T06:31:26",
+    "slug": "esa-esec-esa",
+    "extraction_method": "newspaper4k",
+    "source_name": "esa.int"
+  },
+  {
+    "id": 21855,
+    "title": "London news: Terminally ill former teacher 'banned from Sainsbury's for life' after",
+    "source_url": "https://newscord.org/watchdog/article/f972d48d-e56f-4713-8991-365f29daf136",
+    "summary": "London news: Terminally ill former teacher 'banned from Sainsbury's for life' after facial recognition blunder We do not republish articles from GB News.\nOur findings are below, each quoting the words it is about.\nRead the full article on the outlet's own site.\nWhat this article reports Monia Indge, 58, a terminally ill former teacher, says she was wrongly flagged by facial recognition as a shoplifter at a Sainsbury's branch in Bromley, south London, and banned from all its stores for life.\nSainsbury's has apologised and offered £150, which Mrs Indge has rejected.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-04T06:31:14",
+    "slug": "london-news-terminally-ill-former-teacher-banned-from-sainsburys-for-life-after-newscord",
+    "extraction_method": "newspaper4k",
+    "source_name": "newscord.org"
+  },
+  {
+    "id": 21848,
+    "title": "Cybersecurity Supply Chain Risk Management (C-SCRM)",
+    "source_url": "https://www.cisa.gov/topics/risk-management/cybersecurity-supply-chain-risk-management-c-scrm",
+    "summary": "Prioritizing C-SCRM to Manage Cybersecurity Exposure Organizations leverage cybersecurity supply chain risk management (C-SCRM) to identify, assess, and mitigate risks introduced through the hardware, software, services, and suppliers that support their operation.\nBy managing supply chain risks throughout the technology lifecycle, organizations make better-informed acquisition decisions, strengthen safeguards, and sustain operations as threats and supplier relationships evolve.\nBy identifying and assessing supply chain risks, sharing timely threat information, and supporting Department of Homeland Security (DHS) participation in the Federal Acquisition Security Council (FASC), CISA helps drive informed, coordinated action.\nAs the FASC’s Information Sharing Agency (ISA), CISA collects and shares critical supply chain risk information to support government-wide decision-making and federal action.\nTo learn more or report supply chain risks, visit CISA’s FASC ISA webpage.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-04T06:31:03",
+    "slug": "cybersecurity-supply-chain-risk-management-c-scrm-cisa-gov",
+    "extraction_method": "newspaper4k",
+    "source_name": "cisa.gov"
+  },
+  {
+    "id": 21827,
+    "title": "AI lorries tested on French motorways as autonomous truck trials expand",
+    "source_url": "https://www.connexionfrance.com/driving/ai-lorries-tested-on-french-motorways-as-autonomous-truck-trials-expand/828487",
+    "summary": "Lorries equipped with artificial intelligence (AI) driving systems are being tested on motorways in eastern and southern France.\nKonboi are working to have the same ‘take-turns’ principle applied to a human and an AI driver.\nAutonomous technology could allow lorries to operate almost around the clock, effectively doing the work of two or three drivers each day, he adds.\nMr Beigui said Konboi would assume responsibility if an accident occurred while its autonomous system was driving, rather than the human driver on board.\nHe believes autonomous driving could improve road safety, increase productivity and make goods transport more efficient.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-04T06:00:00+00:00",
+    "slug": "ai-lorries-tested-on-french-motorways-as-autonomous-truck-trials-expand-connexionfrance",
+    "extraction_method": "newspaper4k",
+    "source_name": "connexionfrance.com"
+  },
+  {
+    "id": 21871,
+    "title": "Italian coffee maker used as Gran Turismo World Series trophies",
+    "source_url": "https://traxion.gg/italian-coffee-maker-used-as-gran-turismo-world-series-trophies/",
+    "summary": "The podium for the Gran Turismo World Series Nations Cup qualifying race, held at the World Finals in Tokyo, will receive a special trophy.\n“The treaty of friendship and Commerce between Italy and Japan happened in 1866, 160 years ago,” explained Gran Turismo Series Producer Kazunori Yamauchi during a press conference inside Tokyo’s Italian embassy.\n“In commemoration of that we are hosting a race in the Gran Turismo World Series that will be representing this.\n“We’re going to have the Ferrari car obviously representing Italy and Fuji representing Japan in that combination.\nThe race will take place on Sunday using the Ferrari 296 GT3 and Fuji Speedway in Gran Turismo 7.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-04T05:00:37+00:00",
+    "slug": "italian-coffee-maker-used-as-gran-turismo-world-series-trophies-traxiongg",
+    "extraction_method": "newspaper4k",
+    "source_name": "traxion.gg"
+  },
+  {
+    "id": 21870,
+    "title": "Piastri pinpoints why Verstappen is so competitive outside Formula 1",
+    "source_url": "https://www.gpblog.com/en/news/piastri-pinpoints-why-verstappen-is-so-competitive-outside-formula-1",
+    "summary": "Oscar Piastri reckons Max Verstappen has more free time than most F1 drivers away from the track, something that works in his favour when it comes to racing in other categories.\nQuite how Verstappen manages to devote so much time to racing outside F1 was one of the topics put to Piastri in Abu Dhabi.\nUnlike Verstappen, who has made no secret of his desire to compete in some of the world's biggest endurance races while still in F1, Piastri is in no rush to try his hand at other categories.\nPhoto: Race Pictures ADVERTISEMENT Piastri not surprised by Verstappen's pace in other categories Would Piastri be interested in doing something similar to Verstappen?\nPiastri is well aware of the testing Verstappen does and also brought up his rival's sim racing activities.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-04T02:30:00+00:00",
+    "slug": "piastri-pinpoints-why-verstappen-is-so-competitive-outside-formula-1-gpblog",
+    "extraction_method": "newspaper4k",
+    "source_name": "gpblog.com"
+  },
+  {
+    "id": 21851,
+    "title": "Children's Face Data: Brazil Opens Sanction Case Over School Facial Recognition in Paraná",
+    "source_url": "https://www.techtimes.com/articles/332238/20261204/childrens-face-data-brazil-opens-sanction-case-over-school-facial-recognition-parana.htm",
+    "summary": "The agency's notice accuses SEED of excessive collection of children's face data and no adequate legal basis, and the technical note behind it found SEED could not prove its security controls.\nBrazil's data protection law (LGPD) bars fines on public bodies, so any penalty would come as a warning, data deletion or a processing ban.\nA face cannot be replaced the way a password can, so retained or leaked face data stays usable for as long as the person lives.\nCan Brazil Fine State Government for Misusing Children's Face Data?\nANPD's treatment of SEED's legal-basis argument will indicate how strictly the agency reads article 11 for children's biometric data.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-04T00:35:44-05:00",
+    "slug": "childrens-face-data-brazil-opens-sanction-case-over-school-facial-recognition-in-paraná-tech-times",
+    "extraction_method": "newspaper4k",
+    "source_name": "techtimes.com"
+  },
+  {
+    "id": 21845,
+    "title": "US lawmakers seek 15-year ban on Chinese cars under new security bill",
+    "source_url": "https://beinsure.com/news/us-lawmakers-seek-15-year-ban-chinese-cars-new-bill/",
+    "summary": "The Connected Vehicle Security Act would prohibit the import, manufacture and sale of Chinese vehicles in the US until at least 2042, with possible five-year extensions.\nThe proposal has attracted support from automotive manufacturers, suppliers and labor organizations concerned about growing competition from Chinese vehicle producers.\nConnected vehicles use software, cameras, communications equipment and data systems to support navigation, driver assistance, vehicle diagnostics and other functions.\nThe potential trade-off is particularly significant as Chinese manufacturers continue developing new battery technologies, software systems and more affordable vehicle platforms.\nAutomotive industry groups have expressed support for the proposal, arguing that restrictions on Chinese connected vehicles would address security concerns and protect US automotive manufacturing.",
+    "category": "Connected Car",
+    "published_date": "2026-12-04T00:20:28+00:00",
+    "slug": "us-lawmakers-seek-15-year-ban-on-chinese-cars-under-new-security-bill-beinsure",
+    "extraction_method": "newspaper4k",
+    "source_name": "beinsure.com"
+  },
+  {
+    "id": 21836,
+    "title": "Motional’s IONIQ 5 Robotaxi Goes Fully Driverless in Las Vegas",
+    "source_url": "https://www.hyundaimotorgroup.com/tv/motionals-ioniq-5-robotaxi-goes-fully-driverless-in-las-vegas",
+    "summary": "Hyundai Motor Group will never disclose your personal information to a third party unless otherwise required by the relevant laws and regulations or consented by you.\nThe corresponding personal information is not used for the purpose other than for retention, unless that purpose derives from the law.\nEntrusts personal information 1)Hyundai Motor Group defines necessary measures when it comes to signing entrust contract in accordance with related legislation to ensure safe management of entrusted personal information.\nHyundai Motor Group does its best to prevent leakage or damage of the user’s personal information by hacking or computer viruses.\nPersonal information protection manager and questions 1)If you have any questions, complaints or suggestions regarding the protection of personal information, please contact our Personal information Protection Manager.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-04T00:00:00",
+    "slug": "motionals-ioniq-5-robotaxi-goes-fully-driverless-in-las-vegas-hyundai-motor-group",
+    "extraction_method": "newspaper4k",
+    "source_name": "hyundaimotorgroup.com"
+  },
+  {
+    "id": 21843,
+    "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
+    "source_url": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/",
+    "summary": "Chinese vehicles, the underlying tech, and brand ownership could be restricted under the bill until at least 2042.\nThe law would block the sale, manufacture, and import of Chinese vehicles in the U.S. for at least the next 15 years.\nIf passed and signed by the president—who has invited Chinese carmakers to build cars in America—the legislation would effectively ban Chinese vehicles until 2042.\nIt also argues that banning Chinese cars protects the competitiveness of America's domestic auto industry.\nThe ban would also be a blow to American consumers who have been watching with envy as the rest of the world has its pick of well-priced, high-tech Chinese cars.",
+    "category": "Connected Car",
+    "published_date": "2026-12-03T23:32:51+00:00",
+    "slug": "america-is-getting-closer-to-banning-chinese-cars-until-at-least-2042-insideevs",
+    "extraction_method": "newspaper4k",
+    "source_name": "insideevs.com"
+  },
+  {
+    "id": 21854,
+    "title": "Group-Extended Quantum Fourier Circuit Boosts Six-Qubit Fidelity by 12 Percent",
+    "source_url": "https://bioengineer.org/group-extended-quantum-fourier-circuit-boosts-six-qubit-fidelity-by-12-percent/",
+    "summary": "A six-qubit group-extended quantum Fourier transform achieved a mean state fidelity of 0.890 ± 0.020 on the Origin Wukong 72 superconducting quantum processor, a 12 percent improvement over the standard quantum Fourier transform under identical hardware conditions.\nBy reorganizing the standard Fourier circuit through cyclic group theory, the researchers localized phase interactions and limited long-range gate routing without altering the ideal noise-free transformation.\nIn quantum image processing, the standard quantum Fourier transform (QFT) enables frequency-domain feature extraction, yet monolithic circuit compilation creates severe bottlenecks on noisy intermediate-scale quantum (NISQ) processors.\nSubject of Research: Group-extended quantum Fourier transform circuits for noise-resilient quantum feature extraction and image classification on superconducting processors Article Title: Hierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction Article References: Huang, C., Guo, Z., Ma, H., Fan, X., Shentu, G., & Qiu, T. (2026).\nHierarchical group-extended quantum Fourier transform for robust and interpretable quantum feature extraction.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-03T21:46:28+00:00",
+    "slug": "group-extended-quantum-fourier-circuit-boosts-six-qubit-fidelity-by-12-percent-bioengineerorg",
+    "extraction_method": "newspaper4k",
+    "source_name": "bioengineer.org"
+  },
+  {
+    "id": 21868,
+    "title": "Verstappen News: What Awaits the Dutchman at Rolex 24 in Daytona",
+    "source_url": "https://sports.yahoo.com/f1/articles/verstappen-news-awaits-dutchman-rolex-212522008.html",
+    "summary": "The four-time World Champion is reportedly taking his talents to Florida to race in the Rolex 24 at Daytona.\nDaytona changes for the Rolex 24 Still, the Daytona International Speedway is a completely different circuit.\nThe Rolex 24 actually uses a special road-course configuration that combines a section of the oval with an infield circuit.\nThe Rolex 24 also features the GTP category, which has cars that are significantly faster than the GT3 ones.\nBut will Rolex 24 come into conflict with Verstappen's F1 duties?",
+    "category": "Sim Racing",
+    "published_date": "2026-12-03T21:25:22+00:00",
+    "slug": "verstappen-news-what-awaits-the-dutchman-at-rolex-24-in-daytona-yahoo-sports",
+    "extraction_method": "newspaper4k",
+    "source_name": "sports.yahoo.com"
+  },
+  {
+    "id": 21869,
+    "title": "Holiday gift guide for Houston shops | Heights - River Oaks - Montrose",
+    "source_url": "https://communityimpact.com/heights-river-oaks-montrose/business/holiday-gift-guide-11-places-to-buy-gifts-in-the-heights-river-oaks-and-montrose/",
+    "summary": "D, Houston www.goodonpaperbooks.com The Hat Chick The Hat Chick is known for its Texas-style hats and custom hat experience.\n325 W. 19th St., Houston www.jubileeintheheights.com The Heights Petite Shoppe The Heights Petite Shoppe is a women-owned co-op specializing in handmade goods and art.\n2110 Edwards St., Houston www.velocitysimlounge.com The Plant Project The Plant Project features indoor plants that range from $4 to $400 as well as workshops and free community events.\n117, Houston www.the-plantproject.com McHugh Tea Room & Gifts Buy a custom tea set and enjoy a cup of tea at the McHugh Tea Room.\n1918 West 18th St., Houston https://bricksandminifigs.com",
+    "category": "Sim Racing",
+    "published_date": "2026-12-03T21:00:00+00:00",
+    "slug": "holiday-gift-guide-for-houston-shops-heights-river-oaks-montrose-community-impact-newspaper",
+    "extraction_method": "newspaper4k",
+    "source_name": "communityimpact.com"
+  },
+  {
+    "id": 21850,
+    "title": "Colorado brings its mobile ID, app back online after cybersecurity incident",
+    "source_url": "https://statescoop.com/colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident/",
+    "summary": "The Colorado Governor’s Office of Information Technology said Thursday that it has restored access to the state’s mobile ID through the myColorado app, and that it is working to restore the remaining government services on the app.\nThe state said the files were accessed, and OIT said the data of about 100,000 individuals was impacted.\nA news release said OIT is “working hard to restore remaining services to the myColorado mobile app, which include new account creation and other app features remain temporarily unavailable as technical teams continue working to securely restore additional services.”\n“I am excited to share that we have restored the Digital ID on the myColorado app.\n“While we are moving with haste to bring back all remaining services, we simply cannot rush this or compromise security.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-03T20:26:49+00:00",
+    "slug": "colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident-statescoop",
+    "extraction_method": "newspaper4k",
+    "source_name": "statescoop.com"
+  },
+  {
+    "id": 21847,
+    "title": "Our Pick Of The Best Cybersecurity Stocks In December 2026",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/pick-best-cybersecurity-stocks-december-201352440.html",
+    "summary": "Operations: Samsara reports all its US$1.85b revenue from Software & Programming, with about US$1.57b from the United States and US$276 million from other regions.\nLeveraging massive amounts of sensor, camera, operational, and driving data, Samsara delivers AI-powered safety coaching, workflow automation, and operational intelligence solutions.\"\nGMO internet group (TSE:9449) Overview: GMO internet group runs a broad internet infrastructure platform, including security services that issue SSL certificates and protect online brands.\nOperations: GMO internet group generates most of its revenue from the Internet Infrastructure segment at ¥193 billion, with Internet Security contributing ¥24 billion, largely from customers in Japan.\nMarket Cap: ¥314.9 billion For this cybersecurity screen, GMO internet group matters because its SSL, encryption, and brand protection tools sit inside a much larger infrastructure and finance ecosystem.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-03T20:13:52+00:00",
+    "slug": "our-pick-of-the-best-cybersecurity-stocks-in-december-2026-yahoo-finance",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.yahoo.com"
+  },
+  {
+    "id": 21837,
+    "title": "Germany wrote Europe's self-driving car rules. So why did Bliq leave?",
+    "source_url": "https://amp.dw.com/en/germany-wrote-europes-self-driving-car-rules-so-why-did-bliq-leave/video-80128297",
+    "summary": "Berlin-based startup Bliq believes autonomous vehicles can help solve some of Europe's growing transportation challenges, from labor shortages in public transit to limited mobility in rural areas.\nYet despite Germany's reputation as an automotive powerhouse and early mover on autonomous driving legislation, the company launched its first fully driverless operations in Estonia.\nFounder Julian Glaab argues that the difference comes down to regulation and willingness to experiment.\nFrom remote-operated safety systems and near misses on a test track to ambitious plans for public transport, the story offers a rare look at the technology, politics and business decisions shaping the future of mobility in Europe, and asks whether Germany risks falling behind in the race for innovation.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-03T18:52:10.372000+00:00",
+    "slug": "germany-wrote-europes-self-driving-car-rules-so-why-did-bliq-leave-dwcom",
+    "extraction_method": "newspaper4k",
+    "source_name": "amp.dw.com"
+  },
+  {
+    "id": 21861,
+    "title": "BreachForums cybercrime site hacked, attackers leak 711,000 email addresses and even details of posts",
+    "source_url": "https://www.techradar.com/pro/security/breachforums-cybercrime-site-hacked-attackers-leak-711-000-email-addresses-and-even-details-of-posts",
+    "summary": "The attackers then leaked hundreds of thousands of records from the forums, including user information, 711,000 unique email addresses, and data posted about others.\n(HIBP), which now says it contains 711,000 unique email addresses.\nIn November 2022, someone broke in and leaked a database with more than 212,000 unique email addresses, private messages, and password hashes.\nA year later, in June 2023, a similar thing happened but on a smaller scale - some 4,200 registered members lost their usernames, email addresses, IP addresses, and hashed passwords.\nIn that instance, HIBP said some 324,000 unique email addresses were exposed.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-03T18:20:00+00:00",
+    "slug": "breachforums-cybercrime-site-hacked-attackers-leak-711000-email-addresses-and-even-details-of-posts",
+    "extraction_method": "newspaper4k",
+    "source_name": "techradar.com"
+  },
+  {
+    "id": 21842,
+    "title": "Kia Prices 2027 Seltos HEV Starting @$28,390",
+    "source_url": "https://www.autoconnectedcar.com/2026/12/kia-prices-2027-seltos-hev-starting-28390/",
+    "summary": "Kia America announced pricing for the 2027 Seltos Hybrid, the first electrified version of the subcompact crossover in its history.\nKia Seltos Hybrid Pricing Spans Four Trims Four trims make up the hybrid range.\nKia America Frames the Launch Around Choice “The arrival of the first-ever Seltos Hybrid gives customers even more choice in a segment where versatility and value matter,” said Eric Watson, vice president of sales operations at Kia America.\nKia America is headquartered in Irvine and sells gasoline, hybrid, plug-in hybrid and electric vehicles through a network of nearly 800 U.S. dealers.\nComplete specifications, features and options for the 2027 Seltos Hybrid are available on Kia’s website.",
+    "category": "Connected Car",
+    "published_date": "2026-12-03T17:23:47-08:00",
+    "slug": "kia-prices-2027-seltos-hev-starting-28390-auto-connected-car-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "autoconnectedcar.com"
+  },
+  {
+    "id": 21858,
+    "title": "Police facial recognition technology leads to Wisbech arrests",
+    "source_url": "http://news.bbc.co.uk/news/articles/cqd01y2rj0lmo",
+    "summary": "Three men have been arrested after police used live facial recognition technology in a Cambridgeshire town.\nWhile in the town, the force said it issued 30 tickets to car drivers parking in an illegal or obstructive manner.\nThe facial recognition equipment, which was used in Market Square, flagged potential matches for officers to review, who then decided whether any further action was needed.\nPolice said images which triggered an alert would be deleted after use within 24 hours.\nThe images and biometric data of those who did not trigger an alert would be automatically deleted.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-03T16:42:01.404000+00:00",
+    "slug": "police-facial-recognition-technology-leads-to-wisbech-arrests-bbc",
+    "extraction_method": "newspaper4k",
+    "source_name": "news.bbc.co.uk"
+  },
+  {
+    "id": 21849,
+    "title": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News",
+    "source_url": "https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949",
+    "summary": "On the same day, the NSA issued a separate press release advising \"National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).\"\nThe advisory follows research released Monday by AI company Anthropic, which described a theoretical method that could potentially expose weaknesses in certain encryption systems.\nAs a result, the findings \"do not have practical, real-world consequences for today's security systems,\" the company said.\nQuantum computing uses the principles of quantum physics to supercharge a machine's computational horsepower well beyond what's found in a classical computer.\nOn the other hand, quantum computing draws on a fundamental concept of quantum physics known as \"superposition,\" which means a single entity can exist in multiple states at the same time.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-03T16:04:00+00:00",
+    "slug": "do-not-ignore-this-tech-and-government-urge-action-amid-ai-cybersecurity-and-encryption-concerns",
+    "extraction_method": "newspaper4k",
+    "source_name": "abcnews.com"
+  },
+  {
+    "id": 21852,
+    "title": "A 93% AI Facial Recognition Match Led to His Arrest, but Police Withheld Key Information",
+    "source_url": "https://www.yahoo.com/news/us/articles/93-ai-facial-recognition-match-154515818.html",
+    "summary": "A \"93% match\" is not a 93% chance that Dillon was the man in that McDonald's.\nThe complaint alleges those contradictory results were not passed to Jacksonville Beach investigators, prosecutors, or the judge who signed the arrest warrant.\nTwo contradictory facial-recognition results existed within days of each other.\nAccording to the complaint, no one reconciled them, and only the inculpatory result reached the warrant judge.\nThe complaint alleges he could not work for roughly a month and eventually left commercial crabbing for lawn care.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-03T15:45:15+00:00",
+    "slug": "a-93-ai-facial-recognition-match-led-to-his-arrest-but-police-withheld-key-information-yahoo",
+    "extraction_method": "newspaper4k",
+    "source_name": "yahoo.com"
+  },
+  {
+    "id": 21828,
+    "title": "XCMG’s cabless electric truck fleet at Yimin: haul road design notes for engineers",
+    "source_url": "https://www.geomechanics.io/news/article/xcmgs-cabless-electric-truck-fleet-at-yimin-haul-road-design-notes-for-engineers",
+    "summary": "XCMG has delivered 300 Huaneng Ruichi ZNK95 cabless, driverless electric wide-body trucks, each with a 90 t payload, to China Huaneng Group’s Yimin open-pit coal mine in Inner Mongolia, with the third fleet of 100 units entering large-scale operation on 1 December.\nThe fully electric, autonomous trucks remove the operator cab and are configured as a standardised fleet, signalling a shift towards high-volume driverless haulage on short, fixed coal haul routes.\nFor mine planners and geotechnical teams, this scale of autonomous operation will tighten haul road geometry, berm, and surface condition tolerances.\nThe 90 t-class cabless trucks at the Yimin open-pit coal mine sit at the smaller end of XCMG’s current electric haulage portfolio, which also includes the ultraclass XDE260E battery truck recently showcased at bauma CHINA, suggesting XCMG is building a full-range electric haulage line from wide-body coal trucks up to 240–260 t class units.\nIn our database of coal-tagged mining stories, Inner Mongolia features mainly for large-scale conventional operations, so the 300-unit driverless electric fleet at Yimin signals that Chinese coal basins are becoming important proving grounds for high-volume autonomous haulage rather than just test sites for a handful of units.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-03T14:58:22+00:00",
+    "slug": "xcmgs-cabless-electric-truck-fleet-at-yimin-haul-road-design-notes-for-engineers-geomechanicsio",
+    "extraction_method": "newspaper4k",
+    "source_name": "geomechanics.io"
+  },
+  {
+    "id": 21853,
+    "title": "58th NAACP Image Awards Set For February 2027, Expands Global Recognition",
+    "source_url": "https://www.blackenterprise.com/58th-naacp-image-awards-2027-categories/",
+    "summary": "Announced jointly Dec. 3 by the NAACP and BET Media Group, the 58th NAACP Image Awards will convene luminaries from entertainment, podcasting, and literature to celebrate cultural achievement.\n“The NAACP Image Awards are a celebration of the stories, voices and talent that shape our culture,” Derrick Johnson, NAACP president and CEO, said in the announcement.\nThe 58th NAACP Image Awards Expand Global Recognition For the 58th NAACP Image Awards, organizers are introducing 10 new African categories spanning motion picture, television, streaming, and recording.\nViewers can watch the 58th NAACP Image Awards live on Feb. 20, 2027, on BET and CBS from Pasadena, California.\n“The NAACP Image Awards honor more than great work; they honor work that reflects the fullness of who we are,” Orlando said in the release.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-03T14:30:00+00:00",
+    "slug": "58th-naacp-image-awards-set-for-february-2027-expands-global-recognition-black-enterprise",
+    "extraction_method": "newspaper4k",
+    "source_name": "blackenterprise.com"
+  },
+  {
+    "id": 21829,
+    "title": "Samsara Expands Orchestration Layer to Autonomous Assets",
+    "source_url": "https://finance.yahoo.com/technology/articles/samsara-expands-orchestration-layer-autonomous-140000930.html",
+    "summary": "Operators get real-time visibility across vehicles, equipment, autonomous assets, and frontline workers in a single platform SAN FRANCISCO, December 03, 2026--(BUSINESS WIRE)--Samsara Inc. (\"Samsara\") (NYSE: IOT), the pioneer of the Connected Operations® Platform, today announced that it is expanding its orchestration layer for physical operations to include autonomous assets.\nTens of thousands of customers already use Samsara to connect and coordinate vehicles, heavy equipment, tools, and frontline workers.\nSome are just beginning to evaluate autonomous assets; others are already running them alongside human-driven vehicles and crews,\" said Johan Land, Chief Product Officer at Samsara.\nAs a first step, Samsara is bringing autonomous vehicles onto the same platform as the rest of a customer's operation.\nAtlas Energy Solutions and a leading North American truckload carrier connect both their autonomous and non-autonomous vehicles to Samsara.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-03T14:00:00+00:00",
+    "slug": "samsara-expands-orchestration-layer-to-autonomous-assets-yahoo-finance",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.yahoo.com"
+  },
+  {
+    "id": 21863,
+    "title": "RoviSys and Nozomi Networks Partner to Strengthen Industrial Cybersecurity",
+    "source_url": "https://www.prnewswire.com/news-releases/rovisys-and-nozomi-networks-partner-to-strengthen-industrial-cybersecurity-302955774.html",
+    "summary": "RoviSys supports customers throughout their cybersecurity journey, helping assess industrial networks and systems, identify risks and requirements, and determine where cybersecurity technologies can deliver the greatest value.\n\"Effective cybersecurity starts with a strong foundation and the right tools for each environment,\" said Nathan Sender, Director: Industrial IT/OT Solutions, RoviSys.\nDeploy and configure: RoviSys installs, configures and tunes Nozomi Networks solutions for the custom needs of operational environments.\n\"RoviSys brings industrial engineering depth, global scale and a technology-independent approach,\" said Tyson Gerhold, Nozomi Networks Vice President of Global Channel Sales.\nRoviSys supports digital transformation, industrial network solutions, cybersecurity, industrial artificial intelligence, and manufacturing systems; from strategy and secure architecture through implementation, commissioning, monitoring, and lifecycle support.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-03T12:45:00+00:00",
+    "slug": "rovisys-and-nozomi-networks-partner-to-strengthen-industrial-cybersecurity-pr-newswire",
+    "extraction_method": "newspaper4k",
+    "source_name": "prnewswire.com"
+  },
+  {
+    "id": 21873,
+    "title": "Güven reportedly set for Formula E licence exemption",
+    "source_url": "https://blog.f1livepulse.com/ayhancan-guven-formula-e-fia-exemption-fusion-porsche",
+    "summary": "Ayhancan Güven's route onto the Formula E grid appears to be opening.\nThe 2025 DTM champion is reportedly set to receive an FIA exemption that would allow him to race despite not having enough licence points.\nNeither the FIA nor Porsche has confirmed the decision, and Güven has not yet been announced for a race seat.\nPorsche had already acknowledged earlier this year that Güven lacked the points for a future Formula E seat.\nA possible home at Fusion Güven drove for Fusion, Porsche's new customer team, at the first Gen4 pre-season test in Madrid.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-03T12:15:54.742000+00:00",
+    "slug": "güven-reportedly-set-for-formula-e-licence-exemption-formula-live-pulse",
+    "extraction_method": "newspaper4k",
+    "source_name": "blog.f1livepulse.com"
+  },
+  {
+    "id": 21867,
+    "title": "Logitech G RS50 McLaren Racing Edition Racing Bundle",
+    "source_url": "https://www.cgmagonline.com/review/hardware/logitech-rs50-mclaren-racing-edition/",
+    "summary": "The Logitech G RS50 McLaren Racing Edition is a special edition bundle of the RS50 Wheel & Base and the RS Pedals and brings racing to the living room, albeit for a price.\n“The Logitech G RS50 McLaren Racing Edition is a special edition bundle of the RS50 Wheel & Base and the RS Pedals and brings racing to the living room, albeit for a price.”\nAs for the pedals, the Logitech G RS50 McLaren Racing Edition isn’t different visually from the regular RS Pedals save for the McLaren Racing text on the foot plate.\nThere are two things that I wish were slightly different with the RS50 McLaren Racing Edition bundle, and the first is the mounting options.\n“All in all, I will still absolutely recommend the RS50 McLaren Racing Edition, probably over the regular RS50 System and RS Pedals.”",
+    "category": "Sim Racing",
+    "published_date": "2026-12-03T12:00:00-05:00",
+    "slug": "logitech-g-rs50-mclaren-racing-edition-racing-bundle-comics-gaming-magazine",
+    "extraction_method": "newspaper4k",
+    "source_name": "cgmagonline.com"
+  },
+  {
+    "id": 21841,
+    "title": "Abu Dhabi deploys 38 autonomous vehicles for F1 Grand Prix",
+    "source_url": "https://www.traffictechnologytoday.com/news/autonomous-vehicles/abu-dhabi-deploys-38-autonomous-vehicles-for-f1-grand-prix.html",
+    "summary": "The Integrated Transport Centre (Abu Dhabi Mobility) will deploy 38 autonomous vehicles, 82 public buses and about 3,500 taxis as part of its mobility plan for the Formula 1 Etihad Airways Abu Dhabi Grand Prix, which takes place on Yas Island from 3 to 6 December 2026.\nAutonomous vehicle operations The 38 autonomous vehicles will serve visitors along designated routes and stops on Yas Island, carrying them between key locations near the race circuit from 9:00 am to midnight.\nThese areas include Yas Island, Saadiyat Island, Zayed International Airport, Al Reem Island, Al Maryah Island, Corniche Road, Arabian Gulf Street, Rabdan, Khalifa City and Sheikh Zayed Grand Mosque.\nBuses and taxis The Centre has allocated 82 public buses, 30 of them electric, to transport visitors and event organisers.\nTwo taxi pick-up and drop-off areas have been designated in the race and accompanying event areas, in addition to the hotel and fireworks display areas.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-03T11:48:22+00:00",
+    "slug": "abu-dhabi-deploys-38-autonomous-vehicles-for-f1-grand-prix-traffic-technology-today",
+    "extraction_method": "newspaper4k",
+    "source_name": "traffictechnologytoday.com"
+  },
+  {
+    "id": 21856,
+    "title": "Pi Network’s 420,000 nodes face a test beyond the blockchain",
+    "source_url": "https://crypto.news/pi-networks-420000-nodes-face-a-test-beyond-the-blockchain/",
+    "summary": "Five volunteers running Pi Nodes received computing jobs through a SoloHost app and returned results to a coordinator, Pi Network said in August.\nThe investment provided a setting in which Pi could test another use for its desktop nodes.\nFinding common objects in that set shows the machines ran the model and reported usable output in the test.\nSoloHost made the next experiment look more like a service Pi launched SoloHost in beta on Pi2Day 2026.\nPi repeated its figure of more than 420,000 nodes at the November summit.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-03T11:28:05+00:00",
+    "slug": "pi-networks-420000-nodes-face-a-test-beyond-the-blockchain-crypto-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "crypto.news"
+  },
+  {
     "id": 21817,
     "title": "South Korea, Gimhae, Goyang, Seocho Among Eight Smart Cities; AI Services Stand Out",
     "source_url": "https://en.fnnews.com/news/202612030820128134",
@@ -31,6 +438,61 @@
     "slug": "ministry-certifies-8-cities-and-districts-as-smart-cities-for-2026-헤럴드경제",
     "extraction_method": "newspaper4k",
     "source_name": "mbiz.heraldcorp.com"
+  },
+  {
+    "id": 21834,
+    "title": "Could self-driving cars come to Milwaukee County? Proposal takes step forward",
+    "source_url": "https://www.fox6now.com/news/milwaukee-county-self-driving-cars-study",
+    "summary": "Could self-driving cars come to Milwaukee County?\nMilwaukee County proposal Local perspective: Wisconsin state law does not currently allow driverless cars on the roads – a human has to be in the vehicle – but Supervisor Shawn Rolland wants Milwaukee County to conduct a study on autonomous vehicles.\nIt asks the Milwaukee County Department of Transportation to consult with other county agencies and intergovernmental partners to examine how autonomous vehicles could impact county operations, infrastructure, finances and transportation.\n\"What the resolution asks for is to ask Milwaukee County, we have so many brilliant people on our team, ask Milwaukee County leaders: What would we do differently if driverless cards became prevalent?\"\nThe move came the same day the California Department of Motor Vehicles banned Waymo's driverless vehicles from state freeways.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-03T10:57:35-06:00",
+    "slug": "could-self-driving-cars-come-to-milwaukee-county-proposal-takes-step-forward-fox6-news-milwaukee",
+    "extraction_method": "newspaper4k",
+    "source_name": "fox6now.com"
+  },
+  {
+    "id": 21846,
+    "title": "2 arrested after vehicle connected to Cleveland homicide crashes during I-90 police pursuit",
+    "source_url": "https://www.wkyc.com/article/news/crime/cleveland-police-crash-homicide-investigation-pursuit-innerbelt-bridge-i-90-shooting-suspect/95-7e70a291-9d66-4944-8f7c-3f49fa5d5e31",
+    "summary": "CLEVELAND — Two men were arrested after a vehicle connected to a Cleveland homicide crashed on Interstate 90’s Innerbelt Bridge during a police pursuit Wednesday evening, police said.\nCleveland police said officers from the First and Second Districts were assisting the Homicide Unit in locating a vehicle connected to a fatal shooting reported earlier that morning in the city's St. Clair-Superior neighborhood.\nOfficers located the vehicle in the Puritas neighborhood at about 5:56 p.m. and attempted to stop it, but the driver fled, police said.\nThe vehicle later crashed into the median on the eastbound lanes of I-90 on the Innerbelt Bridge.\nA 26-year-old passenger, whom police identified as a suspect in the homicide investigation, was also arrested, with charges pending.",
+    "category": "Connected Car",
+    "published_date": "2026-12-03T10:48:00",
+    "slug": "2-arrested-after-vehicle-connected-to-cleveland-homicide-crashes-during-i-90-police-pursuit-wkyc",
+    "extraction_method": "newspaper4k",
+    "source_name": "wkyc.com"
+  },
+  {
+    "id": 21859,
+    "title": "South London Duo Hex Girlfriend Announce Debut Album ‘Pattern Recognition’ and Share Single ‘Red 40’",
+    "source_url": "https://www.indieisnotagenre.com/south-london-duo-hex-girlfriend-announce-debut-album-pattern-recognition-and-share-single-red-40/",
+    "summary": "South London duo Hex Girlfriend, comprising James Knott and Noah Yorke, have announced their long-awaited debut studio album, Pattern Recognition, set for release on April 2nd, 2027 via Soil To The Sun Recordings.\nTo celebrate the announcement, the pair have shared the album’s new single, “Red 40,” which channels high-octane 2000s pop energy through their signature industrial lens.\nAddressing the themes of algorithmic conditioning behind their new single, the duo shared: “Red 40 is a song about artificiality, tailored algorithmic knowledge, and the minimisation of toxins in both body and mind.”\nReflecting on the collaborative chemistry and sonic evolution captured across their debut LP, James Knott added: “We’ve captured a moment when we really locked in on something, while also allowing ourselves to evolve.\nTo mark the album announcement, Hex Girlfriend will host a special launch party at South London’s Avalon Café on December 8th, 2026, ahead of a full UK and European tour slated for next year.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-03T10:38:32+00:00",
+    "slug": "south-london-duo-hex-girlfriend-announce-debut-album-pattern-recognition-and-share-single-red-40",
+    "extraction_method": "newspaper4k",
+    "source_name": "indieisnotagenre.com"
+  },
+  {
+    "id": 21830,
+    "title": "First Shift: Shipping risk and new rules reshape 2027 planning",
+    "source_url": "https://www.scmr.com/article/first-shift-shipping-risk-and-new-rules-reshape-2027-planning",
+    "summary": "Reuters | Read the original article 2.\nSupply Chain 24/7 | Read the original article 3.\nSupply Chain Dive | Read the original article 4.\nSupply Chain 24/7 | Read the original article 10.\nSupply Chain Management Review | Read the original article",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-03T09:06:00-05:00",
+    "slug": "first-shift-shipping-risk-and-new-rules-reshape-2027-planning-supply-chain-management-review",
+    "extraction_method": "newspaper4k",
+    "source_name": "scmr.com"
+  },
+  {
+    "id": 21872,
+    "title": "Max Verstappen to race at 24 Hours of Daytona next month",
+    "source_url": "https://www.motoringresearch.com/car-news/max-verstappen-2027-24-hours-of-daytona/",
+    "summary": "Following his entry into the Nurburgring 24 Hours earlier this year, Verstappen has clearly been bitten by the endurance racing bug.\nHaving previously won the virtual sim racing version of the 24 Hours of Daytona, Max should also know his way around the 3.56-mile course.\nSpaniard Juncadella and Frenchman Gounon have won some of GT racing’s biggest endurance events together, including the 24 Hours of Spa.\nSix different Mercedes-AMG teams will be entered into the 2027 24 Hours of Daytona, but the No.\nALSO READ: Opinion: Did Max Verstappen give us peak GT3 racing at the N24?",
+    "category": "Sim Racing",
+    "published_date": "2026-12-03T08:06:15+00:00",
+    "slug": "max-verstappen-to-race-at-24-hours-of-daytona-next-month-motoring-research",
+    "extraction_method": "newspaper4k",
+    "source_name": "motoringresearch.com"
   },
   {
     "id": 21808,
@@ -209,6 +671,39 @@
     "source_name": "cyprusshippingnews.com"
   },
   {
+    "id": 21826,
+    "title": "PlusAI and T2 partner to bring Level 4 autonomous trucks to Japan",
+    "source_url": "https://roboticsandautomationnews.com/2026/12/03/plusai-and-t2-partner-to-bring-level-4-autonomous-trucks-to-japan/107988/",
+    "summary": "Autonomous driving technology company PlusAI has signed a major commercial agreement with Japanese autonomous trucking company T2 to bring Level 4 self-driving trucks to Japan’s highways and establish one of the country’s largest autonomous trucking networks.\nT2 will license the complete platform, providing its engineering teams with an integrated set of tools to train, test, validate and integrate autonomous trucks.\nThe company is now working towards Level 4 autonomous trucking, which would enable driverless operations under specified operating conditions.\nIt calls for reliable autonomous driving technology that can respond precisely to Japan’s complex road environments and diverse driving scenarios.\nFounded in 2016, PlusAI is working with commercial vehicle manufacturers and technology companies internationally to accelerate the development and commercialization of autonomous trucks.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-03T00:00:00",
+    "slug": "plusai-and-t2-partner-to-bring-level-4-autonomous-trucks-to-japan-robotics-automation-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "roboticsandautomationnews.com"
+  },
+  {
+    "id": 21832,
+    "title": "Mitsubishi Estate Begins Testing AgiBot Humanoid Robots for Logistics Operations",
+    "source_url": "https://theaiinsider.tech/2026/12/03/mitsubishi-estate-begins-testing-agibot-humanoid-robots-for-logistics-operations/",
+    "summary": "Insider Brief Mitsubishi Estate and the Tokyo Marunouchi Innovation Platform have begun testing AgiBot humanoid robots in Japan to evaluate their ability to handle cargo and work safely alongside people in logistics operations.\nJapanese real estate developer Mitsubishi Estate and the Tokyo Marunouchi Innovation Platform (TMIP) have begun testing AgiBot humanoid robots to assess their ability to perform cargo-handling tasks and work safely alongside people.\nAccording to Mitsubishi Estate, initial testing is taking place at its headquarters, where researchers are evaluating basic movements that could eventually support loading, unloading and transporting goods in logistics facilities.\nMitsubishi Estate indicated it is providing the testing locations and overseeing the project with TMIP.\nThe company said findings from the humanoid trials will help determine how the technology could be introduced into its logistics facilities.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-03T00:00:00",
+    "slug": "mitsubishi-estate-begins-testing-agibot-humanoid-robots-for-logistics-operations-ai-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "theaiinsider.tech"
+  },
+  {
+    "id": 21833,
+    "title": "XCMG’s cabless, electric wide body truck fleet at Yimin hits 300 mark",
+    "source_url": "https://im-mining.com/2026/12/03/xcmgs-cabless-electric-wide-body-truck-fleet-at-yimin-hits-300-mark/",
+    "summary": "During bauma CHINA, XCMG announced that it has now officially delivered 300 jointly developed Huaneng Ruichi ZNK95 90 t payload cabless, driverless electric wide-body trucks to the China Huaneng Group-operated Yimin open-pit coal mine in Inner Mongolia, China.\nOn December 1，the third fleet of 100 trucks was put into large-scale operation, the first 100 trucks having been deployed in May 2025.\nXCMG: “It marks an entry into a new phase of global ultra-large-scale cluster operation of open-pit mines with self-developed driverless mining truck transportation systems developed in China.”\nHuawei Cloud provided the Commercial Vehicle Autonomous Driving Cloud Service (CVADCS) that uses a crowdsourced map for real-time operational location updates.\nLarge rigid mining trucks cannot achieve precise docking and flexible manoeuvering.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-03T00:00:00",
+    "slug": "xcmgs-cabless-electric-wide-body-truck-fleet-at-yimin-hits-300-mark-international-mining",
+    "extraction_method": "newspaper4k",
+    "source_name": "im-mining.com"
+  },
+  {
     "id": 21785,
     "title": "Congress Moves to Stem a Potential Wave of Chinese Connected Cars",
     "source_url": "https://www.briefs.co/news/congress-moves-to-stem-a-potential-wave-of-chinese-connected/",
@@ -229,6 +724,17 @@
     "slug": "plusai-and-t2-partner-to-bring-level-4-autonomous-trucks-to-japan-tradingview",
     "extraction_method": "newspaper4k",
     "source_name": "tradingview.com"
+  },
+  {
+    "id": 21839,
+    "title": "The Future Of Trucking Might Not Even Have A Driver's Cab",
+    "source_url": "https://www.motor1.com/news/817554/humble-hauler-autonmous-electric-semi-truck/",
+    "summary": "The Humble Hauler may have a friendly name, but it certainly looks downright dystopian.\nBy removing the conventional cab from its semi truck, Humble Robotics says it has created the perfect platform for short-haul jobs.\nPhoto by: Humble Robotics There's no cab on the Humble Hauler because it's fully autonomous.\nIf it can be Tesla on cost, that would likely be a major selling point if the Humble Hauler makes it into production.\nGallery: Humble Hauler Electric Semi Truck",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-02T22:00:00+00:00",
+    "slug": "the-future-of-trucking-might-not-even-have-a-drivers-cab-motor1com",
+    "extraction_method": "newspaper4k",
+    "source_name": "motor1.com"
   },
   {
     "id": 21776,
@@ -341,6 +847,17 @@
     "source_name": "fwbusiness.com"
   },
   {
+    "id": 21857,
+    "title": "Woman battling cancer ‘banned for life’ after facial recognition fail",
+    "source_url": "https://www.hpenews.com/news/national/woman-battling-cancer-banned-for-life-after-facial-recognition-fail/article_aa159bff-bdd9-5995-bfcc-e0892e2c7526.html",
+    "summary": "Originally published on talker.news, part of the BLOX Digital Content Exchange.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-02T15:03:49-05:00",
+    "slug": "woman-battling-cancer-banned-for-life-after-facial-recognition-fail-hpenewscom",
+    "extraction_method": "newspaper4k",
+    "source_name": "hpenews.com"
+  },
+  {
     "id": 21792,
     "title": "AI Cybersecurity Risks Put Pressure on Next Congress to Establish Safeguards",
     "source_url": "https://broadbandbreakfast.com/ai-cybersecurity-risks-put-pressure-on-next-congress-to-establish-safeguards/",
@@ -361,6 +878,17 @@
     "slug": "waabis-autonomous-trucks-are-now-delivering-cement-for-data-centres-in-texas-betakit",
     "extraction_method": "newspaper4k",
     "source_name": "betakit.com"
+  },
+  {
+    "id": 21838,
+    "title": "Hyundai's Robotaxi Service Is Now Fully Driverless: How To Get A Ride",
+    "source_url": "https://insideevs.com/news/817492/hyundai-motional-driverless-taxi-las-vegas-rides/",
+    "summary": "Motional, Hyundai’s driverless taxi startup, is now offering driverless paid rides through the Uber app in Las Vegas.\nAfter matching with a Motional driverless taxi and accepting the ride, riders will see the vehicle on the live map.\nBesides Las Vegas, the startup is conducting research and development in Pittsburgh, but there’s no clear timeline for when driverless EVs will hit the streets there.\n“By bringing Motional's fully driverless robotaxis to the Uber platform, we're giving more people the opportunity to experience this technology firsthand, with the convenience and reliability they already expect from Uber.”\nBy choosing Las Vegas, the automaker’s robotaxi venture is going toe-to-toe with just two companies: Amazon’s Zoox and Alphabet’s Waymo.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-02T13:00:00+00:00",
+    "slug": "hyundais-robotaxi-service-is-now-fully-driverless-how-to-get-a-ride-insideevs",
+    "extraction_method": "newspaper4k",
+    "source_name": "insideevs.com"
   },
   {
     "id": 21806,
