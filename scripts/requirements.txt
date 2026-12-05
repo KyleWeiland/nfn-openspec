@@ -35,7 +35,7 @@ feedparser-sgmllib==2.1.0
     # via feedparser
 filelock==4.2.4
     # via tldextract
-gnews==0.8.3
+gnews==0.8.4
     # via -r requirements.in
 googlenewsdecoder==0.2.2
     # via -r requirements.in
@@ -63,11 +63,11 @@ lxml==6.1.3
     # via
     #   lxml-html-clean
     #   newspaper4k
-lxml-html-clean==0.4.5
+lxml-html-clean==0.4.7
     # via
     #   -r requirements.in
     #   lxml
-newspaper4k==0.9.6
+newspaper4k==0.9.6.1
     # via -r requirements.in
 nltk==3.10.4
     # via
