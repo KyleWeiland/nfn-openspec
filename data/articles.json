@@ -11,6 +11,314 @@
     "source_name": "nature.com"
   },
   {
+    "id": 22343,
+    "title": "Moza brings officially licensed direct-drive racing wheels to PlayStation",
+    "source_url": "https://www.drivencarguide.co.nz/news/moza-brings-officially-licensed-direct-drive-racing-wheels-to-playstation/",
+    "summary": "Moza Racing has added PlayStation compatibility to its sim racing hardware lineup.\nMoza Racing has announced its first officially licensed sim racing hardware for PlayStation 5 and PlayStation 4, opening up its direct-drive ecosystem to Sony's console racers for the first time.\nThe new range, developed in collaboration with Sony Interactive Entertainment, comprises three products: the R5S Pro Racing Simulator, R16S Ultra Racing Simulator and standalone R16S Ultra Direct Drive Wheel Base.\nIt's designed to appeal to newcomers moving on from a controller or conventional entry-level racing wheel.\nBoth wheelbases are compatible with a broad selection of Moza steering wheels, pedals, shifters and other peripherals, allowing users to expand their setups over time.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-14T00:00:00",
+    "slug": "moza-brings-officially-licensed-direct-drive-racing-wheels-to-playstation-driven-car-guide",
+    "extraction_method": "newspaper4k",
+    "source_name": "drivencarguide.co.nz"
+  },
+  {
+    "id": 22325,
+    "title": "Archaeologists surveying 9 melting ice patches on a mountain in Canada’s British Columbia uncovered 56 an",
+    "source_url": "https://timesofindia.indiatimes.com/world/rest-of-world/archaeologists-surveying-9-melting-ice-patches-on-a-mountain-in-canadas-british-columbia-uncovered-56-ancient-objects-including-a-5300-year-old-antler-ice-pick/articleshow/136676183.cms",
+    "summary": "Melting ice patches in northern British Columbia are giving up tools and gear that were frozen for thousands of years (AI-generated representative image).\nArchaeology Magazine, drawing from a Miami Herald report, says archaeologists looking through the nine patches of melting ice in Mount Edziza Provincial Park have uncovered 56 items.\nThe park is a volcanic landscape in British Columbia near the border with Alaska.\nWhat's interesting is that most ice patches in Canada are often linked to caribou hunting.\nAt first glance, a melting ice patch can look like a loss.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-13T22:40:00+05:30",
+    "slug": "archaeologists-surveying-9-melting-ice-patches-on-a-mountain-in-canadas-british-columbia-uncovered",
+    "extraction_method": "newspaper4k",
+    "source_name": "timesofindia.indiatimes.com"
+  },
+  {
+    "id": 22332,
+    "title": "Quantum computer: 97-qubit test of error correction",
+    "source_url": "https://karlobag.eu/en/technology/quantum-computer-with-97-qubits-tests-error-correction-limits-at-scale-in-comple-s5dgp/",
+    "summary": "97-qubit quantum computer shows that complex calculations can be protected from errors Scientists have taken an important step toward more reliable quantum computers by demonstrating the execution of complex quantum algorithms using error correction systems.\nWhy errors are one of the biggest problems for quantum computers Unlike classical computers, which process information using bits with values of zero or one, quantum computers use qubits.\nOne of the methods applied in this research is the Steane code, which uses seven physical qubits to protect one logical qubit.\nMore error correction does not always mean a better result The second test covered the Harrow-Hassidim-Lloyd (HHL) algorithm, intended for solving systems of linear equations.\nUnder certain result selection conditions, after two cycles of active error correction, a quantum state fidelity of approximately 97 percent was achieved.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-13T21:16:50+01:00",
+    "slug": "quantum-computer-97-qubit-test-of-error-correction-karlobageu",
+    "extraction_method": "newspaper4k",
+    "source_name": "karlobag.eu"
+  },
+  {
+    "id": 22326,
+    "title": "Georgia Air National Guard Headquarters December Drill [Image 4 of 11]",
+    "source_url": "https://www.dvidshub.net/image/10148830/georgia-air-national-guard-headquarters-december-drill",
+    "summary": "U.S. Air Force Maj. Gen. Konata Crumbly, right, commander of the Georgia Air National Guard (ANG), recognizes Master Sgt.\nTanya Thur, noncommissioned officer in charge for the Georgia ANG Joint Operations Center, Joint Force Headquarters - Georgia, for her years of service and dedication during a commander’s call, Dec. 6, 2026.\nGen. Crumbly presented Master Sgt.\nThur with a coin in recognition for her 28 years of dedicated service.\n(U.S. Air National Guard photo by Tech.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-13T20:34:32",
+    "slug": "georgia-air-national-guard-headquarters-december-drill-image-4-of-11-dvids",
+    "extraction_method": "newspaper4k",
+    "source_name": "dvidshub.net"
+  },
+  {
+    "id": 22310,
+    "title": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
+    "source_url": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
+    "summary": "China has summoned representatives of General Motors (GM) and other US carmakers over proposed legislation that would bar Chinese-linked vehicles from the American market, in a move that analysts say serves as a ‘verbal warning’ on bilateral trade ties.\nA ministry spokesperson said on Saturday that Beijing strongly opposed the Connected Vehicle Security Act of 2026 and had recently met with the companies to discuss the proposed legislation, urging them to help maintain stability in global automotive supply chains.\nDavid Zhang, general secretary of the Shanghai-based International Intelligent Vehicle Engineering Association, described Beijing’s move as a “verbal warning” aimed at heading off unnecessary losses for both sides.",
+    "category": "Connected Car",
+    "published_date": "2026-12-13T19:06:19+08:00",
+    "slug": "beijing-summons-us-carmakers-over-bill-to-ban-chinese-cars-tech-south-china-morning-post",
+    "extraction_method": "newspaper4k",
+    "source_name": "scmp.com"
+  },
+  {
+    "id": 22331,
+    "title": "Quantum Computers to Strengthen French Armed Forces: €108 Million Allocated for Development",
+    "source_url": "https://militarnyi.com/en/news/quantum-computers-to-strengthen-french-armed-forces-108-million-allocated-for-development/",
+    "summary": "France’s Directorate General of Armaments (DGA) has selected three companies to continue developing quantum computers for scientific and defense applications.\nIts goal is to develop two prototypes of universal quantum computers with 1,024 logical qubits by 2032.\nA quantum computer cryostat in the laboratory at Alice & Bob’s headquarters.\nThe development of these machines also raises cybersecurity concerns, as a sufficiently powerful quantum computer could threaten some of the encryption systems currently in use.\nQuantum Computers in Other Countries The U.S. Defense Advanced Research Projects Agency (DARPA) is running a program to test quantum technologies.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-13T19:05:31+02:00",
+    "slug": "quantum-computers-to-strengthen-french-armed-forces-108-million-allocated-for-development",
+    "extraction_method": "newspaper4k",
+    "source_name": "militarnyi.com"
+  },
+  {
+    "id": 22317,
+    "title": "UK Nuclear Research Agency Hit by Cybersecurity Breach",
+    "source_url": "https://www.linkedin.com/pulse/uk-nuclear-research-agency-hit-cybersecurity-breach-cn28e",
+    "summary": "The UK Atomic Energy Authority (UKAEA), the government organisation responsible for leading Britain's nuclear fusion research programme, has confirmed a cybersecurity breach that forced it to suspend several IT services and disrupted operations across the organisation.\nThere is currently no public indication that the cybersecurity incident has compromised the STEP programme or delayed its development.\nProtecting Sensitive Scientific Data and Intellectual Property The UKAEA's position within the international nuclear fusion research community makes the protection of scientific information particularly important.\nBreach Comes Amid Growing Cybersecurity Crisis in Britain The UKAEA incident is the latest in a succession of cybersecurity breaches affecting prominent British organisations.\nThe Labour Party subsequently confirmed a cybersecurity incident that forced internal membership systems and digital campaigning platforms offline.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T19:00:04+00:00",
+    "slug": "uk-nuclear-research-agency-hit-by-cybersecurity-breach-linkedin",
+    "extraction_method": "newspaper4k",
+    "source_name": "linkedin.com"
+  },
+  {
+    "id": 22342,
+    "title": "Chandigarh Has Become a Hub of BJP Corruption; Remove BJP, Save Chandigarh: Sanjay Singh",
+    "source_url": "https://www.indianewscalling.com/news/193830-chandigarh-has-become-a-hub-of-bjp-corruption-remove-bjp-save-chandigarh-sanjay-singh.aspx",
+    "summary": "A large number of local residents, party workers, Municipal Corporation election candidates and senior party leaders attended these public meetings.\nHe further said that several serious financial questions have been raised regarding the BJP's tenure in the Chandigarh Municipal Corporation.\nThis time, the people of Chandigarh are ready for change, and the Aam Aadmi Party is contesting strongly in all 35 wards.\nAAP Chandigarh President Vijay Pal Singh said that in the previous elections, the Aam Aadmi Party had won 14 seats in the Municipal Corporation.\nDuring the public meetings, local residents warmly welcomed the Aam Aadmi Party leaders and expressed their support for the party.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-13T18:40:23+05:30",
+    "slug": "chandigarh-has-become-a-hub-of-bjp-corruption-remove-bjp-save-chandigarh-sanjay-singh-india-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "indianewscalling.com"
+  },
+  {
+    "id": 22316,
+    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12",
+    "source_url": "https://securityaffairs.com/205441/ai/security-affairs-ai-cybersecurity-newsletter-round-12.html",
+    "summary": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders.\nAI agents can automate tasks, analyze large amounts of data, discover vulnerabilities and accelerate offensive operations.\nAt the same time, AI is creating new capabilities for threat detection, incident analysis and response.\nSecurity Affairs’ new newsletter follows this evolution, covering every week the latest threats, attacks, vulnerabilities and developments at the intersection of AI and cybersecurity.\nMay Threaten Vital Tool for Digital Security, N.S.A.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T18:00:02+00:00",
+    "slug": "security-affairs-ai-cybersecurity-newsletter-round-12-security-affairs",
+    "extraction_method": "newspaper4k",
+    "source_name": "securityaffairs.com"
+  },
+  {
+    "id": 22322,
+    "title": "Cybersecurity threats target government sites in string of hacks",
+    "source_url": "https://www.foxnews.com/video/6409658568112",
+    "summary": "Noble Mobile CEO Andrew Yang sounds the alarm on recent tech outages and federal cybersecurity reviews.\nYang discusses cybersecurity threats targeting government sites without holding someone responsible.\nNoble Mobile CEO Andrew Yang sounds the alarm on recent tech outages and federal cybersecurity reviews.\nYang discusses cybersecurity threats targeting government sites without holding someone responsible.\nHe says these hacks are something you 'could have seen coming.'",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T17:42:44+00:00",
+    "slug": "cybersecurity-threats-target-government-sites-in-string-of-hacks-fox-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "foxnews.com"
+  },
+  {
+    "id": 22336,
+    "title": "US Expands Export Controls on Quantum and Chip Technologies Worldwide",
+    "source_url": "https://www.dawan.africa/news/us-expands-export-controls-on-quantum-and-chip-technologies-worldwide",
+    "summary": "United States 13 December 2026 — The United States is expanding its technology export controls by requiring licences for four categories of advanced quantum computing and semiconductor technologies destined for any country, including close allies.\nHelium refrigeration systems are essential for advanced quantum computers because they can cool machines to temperatures low enough for quantum operations.\nUnder the new rules, export controls will apply to systems capable of delivering at least 1,500 watts of cooling at 4.5 kelvin.\nThe announcement continues a broader push by Washington to tighten oversight of advanced computing technologies.\nThe move highlights how export controls are increasingly being used not only to limit access to sensitive technologies but also to shape the future development of quantum computing and advanced semiconductors worldwide.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-13T17:18:13.804000+00:00",
+    "slug": "us-expands-export-controls-on-quantum-and-chip-technologies-worldwide-dawan-africa",
+    "extraction_method": "newspaper4k",
+    "source_name": "dawan.africa"
+  },
+  {
+    "id": 22305,
+    "title": "Tesla's 'Full Self-Driving' Feature Was Just Enabled In China, And Cars Are Already Crashing",
+    "source_url": "https://www.slashgear.com/2344532/tesla-full-self-driving-china-launch-crashes/",
+    "summary": "Tesla's autonomous driving features have already bumped into some significant issues, though in fairness some, like drivers repeatedly falling asleep while Full Self-Driving (FSD) was enabled, do fall in the user error column.\nOthers, however, are squarely the fault of the car/software, as has been extensively documented in the scant few days since FSD was enabled in China.\nTesla launched the feature in China on December 4th after a long regulatory battle, though locally it's referred to as \"Tesla Assisted Driving\" rather than FSD.\nCars built before 2023 don't qualify, and the feature is only currently available in the Model 3, Model Y, Model S and Model X.\nFor instance, a Shanghai outlet called 42HOW ran a red light in a Tesla Model 3 with FSD enabled in the middle of a December 5th livestream.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-13T17:15:00+00:00",
+    "slug": "teslas-full-self-driving-feature-was-just-enabled-in-china-and-cars-are-already-crashing-slashgear",
+    "extraction_method": "newspaper4k",
+    "source_name": "slashgear.com"
+  },
+  {
+    "id": 22309,
+    "title": "US defense bill would ban MG, Lotus, and BYD connected cars from military bases worldwide",
+    "source_url": "https://www.thecooldown.com/green-tech/connected-cars-ban-us-military-bases/",
+    "summary": "A proposed defense bill seeks to protect sensitive information by barring connected vehicles made by 19 Chinese-linked automakers from U.S. military bases worldwide.\nThe negotiated 2027 National Defense Authorization Act would restrict vehicles with those connections, according to Stars and Stripes.\nGermany, which hosts more American military installations than any other European country, is a market for MG, Leapmotor, and BYD vehicles equipped with smartphone-enabled monitoring and remote controls.\nThe Air Force's October restrictions barred BYD vehicles from Kadena Air Base in Okinawa, Japan.\nThe defense secretary could grant exceptions for particular installations or vehicle classes based on operational needs or national security.",
+    "category": "Connected Car",
+    "published_date": "2026-12-13T16:12:00+00:00",
+    "slug": "us-defense-bill-would-ban-mg-lotus-and-byd-connected-cars-from-military-bases-worldwide-the-cool",
+    "extraction_method": "newspaper4k",
+    "source_name": "thecooldown.com"
+  },
+  {
+    "id": 22341,
+    "title": "Construction Business News ME December 2026",
+    "source_url": "https://www.cbnme.com/magazines/construction-business-news-me-december-2026/",
+    "summary": "Ramjee Iyer of Acube Developments on building from the ground up, plus the CBNME FM Power 20 2026 Our December cover star is Ramjee Iyer, Founder, Chairman and CEO of Acube Developments.\nRamjee tells us how three decades in offshore engineering shaped a developer that grew from one tower in Arjan to a 5.4 million sq ft pipeline in four years.\nThis issue also features the CBNME FM Power 20, our ranking of the region’s top facilities management leaders.\nYou’ll also find November’s top 10 contract awards, an interview with James Clark of Kirkland & Ellis, and insights from Parsons, Alvarez & Marsal, John Crane and AkzoNobel.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-13T14:50:47+04:00",
+    "slug": "construction-business-news-me-december-2026-construction-business-news-middle-east",
+    "extraction_method": "newspaper4k",
+    "source_name": "cbnme.com"
+  },
+  {
+    "id": 22308,
+    "title": "Why Chinese Robotaxi firms are teaming up with ride-hailing platforms in Europe",
+    "source_url": "https://autonews.gasgoo.com/articles/icv/why-chinese-robotaxi-firms-are-teaming-up-with-ride-hailing-platforms-in-europe-2132001442944442369",
+    "summary": "Image source: Pony.ai Three companies are behind Zagreb's Robotaxi business.\nPony.ai is preparing to introduce the same generation of driving technology in Málaga, Spain, but with a different partner.\nBuilding a Robotaxi business without owning every vehicle WeRide's latest financial results offer some insight into the business behind these partnerships.\nThe Chinese autonomous driving developer generated more than RMB 100 million in Robotaxi revenue in the third quarter of 2026, up 204% year on year.\nGasgoo Automotive Research Institute estimates that, under its modelling assumptions, an electric ride-hailing vehicle costs RMB 1.43 per kilometre to operate.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-13T14:35:28+08:00",
+    "slug": "why-chinese-robotaxi-firms-are-teaming-up-with-ride-hailing-platforms-in-europe-gasgoo",
+    "extraction_method": "newspaper4k",
+    "source_name": "autonews.gasgoo.com"
+  },
+  {
+    "id": 22328,
+    "title": "Egyptian Academic Elected Chair of Faculty Senate at the University of Washington",
+    "source_url": "https://alquds.com/en/posts/286212-egyptian-academic-elected-chair-of-faculty-senate-at-the-university-of",
+    "summary": "Egyptian Dr. Rania Youssef Hussein has achieved a remarkable academic milestone by being elected Chair of the Faculty Senate at the University of Washington, one of the most prominent public research universities in the United States.\nDuring the 2026–2027 academic year, Dr. Rania will represent more than 19,000 faculty members across the university's three campuses as part of the shared governance system.\nThis position grants the Egyptian academic a pivotal role in shaping academic policies and actively participating in defining the future directions of the prestigious institution.\nThe Egyptian academic has received widespread international recognition, including prestigious awards such as the IEEE Award for Excellence in Engineering Education.\nDr. Rania possesses over 15 years of academic experience, during which she has supervised hundreds of students in computer engineering and science disciplines.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-13T14:29:40+02:00",
+    "slug": "egyptian-academic-elected-chair-of-faculty-senate-at-the-university-of-washington-جريدة",
+    "extraction_method": "newspaper4k",
+    "source_name": "alquds.com"
+  },
+  {
+    "id": 22319,
+    "title": "MDOT Investigating Possible Data Breach After Cybersecurity Incident",
+    "source_url": "https://desotocountynews.com/desoto-county-news/mdot-investigating-possible-data-breach-after-cybersecurity-incident/",
+    "summary": "— The Mississippi Department of Transportation is investigating a possible data breach following a cybersecurity incident involving agency systems.\nMDOT said the incident was detected early by its cybersecurity defenses, prompting the agency to activate security measures to mitigate the threat.\nAll MDOT systems were reported operational, and the agency did not announce any interruption affecting DeSoto County highways or transportation services.\nState information technology officials, the Mississippi Office of Homeland Security and the FBI are assisting MDOT as investigators determine the scope of the incident and whether data was compromised.\nThat assertion remains unverified, and MDOT’s statement did not confirm a ransomware attack or any specific amount of stolen data.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T14:28:13-06:00",
+    "slug": "mdot-investigating-possible-data-breach-after-cybersecurity-incident-desoto-county-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "desotocountynews.com"
+  },
+  {
+    "id": 22321,
+    "title": "US accelerates cybersecurity upgrades as researcher predicts major catalyst for quantum security stocks in 2027",
+    "source_url": "https://crypto.news/us-cybersecurity-upgrades-post-quantum-security-2027/",
+    "summary": "The United States government has accelerated efforts to modernize federal cybersecurity infrastructure, prompting market researcher KawzInvests to predict a major investment cycle for cybersecurity and post-quantum cryptography (PQC) companies in 2027.\nMeanwhile, federal officials have 60 days to review existing funding programs supporting cybersecurity, infrastructure resilience and emergency preparedness.\nCongress moves toward $2 billion cybersecurity funding As crypto.news previously reported, lawmakers pursued an additional $2 billion in funding after receiving classified briefings concerning recent AI discoveries affecting cryptographic security.\nBlackBerry gains post-quantum security validation Among publicly traded technology companies, KawzInvests identified BlackBerry (NYSE: BB) as a potential beneficiary of growing demand for quantum-resistant security products.\nIn a Dec. 5 joint statement, OpenAI and Anthropic confirmed that researchers had independently discovered mathematical weaknesses in some existing cryptographic systems.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T13:43:46+00:00",
+    "slug": "us-accelerates-cybersecurity-upgrades-as-researcher-predicts-major-catalyst-for-quantum-security",
+    "extraction_method": "newspaper4k",
+    "source_name": "crypto.news"
+  },
+  {
+    "id": 22344,
+    "title": "An Era Where \"Direct Drive\" Steering Wheels Cost Just in the 40,000-Yen Range",
+    "source_url": "https://ascii.jp/en/elem/000/004/459/4459398/",
+    "summary": "You will be able to get hands-on experience with products recommended by our editorial department.\nThe Era of Introducing Direct Drive for the 40,000-Yen Range!\nMOZA Racing \"R3 Direct Drive 3.9Nm Bundle\" If you love racing games, a direct drive steering wheel is something you'll want to use eventually.\nKey Feature 1: Authentic Direct Drive with up to 3.9Nm It adopts a direct drive system that transmits motor power directly to the steering wheel.\nCome Hands-on with the MOZA Racing \"R3 Direct Drive 3.9Nm Bundle\" What are you treating yourself to this Christmas?",
+    "category": "Sim Racing",
+    "published_date": "2026-12-13T12:30:00+09:00",
+    "slug": "an-era-where-direct-drive-steering-wheels-cost-just-in-the-40000-yen-range-asciijp",
+    "extraction_method": "newspaper4k",
+    "source_name": "ascii.jp"
+  },
+  {
+    "id": 22311,
+    "title": "China summons GM, other US automakers over connected-vehicle security bill, Money News",
+    "source_url": "https://www.asiaone.com/money/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill",
+    "summary": "BEIJING/WASHINGTON - China has summoned General Motors and other US automakers over proposed legislation restricting Chinese connected vehicles, the Commerce Ministry said on Saturday (Dec 12), warning against actions that could undermine bilateral trade ties.\nThe ministry said it strongly opposed the US bill and had sought details from the automakers, urging them to help safeguard global automotive supply chains.\nUS Senator Elissa Slotkin, a Michigan Democrat, said this week, \"if Chinese vehicles come into the US artificially subsidised, it will be an extinction-level event for this industry.\"\nIn its Saturday statement, the Chinese Commerce Ministry urged Washington to stop using national security concerns to justify trade restrictions and to refrain from politicising economic ties.\nPresident Donald Trump said in September he would not oppose Chinese automakers building ​cars in the United States despite widespread opposition from US lawmakers ‌and car companies.",
+    "category": "Connected Car",
+    "published_date": "2026-12-13T11:38:25+08:00",
+    "slug": "china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-money-news-asiaone",
+    "extraction_method": "newspaper4k",
+    "source_name": "asiaone.com"
+  },
+  {
+    "id": 22345,
+    "title": "Even If You Can't Afford a Real Supercar, This Steering Controller Lets You Live the Dream",
+    "source_url": "https://ascii.jp/en/elem/000/004/459/4459396/",
+    "summary": "In this article, we introduce a steering controller that is an absolute must-have for F1 fans among the showcased gaming gadgets: the Logitech G \"RS50 McLaren Racing Bundle.\"\nLogitech G \"RS50 McLaren Racing Bundle\" If you are building an authentic racing simulator setup at home, you want to focus not just on performance, but on aesthetics as well.\nYou can enjoy an authentic driving experience where you feel the car's behavior straight through the steering wheel.\nKey Feature 3: A Complete, Authentic Racing Setup This bundle comes as a complete set including the steering wheel, wheel base, pedals, and mounting hardware.\nCome Hands-On with the Logitech G \"RS50 McLaren Racing Bundle\" What are you getting yourself as a treat this Christmas?",
+    "category": "Sim Racing",
+    "published_date": "2026-12-13T10:30:00+09:00",
+    "slug": "even-if-you-cant-afford-a-real-supercar-this-steering-controller-lets-you-live-the-dream-asciijp",
+    "extraction_method": "newspaper4k",
+    "source_name": "ascii.jp"
+  },
+  {
+    "id": 22312,
+    "title": "China summons GM, other US automakers over connected-vehicle security Bill",
+    "source_url": "https://www.business-standard.com/amp/world-news/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-126121300143_1.html",
+    "summary": "The ministry said it strongly opposed the US ‌bill and had sought details from the automakers, urging them ​to help safeguard global automotive supply chains.\nThe warning came after US Senator ​Rand Paul, a Kentucky Republican, blocked fast-track approval of ‌the bill on Thursday and then again late Friday.\nUS Senator Elissa Slotkin, a Michigan Democrat, said this week, \"if Chinese vehicles come into the US artificially subsidized, it ​will be an extinction-level event for this industry.\"\nIn its Saturday statement, the Chinese Commerce Ministry urged Washington to stop using national security concerns to justify trade restrictions and to refrain from ‌politicizing economic ties.\nPresident Donald Trump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies.",
+    "category": "Connected Car",
+    "published_date": "2026-12-13T09:15:54+05:30",
+    "slug": "china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-business-standard",
+    "extraction_method": "newspaper4k",
+    "source_name": "business-standard.com"
+  },
+  {
+    "id": 22337,
+    "title": "AVEVA, IBM, C3 AI: The Data Platforms Powering Energy",
+    "source_url": "https://energydigital.com/news/aveva-ibm-c3-ai-the-data-platforms-powering-energy",
+    "summary": "From monitoring electricity demand to forecasting production, the ability to collect and interpret data has long shaped how energy companies operate.\nEnergy Sector Data Platforms: Headline Figures 700+: organisations across more than 90 countries use Energy Exemplar's PLEXOS platform.\nThe data platform landscape The companies on this list approach the data challenge from different directions.\nAVEVA, IBM and Hitachi Energy focus on industrial and asset data, helping operators monitor equipment and anticipate failures, while C3 AI and Palantir bring AI and cross-enterprise integration to energy operations.\nTaking the final podium place, C3 AI has been developing enterprise AI technology since long before generative AI became an industry-wide obsession, and energy management was its first major application area.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-13T09:01:00+00:00",
+    "slug": "aveva-ibm-c3-ai-the-data-platforms-powering-energy-energy-digital",
+    "extraction_method": "newspaper4k",
+    "source_name": "energydigital.com"
+  },
+  {
+    "id": 22320,
+    "title": "ISC2 Study Reveals AI Is Reshaping the Global Cybersecurity Workforce, With 69% Confident in Their Future Roles",
+    "source_url": "https://www.cybersecurity-insiders.com/isc2-study-reveals-ai-is-reshaping-the-global-cybersecurity-workforce-with-69-confident-in-their-future-roles/",
+    "summary": "ISC2, the world’s leading nonprofit member organization for cybersecurity professionals, has released its 2026 Cybersecurity Workforce Study, drawing insights from a record 17,332 cybersecurity professionals worldwide.\nWhile 33% of respondents reported that AI is creating uncertainty about future skills requirements, 69% believe their roles will remain relevant as AI capabilities continue to advance.\nCybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers,” said Scott Beale, CEO of ISC2.\nAI Is Transforming Cybersecurity Roles Rather Than Eliminating Jobs Cybersecurity professionals and hiring managers largely expect AI to reshape existing responsibilities rather than replace cybersecurity jobs.\nAbout ISC2 ISC2 is the world’s leading member organization for cybersecurity professionals, driven by our vision of a safe and secure cyber world.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T08:17:50+00:00",
+    "slug": "isc2-study-reveals-ai-is-reshaping-the-global-cybersecurity-workforce-with-69-confident-in-their",
+    "extraction_method": "newspaper4k",
+    "source_name": "cybersecurity-insiders.com"
+  },
+  {
+    "id": 22340,
+    "title": "Thai agency sets aside 646.72 hectares for data centres and chipmaking",
+    "source_url": "https://www.nationthailand.com/business/economy/40074571",
+    "summary": "The Industrial Estate Authority of Thailand (IEAT) is preparing 646.72 hectares across three industrial estates for investment in data centres, artificial intelligence (AI) and semiconductors, according to IEAT governor Sumet Tangprasert.\nThe 646.72 hectares are spread across three main projects, with 226.88 hectares at CP Digital Valley Industrial Estate, 216.16 hectares at Prachinburi Industrial Estate and 203.68 hectares at 304 Industrial Estate.\nThe expansion is intended to support digital infrastructure for data centres and AI, semiconductor production and advanced manufacturing, as well as investment that connects Thai businesses to supply chains.\nThe leading sectors were data centres, vehicles and parts, batteries, electronic components and food.\nSmart Park Industrial Estate will grant a two-year waiver of land rent and facility maintenance fees.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-13T08:15:00+07:00",
+    "slug": "thai-agency-sets-aside-64672-hectares-for-data-centres-and-chipmaking-nation-thailand",
+    "extraction_method": "newspaper4k",
+    "source_name": "nationthailand.com"
+  },
+  {
+    "id": 22334,
+    "title": "Post-Quantum Encryption Is Now Urgent: 3 Quantum Computing Stocks to Buy for 2027",
+    "source_url": "https://www.theglobeandmail.com/investing/markets/stocks/FIS-N/pressreleases/9263598/post-quantum-encryption-is-now-urgent-3-quantum-computing-stocks-to-buy-for-2027/",
+    "summary": "As such, let's look at three top quantum computing stocks to buy for 2027, with the technology poised to arrive sooner rather than later.\nIonQ Quantum computing promises to be exponentially faster than classical computing, but the biggest issue with the technology has always been accuracy.\nThe company is also very strong in quantum software, having developed an open-source quantum computing language, Guppy, and a software development kit, TKET.\nGiven its strength in QEC and quantum software, Quantinuum is a top quantum stock to investigate further for next year.\nWhile it still has a stodgy legacy business, the upside in quantum computing is enormous.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-13T05:05:00",
+    "slug": "post-quantum-encryption-is-now-urgent-3-quantum-computing-stocks-to-buy-for-2027-the-globe-and-mail",
+    "extraction_method": "newspaper4k",
+    "source_name": "theglobeandmail.com"
+  },
+  {
+    "id": 22324,
+    "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini",
+    "source_url": "https://me.pcmag.com/en/photo-editing/38825/nano-banana-3-is-eerily-good-at-editing-photos-10-tricks-to-try-in-gemini",
+    "summary": "Editing images with Nano Banana 3, Google's latest AI image-generation model, is incredibly easy and often produces great results.\nNano Banana 3 is Gemini’s latest AI image editing and generation model.\nThe difference between image editing and image generation isn’t always significant, but AI image editing generally refers to prompts in which you ask Gemini to do something with an image you provide.\nAs a warning, Nano Banana's historic blurriness issue persists with Nano Banana 3.\nNano Banana generally does a good job of interpreting requests, but you can always tweak prompts for better results, too.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-13T03:32:09+00:00",
+    "slug": "nano-banana-3-is-eerily-good-at-editing-photos-10-tricks-to-try-in-gemini-pcmag-middle-east",
+    "extraction_method": "newspaper4k",
+    "source_name": "me.pcmag.com"
+  },
+  {
+    "id": 22335,
+    "title": "Quantum Breakthrough Makes Qubits Faster and Easier To Read",
+    "source_url": "https://scitechdaily.com/quantum-breakthrough-makes-qubits-faster-and-easier-to-read/",
+    "summary": "Scientists have found a way to read quantum information in billionths of a second using less hardware, potentially simplifying the design of future quantum computers.\nUnlike conventional computer bits, which represent either zero or one, quantum bits, or qubits, can exist in a combination of both states.\nPublished in PRX Quantum, the study was conducted in collaboration with the group of Professor Alexander Blais at the University of Sherbrooke, one of the pioneers of superconducting quantum computing.\n“This is an important piece of work demonstrating a new, more efficient and faster way of measuring transmon superconducting qubits,” says Scarlino.\nTransmons are a type of superconducting qubit designed to be less sensitive to electrical disturbances known as charge noise.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-13T03:30:10+00:00",
+    "slug": "quantum-breakthrough-makes-qubits-faster-and-easier-to-read-scitechdaily",
+    "extraction_method": "newspaper4k",
+    "source_name": "scitechdaily.com"
+  },
+  {
     "id": 22302,
     "title": "The new Genesis G90 looks cleaner than ever",
     "source_url": "https://www.topgear.com.ph/news/car-news/genesis-g90-new-look-tguk-a6957-20261213",
@@ -20,6 +328,116 @@
     "slug": "the-new-genesis-g90-looks-cleaner-than-ever-top-gear-philippines",
     "extraction_method": "newspaper4k",
     "source_name": "topgear.com.ph"
+  },
+  {
+    "id": 22303,
+    "title": "Ground Autonomy Startup Overland AI Raises $360M Series B at $1.5B Valuation",
+    "source_url": "https://en.wowtale.net/2026/12/13/236387/",
+    "summary": "Drones and ships mostly move through open space, while ground vehicles have to work through rock, mud, trees and slopes, often without GPS.\nOverland AI, a Seattle-based maker of autonomous ground vehicles, announced a $360 million Series B at a $1.5 billion valuation.\nUnlike unmanned ground vehicles (UGVs), which rely on remote control or teleoperation, AGVs perceive and navigate their surroundings on their own.\nFrench Marines tested ULTRA alongside the U.S. Marine Corps 2nd Marine Division and Overland AI.\nThe largest is Anduril, which raised a $5 billion Series H at a $61 billion valuation.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "ground-autonomy-startup-overland-ai-raises-360m-series-b-at-15b-valuation-wowtale",
+    "extraction_method": "newspaper4k",
+    "source_name": "en.wowtale.net"
+  },
+  {
+    "id": 22304,
+    "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+    "source_url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+    "summary": "I spent a couple of days in Palo Alto this week attending Rivian’s second annual Autonomy & AI Day.\nThe upshot: Rivian is making measurable progress on its advanced driver-assistance system, notably its hands-off Point to Point feature.\nRivian will roll out Point to Point to early-access customers next week, with a wider release planned for mid-2027.\nThe Point to Point launch and that $250 million unlock were hardly the only newsworthy developments at the event.\nOther investors include ArcTern Ventures, Crosslink Capital, Descante Capital, and Skydeck Capital, Axios Pro (sub) reported.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off-techcrunch",
+    "extraction_method": "newspaper4k",
+    "source_name": "techcrunch.com"
+  },
+  {
+    "id": 22306,
+    "title": "Waymo expands service area into North Tampa, Uptown Tampa",
+    "source_url": "https://www.tampabaybeacons.com/2026/12/13/waymo-expands-service-area-into-north-tampa-uptown-tampa/",
+    "summary": "Just a few weeks after taking its autonomous vehicles off limited-access freeways around the country, Waymo is expanding its service area in Tampa.\nTampa passengers can now hail Waymos in the North Tampa and Uptown Tampa neighborhoods.\nThe expansion is part of an effort to increase the driverless vehicle’s footprints across five cities, adding on 230 square miles of coverage combined.\nIn Tampa, the service area grew from nearly 50 square miles to more than 90 square miles.\nThe new service area stretches into Egypt Lake-Leto, Seminole Heights and Uptown Tampa.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "waymo-expands-service-area-into-north-tampa-uptown-tampa-wwwtampabaybeaconscom",
+    "extraction_method": "newspaper4k",
+    "source_name": "tampabaybeacons.com"
+  },
+  {
+    "id": 22313,
+    "title": "China summons US automakers over support for Chinese car ban",
+    "source_url": "https://biz.chosun.com/en/en-international/2026/12/13/SFPYBSLU7BCG7L2D2CMDIH2RVU/",
+    "summary": "As the U.S. Congress pushed legislation to ban sales of Chinese-made cars, the Chinese government summoned American automakers to protest their support for the bill.\nThe Chinese government objects to the \"2026 Connected Vehicle Security Act\" being considered in the United States.\nThe bill would ban sales of Chinese-made cars connected to communications networks in the United States until at least 2042.\nAlliance President John Bozzella said Chinese automakers were rapidly gaining market share in Europe, Mexico and elsewhere, and that he had asked Congress to prevent the same situation in the United States.\nChina's Ministry of Commerce objected, saying the United States was seeking to ban sales of Chinese-made cars after imposing high tariffs on them.",
+    "category": "Connected Car",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "china-summons-us-automakers-over-support-for-chinese-car-ban-chosunbiz",
+    "extraction_method": "newspaper4k",
+    "source_name": "biz.chosun.com"
+  },
+  {
+    "id": 22315,
+    "title": "2026 in Review: The Year That Cybersecurity Went Autonomous",
+    "source_url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/2026-in-review-the-year-that-cybersecurity-went-autonomous",
+    "summary": "In 2026, AI moved from a tool that assisted human hackers with phishing or code snippets to an autonomous force executing end-to-end attack chains at machine speed.\n(Nov. 1, 2026): Lessons for government and higher education from the Secure Delaware conference on speed, scale and defense when faced with AI cyber attacks.\nOTHER TOP 2026 CYBER THEMES Here are several other top cybersecurity themes from the past year: 1.\nIn 2026, ransomware and extortion surged across the public and private sectors, with many breaches going unreported.\nNo Longer Invisible: When Cyber Attacks Go Physical (May 31, 2026): Critical infrastructure cyber attacks are increasing in the U.S. — and they’re changing in nature.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "2026-in-review-the-year-that-cybersecurity-went-autonomous-govtech",
+    "extraction_method": "newspaper4k",
+    "source_name": "govtech.com"
+  },
+  {
+    "id": 22318,
+    "title": "Social Security teases major changes in ‘digital-first’ push during cybersecurity crackdown",
+    "source_url": "https://nypost.com/2026/12/13/lifestyle/social-security-administration-launches-online-first-portal-upgrade-amid-cybersecurity-cutoffs/",
+    "summary": "Social Security is undergoing a major upgrade, but cut-off computers won’t be able to use it.\nThe website will now have updated forms via the “my Social Security” portal and questions will be reworded to make them more comprehensible.\n“Our digital-first approach is transforming Social Security.\nOn the website, users can estimate future benefits, request replacement documents, check the status of pending applications, and conduct services without needing to visit an office or call.\nMy Social Security accounts are accessed at www.ssa.gov/myaccount, the online access point for services.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "social-security-teases-major-changes-in-digital-first-push-during-cybersecurity-crackdown-new-york",
+    "extraction_method": "newspaper4k",
+    "source_name": "nypost.com"
+  },
+  {
+    "id": 22330,
+    "title": "Du And Huawei Partner At GITEX Global 2026 To Strengthen Cyber Resilience And Prepare For AI And Quantum Era",
+    "source_url": "https://menafn.com/1112107198/Du-And-Huawei-Partner-At-GITEX-Global-2026-To-Strengthen-Cyber-Resilience-And-Prepare-For-AI-And-Quantum-Era",
+    "summary": "Building on the ongoing strategic cooperation, the new collaboration will focus on cyber resilience, AI security and readiness for the post-quantum era, supporting du's efforts to build future-ready digital infrastructure.\nHE Dr. Mohammad Al Kuwaiti, Head of the UAE Cyber Security Council, said:“Cyberattacks now move at machine speed, and AI is bringing the quantum threat closer.\nThrough our renewed partnership with du, Huawei will bring its global expertise in network resilience, AI security and post-quantum cryptography to help du stay ahead of new threats.\nAbout du: du adds life to life with a comprehensive portfolio of mobile, fixed, broadband, entertainment, and fintech solutions.\nAbout Huawei: Huawei is a leading global provider of information and communications technology (ICT) infrastructure and smart devices.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "du-and-huawei-partner-at-gitex-global-2026-to-strengthen-cyber-resilience-and-prepare-for-ai-and",
+    "extraction_method": "newspaper4k",
+    "source_name": "menafn.com"
+  },
+  {
+    "id": 22333,
+    "title": "NATO's Mark Rutte says AI could threaten the alliance's encryption 'even sooner' than quantum computers",
+    "source_url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/",
+    "summary": "Governments, defense suppliers, and banks now face the same task: replacing the encryption that protects their data.\nThe two companies have since moved up their own switch to post-quantum encryption to the first half of 2027.\n“As NATO, for us, of course, AI is everywhere, and it’s crucial, and we have to stay ahead of it,” Rutte said.\nHe added that NATO keeps “humans in the loop, to make sure that we keep control of the whole thing.”\nNine tech companies backed a faster switch in their own statement: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "natos-mark-rutte-says-ai-could-threaten-the-alliances-encryption-even-sooner-than-quantum-computers",
+    "extraction_method": "newspaper4k",
+    "source_name": "fortune.com"
+  },
+  {
+    "id": 22347,
+    "title": "Moza Racing Launches Licensed Sim Racing Hardware for PlayStation Consoles, On Sale Dec. 10",
+    "source_url": "https://wisevoter.com/world/2026/12/13/moza-racing-licensed-playstation-sim-racing-hardware",
+    "summary": "The details The range comprises the R5S Pro Racing Simulator, the R16S Ultra Racing Simulator and the standalone R16S Ultra Direct Drive Wheel Base.\nThe R5S Pro combines a 6Nm direct-drive wheelbase with an ES Pro steering wheel and SRP Lite2 pedals.\nThe R16S Ultra Racing Simulator delivers up to 18Nm of peak torque and comes with the ES Pro steering wheel.\nIt is compatible with Moza's full range of pedals, which are sold separately, and the R16S Ultra wheelbase is also available individually.\nThe R5S Pro Racing Simulator is priced at $999 and the R16S Ultra Direct Drive Wheel Base at $1399.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-13T00:00:00",
+    "slug": "moza-racing-launches-licensed-sim-racing-hardware-for-playstation-consoles-on-sale-dec-10-wisevoter",
+    "extraction_method": "newspaper4k",
+    "source_name": "wisevoter.com"
+  },
+  {
+    "id": 22327,
+    "title": "KWU Honors Fall Graduates at Recognition Ceremony",
+    "source_url": "https://salinapost.com/posts/e217f5ea-519b-4932-927b-51128e40a83d",
+    "summary": "SALINA, KAN. - Kansas Wesleyan honored its fall graduates Friday evening during its annual Fall Graduation Recognition Ceremony, which was held in Sams Chapel.\nGraduates present were recognized and Tissa Salter, former KWU assistant professor and last year’s university exemplary teacher, delivered the evening’s keynote address.\nRoman Burrows (Salina, Kan.) Antonio Caballero (Bonner Springs, Kan.) Alejandro Camacho (Ankeny, Iowa) Miranda Carr (Waller, Texas) Chloe Chesney (Salina, Kan.) Avery Crabtree (Shawnee Mission, Kan.) Alejandro Diaz Castro (San Jose, Costa Rica) Travis Doze (Hoisington, Kan.) Gisselle Flores (Salina, Kan.) Tristian Garcia (Murrieta, Calif.) Tycen Gray (Salina, Kan.) Emily Greene (Salina, Kan.) Kirian Greer (Ramstein-Miesenbach, Germany) Jordan Grimes (Rapid City, S.D.)\nJames Halbmaier (McPherson, Kan.) Chihiro Iwata (Tokyo, Japan) Jalen Jones (Katy, Texas) Rhett Kofford (Oakley, Calif.) Fernanda Lara (Salina, Kan.) Daquession Lewis (Salina, Kan.) Easton Lewis (Lees Summit, Mo.)\nAubrey Strodtman (Cheney, Kan.) Tanner Walling (Salina, Kan.) To learn more about Kansas Wesleyan, visit www.kwu.edu/news.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-12T23:34:00",
+    "slug": "kwu-honors-fall-graduates-at-recognition-ceremony-salina-post",
+    "extraction_method": "newspaper4k",
+    "source_name": "salinapost.com"
   },
   {
     "id": 22290,
@@ -64,6 +482,17 @@
     "slug": "celebrating-gold-star-families-at-the-air-force-families-forever-luncheon-military-and-family",
     "extraction_method": "newspaper4k",
     "source_name": "dvidshub.net"
+  },
+  {
+    "id": 22314,
+    "title": "China Summons GM Over America’s Plan to Ban Chinese Cars",
+    "source_url": "https://carsauce.com/news/china-summons-gm-us-chinese-car-ban-senate",
+    "summary": "China’s Ministry of Commerce has summoned General Motors and other unnamed US automakers over proposed restrictions on Chinese connected vehicles, warning the companies against undermining China-US economic and trade relations.\nGM was the only automaker named and has not commented publicly on the summons.\nChina’s commerce ministry described the proposed legislation as part of a broader pattern of US protectionism, citing high tariffs on Chinese vehicles, government procurement restrictions, subsidy policies and restrictions on connected-vehicle technology.\nIt also urged the US to stop “politicising and weaponising economic and trade issues”.\n“China will closely follow further developments and, when necessary, will take measures to resolutely safeguard the legitimate rights and interests of Chinese companies,” the ministry said.",
+    "category": "Connected Car",
+    "published_date": "2026-12-12T21:00:10.098000+00:00",
+    "slug": "china-summons-gm-over-americas-plan-to-ban-chinese-cars-carsauce",
+    "extraction_method": "newspaper4k",
+    "source_name": "carsauce.com"
   },
   {
     "id": 22300,
@@ -185,6 +614,17 @@
     "slug": "this-kid-built-a-forza-steering-wheel-from-a-jar-lid-and-some-string-yahoo-tech",
     "extraction_method": "newspaper4k",
     "source_name": "tech.yahoo.com"
+  },
+  {
+    "id": 22329,
+    "title": "Beyond fighters and rockets, emerging space technologies draw attention at Airshow China",
+    "source_url": "https://macaubusiness.com/beyond-fighters-and-rockets-emerging-space-technologies-draw-attention-at-airshow-china/",
+    "summary": "Beyond fighter jets and heavy-lift rocket models, less visible technologies for future space applications are also drawing attention at the ongoing Airshow China in Zhuhai, Guangdong Province.\nThese include space computing, in-orbit servicing and commercial lunar exploration, expanding the exhibition scope from how to reach space to how to use it.\nThe integration of artificial intelligence (AI) and space technology is a notable trend at the airshow.\nThe Beijing-based company presented a commercial space situational awareness system designed to monitor satellites, rocket bodies and space debris, helping spacecraft operators maintain safe operations in orbit.\nCommercial rocket maker CAS Space is exploring microgravity conditions for the development of pharmaceuticals and advanced materials.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-12T15:45:00+00:00",
+    "slug": "beyond-fighters-and-rockets-emerging-space-technologies-draw-attention-at-airshow-china-macau",
+    "extraction_method": "newspaper4k",
+    "source_name": "macaubusiness.com"
   },
   {
     "id": 22270,
@@ -418,6 +858,17 @@
     "source_name": "vietnam.vn"
   },
   {
+    "id": 22338,
+    "title": "Nay Pyi Taw Advances as a Model Green, Clean and Smart City",
+    "source_url": "https://www.gnlm.com.mm/nay-pyi-taw-advances-as-a-model-green-clean-and-smart-city/",
+    "summary": "Nay Pyi Taw is gradually developing into a model Green City, Clean City and Smart City, with the tourism sector also expected to benefit once the projects are successfully implemented, according to the Ministry of Culture, Hotels and Tourism.\n“We are currently making step-by-step efforts to comprehensively develop Nay Pyi Taw as a model Green City, Clean City and Smart City.\nUnder the ASEAN Smart Cities Network (ASCN), Yangon, Mandalay and Nay Pyi Taw have been officially designated as Myanmar’s three representative cities.\nThe government is implementing policies and plans in phases to develop Nay Pyi Taw into a model Smart City.\nMeanwhile, several cities in Myanmar have received the ASEAN Clean Tourist City Award, including PyinOoLwin, Bagan-NyaungU, Kalaw, Taunggyi, Loikaw, Dawei, Kengtung, Pathein and Hpa-an.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-12T04:15:58+06:30",
+    "slug": "nay-pyi-taw-advances-as-a-model-green-clean-and-smart-city-global-new-light-of-myanmar",
+    "extraction_method": "newspaper4k",
+    "source_name": "gnlm.com.mm"
+  },
+  {
     "id": 22266,
     "title": "Congress aims to ban Chinese-owned car sales in the U.S. until 2042",
     "source_url": "https://www.yahoo.com/news/videos/congress-aims-ban-chinese-owned-025857546.html",
@@ -526,6 +977,17 @@
     "slug": "abu-dhabi-employs-drones-to-manage-and-operate-public-parking-gulf-today",
     "extraction_method": "newspaper4k",
     "source_name": "gulftoday.ae"
+  },
+  {
+    "id": 22323,
+    "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
+    "source_url": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+    "summary": "Transcript FELIX CONTRERAS, HOST: Hackers have been targeting state websites, causing outages in payroll and unemployment insurance services.\nIn Maryland, the governor declared an emergency to protect against cyber threats.\nSARAH PETROWICH, BYLINE: Maryland Governor Wes Moore said his state and others experienced a, quote, \"coordinated AI-driven cybersecurity incident.\"\nHe's calling up cybersecurity experts from the Maryland National Guard to support state staff responding to the threats.\nStates have also seen cuts in funding for cybersecurity that have led to layoffs and systems remaining outdated.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-12T00:00:00",
+    "slug": "maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern-npr",
+    "extraction_method": "newspaper4k",
+    "source_name": "npr.org"
   },
   {
     "id": 22294,
@@ -2011,6 +2473,17 @@
     "slug": "how-fedex-is-using-ai-to-keep-peak-season-moving-supply-chain-digital",
     "extraction_method": "newspaper4k",
     "source_name": "supplychaindigital.com"
+  },
+  {
+    "id": 22346,
+    "title": "Verstappen edges Hamilton in F1's pay race with HUGE wages revealed",
+    "source_url": "https://www.gpblog.com/en/features/verstappen-edges-hamilton-in-f1s-pay-race-with-huge-wages-revealed",
+    "summary": "F1's youngest champion won 10 Grands Prix in a dominant season for Mercedes, yet Forbes estimates his total at $29 million, which is sixth on the list.\nRussell's estimated $17 million salary is far larger, and he collects $12.5 million in bonuses.\nAston Martin team-mate Stroll is tenth on $12 million, mostly on salary, after failing to finish 14 of 23 races and scoring no points.\nVerstappen and Hamilton are not going anywhere Verstappen's financial lead looks set to grow.\nForbes' separate athlete list estimated his earnings at $100 million for the 12 months to May, against $86 million for Verstappen.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-09T09:45:00+00:00",
+    "slug": "verstappen-edges-hamilton-in-f1s-pay-race-with-huge-wages-revealed-gpblog",
+    "extraction_method": "newspaper4k",
+    "source_name": "gpblog.com"
   },
   {
     "id": 22098,
@@ -245146,6 +245619,17 @@
     "source_name": "enisa.europa.eu"
   },
   {
+    "id": 22339,
+    "title": "Aachen's AI-assisted rain radar",
+    "source_url": "https://www.dw.com/en/aachens-smart-rain-radar-system/video-60700938",
+    "summary": "07/19/2022July 19, 2022 More cities around the world are threatened by intense rainfall.\nScientists in Aachen, Germany, developed a smart radar system that can predict earlier and more precisely when it will rain.\nIt could be used anywhere.",
+    "category": "Smart Cities",
+    "published_date": "2022-02-08T15:09:35.166000+00:00",
+    "slug": "aachens-ai-assisted-rain-radar-dwcom",
+    "extraction_method": "newspaper4k",
+    "source_name": "dw.com"
+  },
+  {
     "id": 19309,
     "title": "How Deep Learning Works",
     "source_url": "https://spectrum.ieee.org/what-is-deep-learning/backpropagation",
@@ -245188,6 +245672,17 @@
     "slug": "honeywell-touts-quantum-computer-speed-but-how-fast-is-fast-techtarget",
     "extraction_method": "newspaper4k",
     "source_name": "techtarget.com"
+  },
+  {
+    "id": 22307,
+    "title": "My first self-driving car ride with an empty driver seat was surprisingly not terrifying",
+    "source_url": "https://mashable.com/article/self-driving-car-no-driver-yandex-ces",
+    "summary": "Last year at CES, I rode in what felt like an endless stream of self-driving cars up and down the Las Vegas Strip.\nThis year Russian self-driving company Yandex moved the safety driver to the passenger seat.\nGranted, the safety operator in the passenger seat had access to an emergency brake and was keeping his focus on the road and only the road.\nSo far that's the only place in the U.S. to experience true self-driving cars.\nI was admittedly surprised the Yandex ride went off without a hitch.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2020-01-09T03:33:56+00:00",
+    "slug": "my-first-self-driving-car-ride-with-an-empty-driver-seat-was-surprisingly-not-terrifying-mashable",
+    "extraction_method": "newspaper4k",
+    "source_name": "mashable.com"
   },
   {
     "id": 19316,
