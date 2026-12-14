@@ -212,16 +212,45 @@ The baseline is a fixed commit, not `main`: `data/articles.json` is committed an
 path differences the day after the branch was last rebased. Record the baseline
 commit in task 1.3 and compare against it (or rebase and re-record) throughout.
 
-### 8. Keep the vendor prefixes; set `cssTarget` only if one is dropped
+### 8. Build CSS for the browsers Astro 4 built it for
 
-If the Astro 7 build drops any of the five prefixed tokens, set
-`vite.build.cssTarget` to the browser list the v7 guide gives as Vite's default
-(`['chrome111', 'edge111', 'firefox114', 'safari16.4', 'ios16.4']`) and rebuild. If a
-token is still dropped with that target, stop and ask: the remaining options change
-either the CSS source or the minifier, and that is a decision, not a fix.
+`vite.build.cssTarget` is set to `['chrome87', 'edge88', 'firefox78', 'safari14']`,
+Vite 5's default target and therefore what the Astro 4 build used. Astro 7's default
+(`esnext`) kept all five vendor-prefixed tokens, but rewrote every
+`@media (min-width: N)` as `@media (width>=N)`. Browsers older than about 2023
+(Safari before 16.4, Firefox before 63, Chrome before 104) ignore range syntax, so
+they would have lost the tablet and desktop layouts. With the target set, the media
+queries are unchanged.
 
-*Alternative: set `cssTarget` up front.* Rejected because it changes how every rule
-is serialised for a problem that may not occur; the comparison now detects it.
+*Alternative: the list the v7 guide suggests (`chrome111`, `safari16.4`, ...).*
+Rejected: every browser on it supports range syntax, so the queries would still be
+rewritten and support would still narrow. The earlier plan (set a target only if a
+prefix was dropped) was written before this was known; the prefix check stays in the
+comparison as a guard.
+
+### 9. Keep markup identical where the new compiler would add whitespace
+
+Astro 7's compiler keeps whitespace between elements inside a `{...}` expression;
+Astro 4 to 6 dropped it. The one place it showed was the byline in
+`RelatedArticles.astro` (inside a `.map()`), which gained a space on each side of the
+`·`. The row is a flex container, so nothing moved on screen, but the spans are now
+written on one line so the page text is the same as before.
+
+*Alternative: accept the extra spaces as rendering-neutral.* Rejected because it
+would leave a visible-text difference on 22,347 pages to be waved through, which
+weakens the test for the next upgrade.
+
+### 10. Accept one improvement: correctly escaped link targets on 15 pages
+
+From Astro 6 on, `"` and `&` in attribute values are escaped. Astro 4 and 5 wrote
+them raw, so on 5 article pages whose source URL contains a `"` the "read original"
+link was cut off at the first quote (and the rest of the URL became stray
+attributes), and on 10 more a bare `&` followed by an entity-like name was
+ambiguous. Astro 6 and 7 emit the URL stored in the database. This is the only
+links-and-labels difference from the baseline and it cannot be kept without
+reintroducing the bug, so the final comparison's `FAIL: links or labels differ` is
+expected for exactly these 15 pages and nothing else. The Astro 6 → 7 comparison,
+which has the fix on both sides, passes.
 
 ## Risks / Trade-offs
 
@@ -286,3 +315,59 @@ data migration is involved in either direction.
 - Is zero JavaScript still a goal? If so, removing the client router and prefetch is a
   small follow-up change, and the docs now point at browser-native view transitions
   as the replacement for the router. It does not affect this one.
+
+## Results (2026-12-14)
+
+All builds on Node 22.23.4 (WSL), baseline `a706ec7`, 23,471 pages each.
+
+| Step | Paths | Visible text | Links and labels | Build | Peak memory | JS | CSS |
+|---|---|---|---|---|---|---|---|
+| Astro 4.16.19 (baseline) | — | — | — | 121–131 s | 1.45 GB | 14,388 B | 11,172 B |
+| Astro 5.18.2 | identical | identical | identical | 135 s | — | 15,464 B | 11,151 B |
+| Astro 6.4.8 | identical | identical | 15 pages fixed (decision 10) | 135 s | — | 15,997 B | 11,151 B |
+| Astro 7.5.1 | identical | identical | same 15 pages, nothing else | 128 s | 1.09 GB | 17,189 B | 11,148 B |
+
+Astro 6 → 7 compared directly: paths, text, links, markup and attribute values all
+identical; only the asset files differ. All 280 non-ASCII article paths are present
+and unchanged at every step.
+
+Negative control: Astro 7 with its default `compressHTML` fails the comparison on
+visible text on all 23,471 pages (nav links run together), so the test sees the
+regression `compressHTML: true` prevents.
+
+Explained differences from the baseline, in the final build:
+
+- **Script assets.** `hoisted.*.js` (12,125 B) became
+  `ClientRouter.astro_astro_type_script_index_0_lang.*.js` (14,646 B) when Astro 5
+  stopped hoisting and bundling scripts; `index.*.js` (prefetch, 2,223 B) is now
+  `prefetch.*.js` (2,496 B); `page.*.js` 40 → 47 B. Total JS +2.8 KB, all of it
+  newer versions of the same two runtimes. No inline scripts before or after.
+- **Head order.** The router `<script>` now precedes the stylesheet `<link>`
+  (Astro 5: scripts render where declared). Both are still in `<head>`; module
+  scripts are deferred, so load behaviour is unchanged.
+- **Stylesheet name.** `_slug_.*.css` is now `BaseLayout.*.css` (Astro 6).
+- **Empty class attribute.** Inactive nav links render `class` instead of
+  `class=""` (Astro 5). Equivalent in HTML.
+- **Escaping.** Attribute values escape `"` and `&` (Astro 6); see decision 10.
+  HTML is 0.6% larger in total.
+- **Stylesheet content.** Same selectors and the same declarations in every rule,
+  checked rule by rule. Differences are serialisation only: `#ffffff` → `#fff`,
+  `*:before` → `:before`, `.15s ease` → `.15s` (ease is the default), declarations
+  reordered within a rule with no shorthand/longhand pair changing order, the
+  three `::view-transition-*` selectors split into separate rules, and Astro's own
+  view-transition rules moved from the end to the start (they share no property with
+  the site's rules). Media queries and all five vendor-prefixed tokens unchanged.
+
+Type checking: `@astrojs/check` 0.9.10 worked on Astro 5 and 6 and failed on 7
+(`this.bridge.setLastError is not a function`): Astro 7's install hoists
+`@emnapi/runtime` 2.0.0-beta.3, which 0.9.10's `@astrojs/astro2tsx` 0.1.2 pairs with
+`@emnapi/core` 1.11.3. 0.9.12 pins a matching pair and passes with the same result as
+the baseline (0 errors, 0 warnings, 3 hints), so no override was needed. This is the
+version Dependabot PR #16 proposes; it fails there only because that PR is still on
+Astro 4.
+
+`npm audit`: 15 advisories (1 critical, 10 high, 3 moderate, 1 low) before; 4
+moderate after, all one `css-what` issue reached through `svgo`, which Astro 7.5.1
+itself depends on. The site optimises no SVGs.
+
+Not yet done: the browser check (task 4.7) and everything in group 5 from the PR on.

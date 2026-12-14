@@ -22,8 +22,18 @@ to GitHub Pages via GitHub Actions.
 
 ## Key Conventions
 - No images or ads in the frontend
-- No client-side frameworks. The only JS in the build is Astro's ~17 KB prefetch
-  runtime, from `prefetch.prefetchAll` in site/astro.config.mjs
+- No client-side frameworks and no scripts of our own. The only JS in the build is
+  ~17 KB of Astro's navigation runtime: the client router (`<ClientRouter />` in
+  BaseLayout.astro) and link prefetching (`prefetch.prefetchAll` in
+  site/astro.config.mjs)
+- `site/astro.config.mjs` pins two things Astro 7 would otherwise change:
+  `compressHTML: true` (the `'jsx'` default removes whitespace between inline
+  elements, running nav links and bylines together) and `vite.build.cssTarget`
+  (the default rewrites `min-width` media queries in a syntax pre-2023 browsers
+  ignore). Do not remove either without a `compare_dist.py` run
+- Astro 7 keeps whitespace between elements inside a `{...}` expression, which
+  earlier versions dropped. `RelatedArticles.astro` writes its byline spans on one
+  line for that reason
 - All article data flows: gnews query → Python → SQLite → JSON export → Astro build
 - Deduplication: check normalized title + source URL before processing
 - gnews returns direct article URLs — no redirect parsing needed
@@ -49,7 +59,7 @@ to GitHub Pages via GitHub Actions.
   pip-compile lock (exact pins, compiled on Linux/3.11, no hashes) and the only
   file CI installs. Dependabot proposes weekly grouped upgrades; recompile command
   is in scripts/README.md
-- Node.js 22+ with Astro (CI runs 22; 22.12 is the floor Astro 6 and 7 need). `site/package.json` pins exact versions (`site/.npmrc` sets
+- Node.js 22+ with Astro 7 (CI runs 22; 22.23.4 is the floor Astro 7.5 declares, and local comparisons should run on Node 22 too). `site/package.json` pins exact versions (`site/.npmrc` sets
   `save-exact`); Dependabot proposes weekly grouped npm upgrades too
 - SQLite3 (standard library)
 - GitHub Actions for CI/CD. The daily run (cron `17 5 * * *`) has two jobs:

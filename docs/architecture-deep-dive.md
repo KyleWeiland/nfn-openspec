@@ -17,7 +17,7 @@
 
 ## What Is This?
 
-NoFrills.news is a fully automated news aggregation platform. A Python pipeline discovers articles via Google News, extracts and summarizes them with NLP, stores them in SQLite, and exports JSON that an Astro static site consumes at build time. GitHub Actions orchestrates the daily cycle and deploys to GitHub Pages. Zero JavaScript is shipped to the browser.
+NoFrills.news is a fully automated news aggregation platform. A Python pipeline discovers articles via Google News, extracts and summarizes them with NLP, stores them in SQLite, and exports JSON that an Astro static site consumes at build time. GitHub Actions orchestrates the daily cycle and deploys to GitHub Pages. The only JavaScript shipped to the browser is about 17 KB of Astro's own navigation runtime (client router and link prefetching).
 
 ## High-Level System Diagram
 
@@ -71,7 +71,7 @@ NoFrills.news is a fully automated news aggregation platform. A Python pipeline 
 │     ArticleCard.astro  (title, date, truncated summary, badge)     │
 │     Pagination.astro   (prev/next + smart page number truncation)  │
 │                                                                     │
-│   Output: site/dist/   → pure HTML, ZERO JavaScript shipped        │
+│   Output: site/dist/   → static HTML + ~17 KB navigation runtime   │
 └──────────────────────────────┬──────────────────────────────────────┘
                                │ deploy artifact
                                ▼
@@ -119,7 +119,7 @@ NoFrills.news is a fully automated news aggregation platform. A Python pipeline 
 | Text extraction | `Newspaper4k` + `lxml_html_clean` | Full-text + NLP in one library |
 | Summarization | NLTK (`punkt_tab`) | Bundled with Newspaper4k's `.nlp()` |
 | Storage | SQLite3 (stdlib) | Zero infrastructure, committed to repo |
-| Frontend | Astro 4 (static mode) | Zero JS, pre-rendered, fast |
+| Frontend | Astro 7 (static mode) | Pre-rendered, no framework JS, fast |
 | Styling | Vanilla CSS with custom properties | Light/dark mode, responsive, WCAG-compliant |
 | CI/CD | GitHub Actions | Free tier, daily cron + manual dispatch |
 | Hosting | GitHub Pages | Free, automatic from Actions |
@@ -128,7 +128,7 @@ NoFrills.news is a fully automated news aggregation platform. A Python pipeline 
 
 1. **SQLite committed to git** — Intentional simplicity. No external DB service, full history in git. Trade-off: binary blob growth over time. Fine at ~250 articles; revisit at 10k+.
 
-2. **Zero JS shipped** — Astro `output: 'static'` means every page is pre-rendered HTML. No client-side search, no dynamic filtering. Pagination is statically generated.
+2. **No application JS shipped** — Astro `output: 'static'` means every page is pre-rendered HTML; the only scripts are Astro's client router and prefetch runtime (~17 KB). No client-side search, no dynamic filtering. Pagination is statically generated.
 
 3. **Deduplication is two-tier** — First checks exact `source_url` match, then `normalized_title + source_url`. Pragmatic, not perfect (won't catch same article under different URLs).
 
@@ -700,7 +700,7 @@ All dates are stored as ISO 8601 strings (`"2026-04-04T14:32:00"`) in both SQLit
 
 ## Overview
 
-The frontend is a pure static site built with Astro 4. It reads JSON data at build time, generates all HTML pages via `getStaticPaths()`, and ships zero JavaScript to the browser. The design system uses CSS custom properties for theming with automatic light/dark mode support.
+The frontend is a pure static site built with Astro 7. It reads JSON data at build time, generates all HTML pages via `getStaticPaths()`, and ships no JavaScript of its own: only Astro's client router and prefetch runtime (~17 KB). The design system uses CSS custom properties for theming with automatic light/dark mode support.
 
 ```
 data/articles.json ──┐
@@ -714,17 +714,25 @@ data/categories.json ┘
 ```javascript
 export default defineConfig({
   output: 'static',           // Pure SSG — no runtime server
-  base: '/nfn-openspec/',     // GitHub Pages subpath
-  build: { assets: '_assets' }
+  site: 'https://nofrills.news',
+  base: '/',                  // Custom domain root
+  build: { assets: '_assets' },
+  compressHTML: true,         // Astro 7's 'jsx' default drops spaces between inline elements
+  vite: { build: { cssTarget: ['chrome87', 'edge88', 'firefox78', 'safari14'] } },
+                              // Keeps min-width media queries; Astro 7's default breaks pre-2023 browsers
+  prefetch: { prefetchAll: true, defaultStrategy: 'viewport' }
 });
 ```
 
+Both `compressHTML` and `cssTarget` hold the output to what the site produced before the Astro 7 upgrade; see
+`openspec/changes/` (or the archive) `astro-7-upgrade/design.md` for the evidence.
+
 **`package.json`:**
-- Runtime: `astro@4.16.19`
-- Dev: `@astrojs/check@0.9.8`, `typescript@5.9.3`
+- Runtime: `astro@7.5.1`
+- Dev: `@astrojs/check@0.9.12`, `typescript@5.9.3` (`@astrojs/check` does not accept TypeScript 7)
 - Exact pins (`site/.npmrc` sets `save-exact`); Dependabot proposes weekly upgrades
 - Build command: `astro check && astro build` (type-check, then build)
-- Engine: Node.js >= 22.12
+- Engine: Node.js >= 22.23.4
 
 **`tsconfig.json`:**
 - Extends `astro/tsconfigs/strict` (strictest type checking)
@@ -1083,9 +1091,9 @@ The Astro build generates a `site/dist/` directory with:
 - ~250+ article detail pages
 - ~50+ category archive pages
 - 1 static 404 page
-- CSS bundle in `_assets/`
+- One CSS bundle and three small scripts in `_assets/` (client router, prefetch, and a 47-byte loader; ~17 KB together)
 
-Total output: pure HTML + CSS. No JavaScript files. No runtime dependencies. Served entirely from GitHub Pages CDN.
+Total output: HTML, CSS and Astro's navigation runtime. No application JavaScript, no runtime dependencies. Served entirely from GitHub Pages CDN.
 
 ## Environment Variables
 

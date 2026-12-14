@@ -55,6 +55,10 @@ A change to the Astro version or its build configuration SHALL leave the set of 
 - **WHEN** the site is built before and after a framework upgrade
 - **THEN** every vendor-prefixed property and value in the stylesheet before the upgrade MUST still be present after it
 
+#### Scenario: Browser support preserved
+- **WHEN** the site is built before and after a framework upgrade
+- **THEN** the stylesheet MUST NOT use syntax that the browsers targeted before the upgrade do not support, such as range-syntax media queries in place of min-width
+
 #### Scenario: Markup differences explained
 - **WHEN** the two builds differ in markup, other attribute values, assets or inline code
 - **THEN** each group of differences MUST be explained before the upgrade is merged

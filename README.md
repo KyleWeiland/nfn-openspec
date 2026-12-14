@@ -69,21 +69,21 @@ No API key is required. `gnews` queries Google News directly and returns direct 
   - `lxml_html_clean` — HTML sanitization (Newspaper4k dependency)
   - `requests` — HTTP requests
 - **Node.js 22+** — Frontend tooling
-  - `Astro` — Static site generator (static output mode)
+  - `Astro 7` — Static site generator (static output mode)
 - **SQLite3** — Database (standard library, no separate installation)
 - **GitHub Actions** — CI/CD automation
 - **GitHub Pages** — Static site hosting
 
 ### A note on JavaScript
 
-The site ships no client-side framework and no interactive components. The only JavaScript in the build is Astro's prefetch runtime (~17 KB total), enabled by `prefetch.prefetchAll` in `site/astro.config.mjs`, which preloads linked pages for instant navigation. Removing that option produces a build with zero JavaScript, at the cost of the instant navigation.
+The site ships no client-side framework and no interactive components. The only JavaScript in the build is about 17 KB of Astro's own navigation runtime: the client router (`<ClientRouter />` in `BaseLayout.astro`, ~14.6 KB) and link prefetching (`prefetch.prefetchAll` in `site/astro.config.mjs`, ~2.5 KB). Together they swap pages without a full reload and preload linked pages. Removing both produces a build with zero JavaScript, at the cost of the instant navigation.
 
 ## Quick Start
 
 ### Prerequisites
 
 - Python 3.11 or higher
-- Node.js 22.12 or higher
+- Node.js 22.23.4 or higher (Astro 7.5's minimum; CI builds on Node 22)
 - Git
 
 ### Clone and Setup

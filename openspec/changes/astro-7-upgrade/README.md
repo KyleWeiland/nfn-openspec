@@ -4,8 +4,10 @@ The commands for working through `tasks.md`, in order. Why each step exists is i
 `design.md`; this file is only the how. Run `/opsx:apply astro-7-upgrade` to have
 Claude walk the task list with you, or follow it by hand.
 
-Status on 2026-12-14: planning and preparation. `scripts/compare_dist.py` has been
-tightened and tested (task 1.2); no site code has been changed on this branch.
+Status on 2026-12-14: the upgrade is done on this branch through Astro 7.5.1 and the
+docs (task groups 1 to 4, except the browser check 4.7). Results are at the end of
+`design.md`. What follows is the record of how it was done; three things turned out
+differently from the plan and are noted where they apply.
 
 ## Before you start
 
@@ -87,7 +89,12 @@ split and a small inline script may appear on every page. Note the sizes.
 
 Upgrade guide: https://docs.astro.build/en/guides/upgrade-to/v6/
 
-No edits are expected. Watch for: category pagination links (`Pagination.astro` builds
+No edits are expected. As it happened, this step changed 15 "read original" links:
+Astro 6 escapes `"` and `&` in attribute values, which fixes links Astro 4 and 5 cut
+off at the first quote (design.md, decision 10). The comparison fails on exactly
+those pages from here on; anything else in "Links and labels" is a real problem.
+
+Watch for: category pagination links (`Pagination.astro` builds
 them from `Astro.url.pathname`, whose encoding rules changed; the "Links and labels"
 section must be identical) and the CSS asset.
 
@@ -126,6 +133,12 @@ Upgrade guide: https://docs.astro.build/en/guides/upgrade-to/v7/
    ```bash
    diff <(tr '}' '\n' < BEFORE/_assets/*.css) <(tr '}' '\n' < AFTER/_assets/*.css)
    ```
+
+As it happened: 0.9.10 failed on Astro 7 and 0.9.12 passed without an override; the
+compiler rejected nothing; `RelatedArticles.astro` needed its byline spans on one line
+(decision 9); and `cssTarget` was set to `['chrome87', 'edge88', 'firefox78',
+'safari14']`, not the list above, because the default rewrote the media queries
+(decision 8).
 
 Watch for: the vendor-prefix list in the Assets section (five tokens before, the same
 five after), the CSS diff (Lightning CSS rewrites colours), the script assets (the
