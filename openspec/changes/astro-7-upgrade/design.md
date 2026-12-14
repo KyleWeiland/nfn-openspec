@@ -370,4 +370,4 @@ Astro 4.
 moderate after, all one `css-what` issue reached through `svgo`, which Astro 7.5.1
 itself depends on. The site optimises no SVGs.
 
-Not yet done: the browser check (task 4.7) and everything in group 5 from the PR on.
+Browser check (task 4.7) done by hand on 2026-12-14: no differences seen. Not yet done: group 5 from the PR on.
