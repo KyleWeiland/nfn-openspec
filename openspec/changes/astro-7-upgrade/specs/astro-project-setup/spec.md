@@ -10,8 +10,8 @@ The system SHALL include necessary npm dependencies for Astro static site genera
 - **THEN** astro package MUST be listed in dependencies
 
 #### Scenario: Supported Astro release
-- **WHEN** package.json is read
-- **THEN** the pinned astro version MUST belong to a major release line that still receives security fixes
+- **WHEN** the astro version in package.json is changed
+- **THEN** the new version MUST belong to a major release line that receives security fixes at the time of the change
 
 #### Scenario: Node version requirement
 - **WHEN** package.json is read
@@ -47,8 +47,16 @@ A change to the Astro version or its build configuration SHALL leave the set of 
 - **WHEN** the site is built from the same data before and after a framework upgrade
 - **THEN** the visible text of every page MUST be identical, ignoring build-time-relative timestamps
 
+#### Scenario: Same links and labels after an upgrade
+- **WHEN** the site is built from the same data before and after a framework upgrade
+- **THEN** every link target, metadata value and element label (title, alt, aria-label) MUST be identical on every page
+
+#### Scenario: Vendor-prefixed styles preserved
+- **WHEN** the site is built before and after a framework upgrade
+- **THEN** every vendor-prefixed property and value in the stylesheet before the upgrade MUST still be present after it
+
 #### Scenario: Markup differences explained
-- **WHEN** the two builds differ in markup, assets or inline code
+- **WHEN** the two builds differ in markup, other attribute values, assets or inline code
 - **THEN** each group of differences MUST be explained before the upgrade is merged
 
 ## REMOVED Requirements

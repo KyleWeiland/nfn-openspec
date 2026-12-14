@@ -40,7 +40,7 @@ The system SHALL include necessary npm dependencies for Astro static site genera
 
 #### Scenario: Node version requirement
 - **WHEN** package.json is read
-- **THEN** engines.node MUST specify version 20 or higher
+- **THEN** engines.node MUST specify version 22.12 or higher
 
 ### Requirement: Build and dev scripts
 The system SHALL provide npm scripts for development and production builds.

@@ -22,15 +22,23 @@ and the daily workflow can redeploy a build on its own.
 - `tsconfig.json` gains the `include`/`exclude` entries Astro 5 expects; the empty
   `src/env.d.ts` is deleted; `.astro/settings.json` stops being tracked (the directory
   is already gitignored).
-- `@astrojs/check` moves to a version that works with the Astro 7 toolchain.
-  TypeScript stays on 5.9.x (`@astrojs/check` does not accept TypeScript 7).
+- `@astrojs/check` stays on 0.9.10 if it works with Astro 7, and otherwise moves to
+  the nearest version or override that does (design.md, decision 5). TypeScript stays
+  on 5.9.x (`@astrojs/check` does not accept TypeScript 7).
+- `scripts/compare_dist.py` is tightened before any upgrade step: it now fails on a
+  space lost between inline elements, on a changed link target or label, and on a
+  dropped CSS vendor prefix, none of which it could see before. It gains its own
+  tests (`scripts/test_compare_dist.py`), which CI runs.
+- `astro.config.mjs` sets `vite.build.cssTarget` only if the Astro 7 minifier drops a
+  vendor prefix the stylesheet needs (`-webkit-line-clamp` and four others).
 - **BREAKING** (contributors only): `engines.node` rises from `>=22.12.0` to
   `>=22.23.4`, the floor Astro 7.5 declares. CI already runs 22.23.5.
 - Any template markup the stricter Astro 7 compiler rejects is corrected.
 - README, CLAUDE.md and the architecture deep-dive name the new versions, and their
   description of the JavaScript the site ships is corrected (see design.md, Context).
 
-Nothing a reader sees is intended to change: same URLs, same text, same styling.
+Nothing a reader sees is intended to change: same URLs, same text, same links, same
+styling.
 
 ## Capabilities
 
@@ -51,14 +59,17 @@ _None._
 - **Files changed:** `site/package.json`, `site/package-lock.json`,
   `site/astro.config.mjs`, `site/tsconfig.json`, `site/src/layouts/BaseLayout.astro`,
   `site/src/env.d.ts` (deleted), `site/.astro/settings.json` (untracked), possibly
-  other `site/src/**/*.astro` files if the Astro 7 compiler flags them; `README.md`,
-  `CLAUDE.md`, `docs/architecture-deep-dive.md`.
-- **Not changed:** the Python pipeline, the database, the exported JSON, both
-  workflows (they already request Node 22).
+  other `site/src/**/*.astro` files if the Astro 7 compiler flags them;
+  `scripts/compare_dist.py`, `scripts/test_compare_dist.py` (new), `scripts/README.md`,
+  `.github/workflows/dependency-check.yml` (the unit-test step runs the new tests);
+  `README.md`, `CLAUDE.md`, `docs/architecture-deep-dive.md`.
+- **Not changed:** the Python pipeline, the database, the exported JSON, the daily
+  workflow (it already requests Node 22).
 - **Local development:** Node 22.23.4 or newer is required to install and build.
-- **Verification:** `python scripts/compare_dist.py --build main HEAD` after each
-  major; Dependency Check's `site-build` job on the PR; a manual `workflow_dispatch`
+- **Verification:** `python scripts/compare_dist.py --build <baseline> HEAD` on Node 22
+  after each major; Dependency Check's `site-build` job on the PR; a manual `workflow_dispatch`
   with `skip_fetch` after merge.
 - **Rollback:** revert the merge commit and run the daily workflow with `skip_fetch`.
   No data is touched, so a rollback loses nothing.
-- **Follow-ups this unblocks:** close Dependabot PR #16; re-run `npm audit`.
+- **Follow-ups this unblocks:** re-run `npm audit`; close Dependabot PR #16 if the
+  upgrade moves `@astrojs/check` past it.
