@@ -4,28 +4,28 @@
 #
 #    pip-compile --no-emit-index-url --output-file=requirements.txt --strip-extras requirements.in
 #
-anyio==4.15.1
+anyio==4.16.0
     # via httpx
 beautifulsoup4==4.15.0
     # via
     #   gnews
     #   newspaper4k
-brotli==1.2.0
+brotli==1.2.1
     # via newspaper4k
-certifi==2026.10.19
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
     #   requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-click==8.5.0
+click==8.5.1
     # via nltk
-cloudpickle==3.1.2
+cloudpickle==3.1.3
     # via joblib
 defusedxml==0.7.1
     # via nltk
-dnspython==2.9.0
+dnspython==2.9.2
     # via gnews
 feedparser==6.0.14
     # via
@@ -33,7 +33,7 @@ feedparser==6.0.14
     #   newspaper4k
 feedparser-sgmllib==2.1.0
     # via feedparser
-filelock==4.2.4
+filelock==4.5.3
     # via tldextract
 gnews==0.8.6
     # via -r requirements.in
@@ -47,11 +47,11 @@ hpack==4.2.0
     # via h2
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via googlenewsdecoder
 hyperframe==6.1.0
     # via h2
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   httpx
@@ -59,7 +59,7 @@ idna==3.20
     #   tldextract
 joblib==1.6.0
     # via nltk
-lxml==6.1.3
+lxml==6.2.1
     # via
     #   lxml-html-clean
     #   newspaper4k
@@ -77,9 +77,9 @@ pillow==13.0.0
     # via newspaper4k
 python-dateutil==2.9.0.post0
     # via newspaper4k
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via newspaper4k
-regex==2026.9.29
+regex==2026.12.10
     # via nltk
 requests==2.34.2
     # via
@@ -90,13 +90,13 @@ requests==2.34.2
     #   tldextract
 requests-file==3.0.1
     # via tldextract
-selectolax==1.0.1
+selectolax==1.0.2
     # via googlenewsdecoder
 six==1.17.0
     # via python-dateutil
 socksio==1.0.0
     # via httpx
-soupsieve==3.0.3
+soupsieve==4.1.5
     # via beautifulsoup4
 tldextract==5.4.0
     # via newspaper4k
