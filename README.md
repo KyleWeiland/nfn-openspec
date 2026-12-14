@@ -226,7 +226,7 @@ The site updates automatically every day via GitHub Actions:
 
 ```
 ┌──────────────┐
-│  Daily Cron  │  6:00 AM UTC
+│  Daily Cron  │  5:17 AM UTC
 │  Trigger     │
 └──────┬───────┘
        │
@@ -256,7 +256,7 @@ The site updates automatically every day via GitHub Actions:
 └──────────────────────┘
 ```
 
-**Schedule:** Daily at 6:00 AM UTC
+**Schedule:** Daily at 5:17 AM UTC (GitHub may start it later; off the hour to keep that delay short)
 
 **Workflow file:** `.github/workflows/daily-build.yml`
 

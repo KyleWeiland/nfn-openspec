@@ -23,7 +23,7 @@ NoFrills.news is a fully automated news aggregation platform. A Python pipeline 
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                    GitHub Actions (Daily 6:00 UTC)                   │
+│                    GitHub Actions (Daily 5:17 UTC)                   │
 │                    + Manual Dispatch Option                          │
 └──────────────────────────────┬──────────────────────────────────────┘
                                │ triggers
@@ -151,7 +151,7 @@ FATAL (pipeline halts):          GRACEFUL (skip & continue):
 ## CI/CD Workflow
 
 ```
-Trigger: cron 0 6 * * * UTC  OR  manual dispatch (with optional skip_fetch flag)
+Trigger: cron 17 5 * * * UTC  OR  manual dispatch (with optional skip_fetch flag)
     │
     ├── Setup Python 3.11 + pip cache
     ├── pip install -r scripts/requirements.txt  (pinned lock)
@@ -160,9 +160,13 @@ Trigger: cron 0 6 * * * UTC  OR  manual dispatch (with optional skip_fetch flag)
     ├── Setup Node 22 + npm cache
     ├── cd site && npm ci && npm run build
     ├── git commit data/ with [skip ci] tag  (only if changes)
-    └── Deploy site/dist/ → GitHub Pages
+    └── Upload site/dist/ as the Pages artifact
 
-report-status job (after every non-cancelled run)
+deploy job (same run, starts when the job above succeeds)
+    └── Deploy the artifact → GitHub Pages  (one retry after 30 s)
+        A failed deploy can be re-run on its own ("Re-run failed jobs")
+
+report-status job (after every non-cancelled run; either job failing counts)
     ├── failure → open a "pipeline-failure" issue mentioning the maintainers,
     │             or comment on the one already open
     └── success → comment on and close any open pipeline-failure issue

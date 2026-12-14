@@ -1,9 +1,11 @@
 name: Daily Article Update and Deployment
 
 on:
-  # Daily at 6 AM UTC
+  # Daily at 05:17 UTC. Off the top of the hour on purpose: GitHub queues scheduled
+  # runs behind everyone else's `0 * * * *` jobs, and ours were starting 7-16 hours
+  # late (and skipped outright on 2026-12-01).
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '17 5 * * *'
 
   # Allow manual trigger
   workflow_dispatch:
@@ -31,16 +33,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # 1. Checkout repo with full history for push back
+      # 1. Checkout repo. A shallow clone (the default) is enough to commit and push
+      # back; full history meant downloading every past copy of data/articles.db.
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
-          fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
 
       # 2. Set up Python 3.11+ with pip caching
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -63,7 +65,7 @@ jobs:
 
       # 6. Set up Node.js 22 with npm caching (Node 20 reached end of life 2026-04-30)
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '22'
           cache: 'npm'
@@ -109,31 +111,56 @@ jobs:
 
       # 10. Configure GitHub Pages
       - name: Configure Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v6
 
-      # 11. Upload artifact for Pages deployment
+      # 11. Upload artifact for Pages deployment (the deploy job picks it up)
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: 'site/dist'
 
-      # 12. Deploy to GitHub Pages
+  # Deploys the artifact uploaded above. It starts as soon as fetch-and-build
+  # succeeds, in the same run. It is a separate job because deploying in the same job
+  # looked the artifact up ~0.4 s after the upload finished, and the artifact listing
+  # had not always caught up ("No artifacts named github-pages were found": 7 failed
+  # runs, 2026-11-23 to 2026-12-11). If this job fails, "Re-run failed jobs" redeploys
+  # the same build without fetching articles again (the artifact is kept for a day).
+  deploy:
+    needs: fetch-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
+
+    steps:
+      # A failed first attempt does not fail the job; the second attempt decides.
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before the second attempt
+        if: ${{ steps.deployment.outcome == 'failure' }}
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (second attempt)
+        id: deployment_retry
+        if: ${{ steps.deployment.outcome == 'failure' }}
+        uses: actions/deploy-pages@v5
 
   # Report failures as a GitHub issue that mentions the maintainers, and close it
-  # on the next success. Runs even when fetch-and-build fails; skipped when cancelled.
+  # on the next success. Runs even when fetch-and-build or deploy fails; skipped when
+  # either was cancelled. A failure in either job counts as a failed run.
   report-status:
-    needs: fetch-and-build
-    if: ${{ always() && needs.fetch-and-build.result != 'cancelled' }}
+    needs: [fetch-and-build, deploy]
+    if: ${{ always() && !contains(needs.*.result, 'cancelled') }}
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_REPO: ${{ github.repository }}
       MAINTAINERS: '@KyleWeiland @Darthmaul'
       LABEL: pipeline-failure
-      RESULT: ${{ needs.fetch-and-build.result }}
+      RESULT: ${{ contains(needs.*.result, 'failure') && 'failure' || needs.deploy.result }}
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       EVENT: ${{ github.event_name }}
       SHA: ${{ github.sha }}
