@@ -10,6 +10,10 @@ export default defineConfig({
   build: {
     assets: '_assets'
   },
+  // Astro 7 changed the default to 'jsx', which removes the whitespace between
+  // inline elements (React's rules): the nav links and the "date · source"
+  // bylines would run together. true keeps HTML's rules, as in Astro 4 to 6.
+  compressHTML: true,
   prefetch: {
     prefetchAll: true,
     defaultStrategy: 'viewport',
