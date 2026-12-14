@@ -52,15 +52,19 @@ to GitHub Pages via GitHub Actions.
 - Node.js 22+ with Astro (CI runs 22; 22.12 is the floor Astro 6 and 7 need). `site/package.json` pins exact versions (`site/.npmrc` sets
   `save-exact`); Dependabot proposes weekly grouped npm upgrades too
 - SQLite3 (standard library)
-- GitHub Actions for CI/CD. A failed daily run opens (or comments on) a
+- GitHub Actions for CI/CD. The daily run (cron `17 5 * * *`) has two jobs:
+  `fetch-and-build` commits the data and uploads the Pages artifact, then `deploy`
+  publishes it. A failed deploy can be re-run alone ("Re-run failed jobs") within a
+  day. Dependabot also proposes weekly action bumps, majors included
+- A failed daily run opens (or comments on) a
   `pipeline-failure` issue mentioning @KyleWeiland and @Darthmaul; the next success
   closes it
 - GitHub Pages for hosting
 
 ## Known Issues
-- `data/articles.db` is committed every run and is ~52 MB, past GitHub's 50 MB
-  advisory. It reaches the hard 100 MB per-file limit in roughly 6-12 months, after
-  which the daily push fails
+- `data/articles.db` is committed every run and is ~64 MB (2026-12), past GitHub's
+  50 MB advisory. At ~76 KB/day it reaches the hard 100 MB per-file limit around
+  early 2028, after which the daily push fails
 
 ## Testing
 - Test pipeline locally before pushing: `python scripts/fetch_articles.py`

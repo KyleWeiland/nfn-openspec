@@ -40,3 +40,20 @@ updates:
         applies-to: version-updates
         patterns:
           - "*"
+
+  # The actions used by .github/workflows. Majors are NOT ignored here: an action's
+  # major tag (v4 -> v5) is the only way it updates, and they fell four majors behind
+  # without this. dependency-check.yml runs on workflow changes, which exercises the
+  # checkout/setup actions; the Pages actions only run in the daily workflow, so run
+  # it once by hand (skip_fetch) after merging a bump to those.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 2
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      github-actions:
+        patterns:
+          - "*"

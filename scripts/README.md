@@ -38,6 +38,12 @@ docker run --rm -v "$PWD/scripts":/w -w /w python:3.11 sh -c \
 (On Git Bash for Windows, prefix the command with `MSYS_NO_PATHCONV=1` and use
 `"$(pwd -W)/scripts"`.) Commit both files together.
 
+Dependabot only bumps the packages named in `requirements.in`, so the transitive pins
+go stale. Refresh them every couple of months by adding `--upgrade` to the command
+above (or `--upgrade-package <name>` for one package), then run the unit tests and
+`smoke_test.py`. Read the diff before committing: a package that appears for the
+first time is a new dependency someone upstream added, and deserves a look.
+
 To bump a single package without re-resolving everything, add
 `--upgrade-package <name>` to the `pip-compile` command.
 
