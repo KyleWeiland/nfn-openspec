@@ -68,15 +68,17 @@ to GitHub Pages via GitHub Actions.
 
 ## Testing
 - Test pipeline locally before pushing: `python scripts/fetch_articles.py`
-- Unit tests: `python -m pytest scripts/test_pipeline.py -q` (slugs, the slug
-  migration, dedupe, junk detection, dates, config). CI runs them in the
+- Unit tests: `python -m pytest scripts/test_pipeline.py scripts/test_compare_dist.py -q`
+  (slugs, the slug migration, dedupe, junk detection, dates, config; and what the
+  build comparison must catch). CI runs them in the
   `import-check` job on every PR touching `scripts/`
 - After a dependency change, run `python smoke_test.py` from `scripts/` (or
   `--offline` for just the tokenizer and summarizer). CI runs it as the
   `pipeline-smoke` job in dependency-check.yml on every PR touching `scripts/`
 - Before merging anything that changes the renderer (Astro upgrades, template
-  edits), run `python scripts/compare_dist.py --build main HEAD`. Paths and visible
-  text must be identical; every markup group it reports must be explained
+  edits), run `python scripts/compare_dist.py --build main HEAD`. Paths, visible
+  text, and links and labels must be identical; every other group it reports must
+  be explained
 - Export and preview: `./scripts/run_local.sh`, or `python scripts/export_for_astro.py`
   then `cd site && npm run dev`
 - The committed `data/articles.db` is already populated, so no seed data is needed

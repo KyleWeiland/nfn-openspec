@@ -308,6 +308,7 @@ nfn-openspec/
 │   ├── database.py              # SQLite operations and schema migration
 │   ├── config.py                # Configuration loader
 │   ├── test_pipeline.py         # Unit tests (pytest, run in CI)
+│   ├── test_compare_dist.py     # Unit tests for compare_dist.py (run in CI)
 │   ├── smoke_test.py            # Runtime smoke test for dependency PRs
 │   ├── compare_dist.py          # Diff two site builds
 │   ├── requirements.in          # Direct Python dependencies (edit this)

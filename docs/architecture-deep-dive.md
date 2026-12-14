@@ -187,6 +187,7 @@ nfn-openspec/
 │   ├── export_for_astro.py           # JSON export for frontend
 │   ├── config.py                     # Configuration loading & validation
 │   ├── test_pipeline.py              # Unit tests (pytest, run in CI)
+│   ├── test_compare_dist.py          # Unit tests for compare_dist.py (run in CI)
 │   ├── smoke_test.py                 # Runtime smoke test (run in CI)
 │   ├── compare_dist.py               # Diff two site builds
 │   ├── fixtures/smoke_article.html   # Fixture for the smoke test
@@ -566,7 +567,7 @@ Exercises what an import cannot: the NLTK tokenizer download, Newspaper4k summar
 
 ### compare_dist.py — Build Comparison
 
-Compares two `site/dist/` folders, or builds two git refs in temporary worktrees, and reports page-path differences, asset sizes, visible-text differences and markup differences grouped by cause. The review tool for Astro upgrades and template changes; see `scripts/README.md`.
+Compares two `site/dist/` folders, or builds two git refs in temporary worktrees, and reports page-path differences, asset sizes, dropped CSS vendor prefixes, visible-text differences (whitespace-sensitive between inline elements), link and label differences, and markup differences grouped by cause. The review tool for Astro upgrades and template changes; see `scripts/README.md`.
 
 ---
 
