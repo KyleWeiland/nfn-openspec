@@ -14,22 +14,37 @@ What it reports, in order:
   2. Assets: size of every file under _assets/ with the content hash in its
      name normalised, plus totals per extension, so a jump in shipped JS is
      visible.
+     Vendor-prefixed CSS tokens (-webkit-line-clamp and friends) are listed,
+     because a minifier that drops one changes rendering without changing
+     anything else this script can see. Files outside _assets/ that are not
+     HTML must be byte-identical.
   3. Visible text: the rendered text of every common HTML page, after stripping
-     tags, scripts and styles. Any difference here is a content regression.
-  4. Markup: the tag skeleton of every common HTML page (tag names and
+     tags, scripts and styles. Inline tags (<span>, <a>, ...) are removed
+     without leaving a space, so whitespace lost between two inline elements
+     shows up as two words running together. Any difference here is a content
+     regression.
+  4. Links and labels: the attribute values a reader depends on -- where every
+     <a> points, <meta> content, title/alt/aria-label text, image sources.
+     Grouped by which attributes changed. Any difference here is a regression.
+  5. Markup: the tag skeleton of every common HTML page (tag names and
      attribute names, values dropped). Differences are grouped by their diff
      signature, so a template change that touches 18,000 article pages shows as
      one group with a sample, not 18,000 lines.
-  5. Inline code: the set of distinct inline <script> and <style> bodies across
+  6. Other attribute values: everything section 4 leaves out (class, script
+     src, stylesheet href, data-*), grouped the same way.
+  7. Inline code: the set of distinct inline <script> and <style> bodies across
      the whole build, so a new runtime script or a changed scoped style stands
      out once rather than per page.
 
 Normalised before comparing: hashed asset filenames, Astro's scoped-style
 hashes (data-astro-cid-*, astro-* classes), and relative timestamps such as
-"3h ago", which depend on build time.
+"3h ago", which depend on build time. In sections 4 and 6 a URL under /_assets/
+is reduced to its extension, since section 2 already reports renamed assets.
 
-Exit status: 1 when the path sets differ or any visible text differs; with
---strict, also when any markup or inline code differs. 0 otherwise.
+Exit status: 1 when the path sets differ, any visible text differs, any link or
+label differs, a non-asset file differs, or a vendor-prefixed CSS token
+disappears; with --strict, also when any markup, other attribute value, asset
+or inline code differs. 0 otherwise.
 """
 
 import argparse
@@ -59,6 +74,29 @@ STYLE_BLOCK = re.compile(r"<style\b[^>]*>(.*?)</style>", re.S | re.I)
 TAG = re.compile(r"<(/?)([a-zA-Z][a-zA-Z0-9-]*)([^>]*)>")
 ATTR = re.compile(r"([a-zA-Z_:][-a-zA-Z0-9_:.]*)(?:\s*=\s*(?:\"[^\"]*\"|'[^']*'|[^\s\"'>]+))?")
 WS = re.compile(r"\s+")
+DECLARATION = re.compile(r"<!(?:--.*?--|[^>]*)>", re.S)
+ASSET_URL = re.compile(r"/_assets/[^\s\"'()]*?(\.[A-Za-z0-9]+)(?=$|[?#])")
+CSS_PREFIXED = re.compile(r"(?<![A-Za-z0-9_])-(?:webkit|moz|ms|o)-[a-z-]+")
+
+# Phrasing elements: a browser renders nothing between two of these unless the
+# source has whitespace there, so removing the tag must not invent a space.
+# Every other tag (block elements, <br>, <li>, <td>) separates words by itself.
+INLINE_TAGS = {
+    "a", "abbr", "b", "bdi", "bdo", "cite", "code", "data", "del", "dfn", "em", "i",
+    "ins", "kbd", "label", "mark", "q", "s", "samp", "small", "span", "strong", "sub",
+    "sup", "time", "u", "var", "wbr",
+}
+
+# Attribute values a reader depends on: (tag, attribute), with "*" for any tag.
+# A difference in one of these fails the comparison.
+READER_ATTRS = {
+    ("a", "href"), ("area", "href"), ("form", "action"), ("meta", "content"),
+    ("img", "src"), ("img", "srcset"), ("source", "src"), ("source", "srcset"),
+    ("iframe", "src"), ("base", "href"), ("html", "lang"),
+    ("*", "title"), ("*", "alt"), ("*", "aria-label"), ("*", "placeholder"),
+}
+# <link href> is reader-facing (canonical, icon, alternate) unless it loads a build asset.
+BUILD_LINK_RELS = {"stylesheet", "modulepreload", "preload", "prefetch"}
 
 # Attribute values that are structural rather than per-page: kept in the skeleton.
 KEEP_VALUES = {"rel", "type", "name", "property", "http-equiv", "charset", "lang", "as"}
@@ -72,16 +110,65 @@ def normalise(text):
     return text
 
 
+def _tag_gap(m):
+    return "" if m.group(2).lower() in INLINE_TAGS else " "
+
+
 def visible_text(norm):
     body = SCRIPT_BLOCK.sub(" ", norm)
     body = STYLE_BLOCK.sub(" ", body)
-    body = TAG.sub(" ", body)
+    body = DECLARATION.sub(" ", body)
+    body = TAG.sub(_tag_gap, body)
     return WS.sub(" ", html.unescape(body)).strip()
+
+
+def attribute_values(norm):
+    """Every attribute value on the page, in document order, split into the ones a
+    reader depends on (link targets, metadata, labels) and the rest. Each entry is
+    "tag@attr=value"."""
+    reader, other = [], []
+    for closing, name, attrs in TAG.findall(norm):
+        if closing:
+            continue
+        tag = name.lower()
+        pairs = []
+        for m in ATTR.finditer(attrs):
+            full = m.group(0)
+            if "=" not in full:
+                continue
+            value = html.unescape(full.split("=", 1)[1].strip().strip("\"'"))
+            pairs.append((m.group(1).lower(), ASSET_URL.sub(r"/_assets/*\1", value)))
+        rels = {v.lower() for a, v in pairs if a == "rel" for v in v.split()}
+        for attr, value in pairs:
+            entry = f"{tag}@{attr}={value}"
+            if (tag, attr) in READER_ATTRS or ("*", attr) in READER_ATTRS:
+                reader.append(entry)
+            elif tag == "link" and attr == "href" and not rels & BUILD_LINK_RELS:
+                reader.append(entry)
+            else:
+                other.append(entry)
+    return reader, other
+
+
+def attr_signature(diff):
+    """Group key for an attribute-value diff: which tag@attr pairs changed, not what
+    they changed to, so 23,000 pages with one broken link each form one group."""
+    return hashlib.sha1("\n".join(sorted({l[0] + l[1:].split("=", 1)[0] for l in diff})).encode()).hexdigest()[:10]
+
+
+def css_prefixed_tokens(dist_files):
+    """Vendor-prefixed properties and values in the build's stylesheets, with counts."""
+    counts = defaultdict(int)
+    for rel, path in dist_files.items():
+        if rel.endswith(".css"):
+            for token in CSS_PREFIXED.findall(path.read_text(encoding="utf-8", errors="replace")):
+                counts[token] += 1
+    return counts
 
 
 def skeleton(norm):
     """One line per tag: name plus attribute names, with a few structural values."""
-    lines = []
+    lines = [WS.sub(" ", d).lower() for d in DECLARATION.findall(norm) if not d.startswith("<!--")]
     for closing, name, attrs in TAG.findall(norm):
         if closing:
             lines.append(f"</{name.lower()}>")
@@ -229,6 +316,30 @@ def compare(dist_a, dist_b, sample, strict, show):
     if set(sizes_a) != set(sizes_b):
         strict_problems.append("asset set differs")
 
+    prefixed_a, prefixed_b = css_prefixed_tokens(files_a), css_prefixed_tokens(files_b)
+    print("  vendor-prefixed CSS tokens:")
+    if not prefixed_a and not prefixed_b:
+        print("    none in either build")
+    for token in sorted(set(prefixed_a) | set(prefixed_b)):
+        a, b = prefixed_a.get(token, 0), prefixed_b.get(token, 0)
+        note = "" if a == b else ("  <-- REMOVED" if b == 0 else "  <-- count changed")
+        print(f"    {token}: {a} -> {b}{note}")
+    lost = sorted(set(prefixed_a) - set(prefixed_b))
+    if lost:
+        problems.append("vendor-prefixed CSS removed: " + ", ".join(lost))
+    if any(prefixed_a.get(t, 0) != prefixed_b.get(t, 0) for t in set(prefixed_a) | set(prefixed_b)) and not lost:
+        strict_problems.append("vendor-prefixed CSS counts differ")
+
+    other_common = [p for p in common if not p.endswith(".html") and not p.startswith("_assets/")]
+    other_changed = [p for p in other_common if files_a[p].read_bytes() != files_b[p].read_bytes()]
+    print(f"\n== Other files (not HTML, not _assets/): {len(other_common):,} common ==")
+    if other_changed:
+        problems.append("non-asset files differ")
+        for p in other_changed[:show]:
+            print(f"  differs: {p}")
+    else:
+        print("byte-identical" if other_common else "none")
+
     # 3-5. html content
     chosen = html_common
     if sample and sample < len(html_common):
@@ -239,6 +350,10 @@ def compare(dist_a, dist_b, sample, strict, show):
     text_samples = {}
     markup_groups = defaultdict(list)
     markup_samples = {}
+    reader_groups = defaultdict(list)
+    reader_samples = {}
+    other_groups = defaultdict(list)
+    other_samples = {}
     scripts_a, scripts_b, styles_a, styles_b = set(), set(), set(), set()
 
     for rel in chosen:
@@ -272,6 +387,13 @@ def compare(dist_a, dist_b, sample, strict, show):
             sig = signature(diff)
             markup_groups[sig].append(rel)
             markup_samples.setdefault(sig, (rel, diff))
+        (ra, oa), (rb, ob) = attribute_values(na), attribute_values(nb)
+        for va, vb, groups, samples in ((ra, rb, reader_groups, reader_samples), (oa, ob, other_groups, other_samples)):
+            if va != vb:
+                diff = line_diff(va, vb)
+                sig = attr_signature(diff)
+                groups[sig].append(rel)
+                samples.setdefault(sig, (rel, diff))
 
     def print_groups(groups, samples):
         total = sum(len(v) for v in groups.values())
@@ -291,10 +413,24 @@ def compare(dist_a, dist_b, sample, strict, show):
     else:
         print("identical on every compared page")
 
+    print("\n== Links and labels (a href, meta content, title, alt, aria-label, ...) ==")
+    if reader_groups:
+        problems.append("links or labels differ")
+        print_groups(reader_groups, reader_samples)
+    else:
+        print("identical on every compared page")
+
     print("\n== Markup (tag skeleton) ==")
     if markup_groups:
         strict_problems.append("markup differs")
         print_groups(markup_groups, markup_samples)
+    else:
+        print("identical on every compared page")
+
+    print("\n== Other attribute values (class, script src, stylesheet href, ...) ==")
+    if other_groups:
+        strict_problems.append("other attribute values differ")
+        print_groups(other_groups, other_samples)
     else:
         print("identical on every compared page")
 
@@ -330,7 +466,7 @@ def main():
     parser.add_argument("--build", action="store_true", help="treat A and B as git refs and build each in a temporary worktree")
     parser.add_argument("--keep", action="store_true", help="with --build, keep the worktrees for inspection")
     parser.add_argument("--sample", type=int, default=0, help="compare only N randomly chosen HTML pages (seeded); paths and assets are always compared in full")
-    parser.add_argument("--strict", action="store_true", help="also fail on markup, asset or inline-code differences")
+    parser.add_argument("--strict", action="store_true", help="also fail on markup, other attribute value, asset or inline-code differences")
     parser.add_argument("--show", type=int, default=12, help="max examples per section")
     args = parser.parse_args()
 

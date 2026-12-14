@@ -22,8 +22,18 @@ to GitHub Pages via GitHub Actions.
 
 ## Key Conventions
 - No images or ads in the frontend
-- No client-side frameworks. The only JS in the build is Astro's ~17 KB prefetch
-  runtime, from `prefetch.prefetchAll` in site/astro.config.mjs
+- No client-side frameworks and no scripts of our own. The only JS in the build is
+  ~17 KB of Astro's navigation runtime: the client router (`<ClientRouter />` in
+  BaseLayout.astro) and link prefetching (`prefetch.prefetchAll` in
+  site/astro.config.mjs)
+- `site/astro.config.mjs` pins two things Astro 7 would otherwise change:
+  `compressHTML: true` (the `'jsx'` default removes whitespace between inline
+  elements, running nav links and bylines together) and `vite.build.cssTarget`
+  (the default rewrites `min-width` media queries in a syntax pre-2023 browsers
+  ignore). Do not remove either without a `compare_dist.py` run
+- Astro 7 keeps whitespace between elements inside a `{...}` expression, which
+  earlier versions dropped. `RelatedArticles.astro` writes its byline spans on one
+  line for that reason
 - All article data flows: gnews query → Python → SQLite → JSON export → Astro build
 - Deduplication: check normalized title + source URL before processing
 - gnews returns direct article URLs — no redirect parsing needed
@@ -49,7 +59,7 @@ to GitHub Pages via GitHub Actions.
   pip-compile lock (exact pins, compiled on Linux/3.11, no hashes) and the only
   file CI installs. Dependabot proposes weekly grouped upgrades; recompile command
   is in scripts/README.md
-- Node.js 22+ with Astro (CI runs 22; 22.12 is the floor Astro 6 and 7 need). `site/package.json` pins exact versions (`site/.npmrc` sets
+- Node.js 22+ with Astro 7 (CI runs 22; 22.23.4 is the floor Astro 7.5 declares, and local comparisons should run on Node 22 too). `site/package.json` pins exact versions (`site/.npmrc` sets
   `save-exact`); Dependabot proposes weekly grouped npm upgrades too
 - SQLite3 (standard library)
 - GitHub Actions for CI/CD. The daily run (cron `17 5 * * *`) has two jobs:
@@ -68,15 +78,17 @@ to GitHub Pages via GitHub Actions.
 
 ## Testing
 - Test pipeline locally before pushing: `python scripts/fetch_articles.py`
-- Unit tests: `python -m pytest scripts/test_pipeline.py -q` (slugs, the slug
-  migration, dedupe, junk detection, dates, config). CI runs them in the
+- Unit tests: `python -m pytest scripts/test_pipeline.py scripts/test_compare_dist.py -q`
+  (slugs, the slug migration, dedupe, junk detection, dates, config; and what the
+  build comparison must catch). CI runs them in the
   `import-check` job on every PR touching `scripts/`
 - After a dependency change, run `python smoke_test.py` from `scripts/` (or
   `--offline` for just the tokenizer and summarizer). CI runs it as the
   `pipeline-smoke` job in dependency-check.yml on every PR touching `scripts/`
 - Before merging anything that changes the renderer (Astro upgrades, template
-  edits), run `python scripts/compare_dist.py --build main HEAD`. Paths and visible
-  text must be identical; every markup group it reports must be explained
+  edits), run `python scripts/compare_dist.py --build main HEAD`. Paths, visible
+  text, and links and labels must be identical; every other group it reports must
+  be explained
 - Export and preview: `./scripts/run_local.sh`, or `python scripts/export_for_astro.py`
   then `cd site && npm run dev`
 - The committed `data/articles.db` is already populated, so no seed data is needed

@@ -91,16 +91,34 @@ python scripts/compare_dist.py --build main HEAD --sample 2000 --strict
 ```
 
 It reports, in order: pages present in only one build; asset sizes (hashes
-normalised) with totals per extension; visible-text differences; markup
-differences grouped by cause, so a template change across 18,000 article pages
-shows as one group with a sample diff; and the set of distinct inline scripts and
-styles. Hashed asset names, Astro's scoped-style hashes and relative timestamps
-("3h ago") are normalised before comparing.
+normalised) with totals per extension, and the vendor-prefixed CSS tokens in each
+build; visible-text differences; differences in links and labels (where each `<a>`
+points, `<meta>` content, `title`/`alt`/`aria-label` text); markup differences
+grouped by cause, so a template change across 18,000 article pages shows as one
+group with a sample diff; other attribute values (classes, script and stylesheet
+URLs); and the set of distinct inline scripts and styles. Hashed asset names,
+Astro's scoped-style hashes and relative timestamps ("3h ago") are normalised
+before comparing.
 
-Exit status is 1 when page paths or visible text differ. Markup, asset and
-inline-code differences are reported but only fail with `--strict`. For an Astro
-major, the expectation is: identical paths, identical text, and every markup group
-explained by the changelog.
+Visible text is whitespace-sensitive between inline elements: `<span>a</span>
+<span>b</span>` and `<span>a</span><span>b</span>` read as "a b" and "ab", because
+that is what a browser shows.
+
+Exit status is 1 when page paths, visible text, or links and labels differ, when a
+file outside `_assets/` differs, or when a vendor-prefixed CSS token disappears
+(a minifier dropping `-webkit-line-clamp` changes rendering and nothing else).
+Markup, other attribute values, asset and inline-code differences are reported but
+only fail with `--strict`. For an Astro major, the expectation is: identical
+paths, text and links, and every other reported group explained by the changelog.
+
+It reports stylesheet sizes, not rendering. To read a CSS change, add `--keep` and
+diff the two stylesheets after putting each rule on its own line:
+
+```bash
+diff <(tr '}' '\n' < BEFORE/_assets/*.css) <(tr '}' '\n' < AFTER/_assets/*.css)
+```
+
+Its own tests are in `scripts/test_compare_dist.py`.
 
 ## Usage
 
@@ -172,6 +190,7 @@ Edit `feeds.config.json` in the repository root to add or remove feeds:
 - `database.py` - SQLite database operations and schema migration
 - `export_for_astro.py` - JSON export for the Astro site
 - `test_pipeline.py` - Unit tests (pytest, run in CI)
+- `test_compare_dist.py` - Unit tests for `compare_dist.py` (pytest, run in CI)
 - `smoke_test.py` - Runtime smoke test for dependency changes (run in CI)
 - `compare_dist.py` - Diff two site builds (review tool for renderer changes)
 
