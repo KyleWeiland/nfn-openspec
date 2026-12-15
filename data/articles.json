@@ -5,10 +5,615 @@
     "source_url": "https://www.nature.com/collections/fiieegjbgi/about-the-collection",
     "summary": "This Collection is open for submissions from all authors on the condition that the manuscripts fall within the scope of the Collection and of Scientific Reports more generally.\nNarrative review articles are also welcomed, to our sister journal Scientific Reviews.\nAll manuscripts will be considered for publication according to the editorial policies of the specific journal through which they are submitted, namely Scientific Reports and Scientific Reviews.\nWhen submitting your manuscript to Scientific Reports or Scientific Reviews via our online submission system, please choose the appropriate Collection title from the drop-down menu on the submission form.\nPlease ensure that your manuscript is submitted before midnight GMT on the listed deadline date.",
     "category": "Image Recognition",
-    "published_date": "2027-06-09T00:00:00",
+    "published_date": "2026-10-13T13:05:34",
     "slug": "about-the-collection-incremental-learning-by-applied-soft-computing-nature",
     "extraction_method": "newspaper4k",
     "source_name": "nature.com"
+  },
+  {
+    "id": 22377,
+    "title": "GHL Geopark keeps national recognition, targets UNESCO listing",
+    "source_url": "https://newswav.com/article/ghl-geopark-keeps-national-recognition-targets-unesco-listing-A2612_dQQCGJ",
+    "summary": "SHAH ALAM, Dec 15 - It was a proud achievement for Gombak-Hulu Langat (GHL) Geopark when it kept its National Geopark status after a reassessment session in October, said Tourism Selangor.\nIt added that as manager of GHL Geopark, it plays an important role in coordinating the site’s development, reinforcing geotourism products, and encouraging community involvement through strategic collaborations.\n“Keeping the green card status is also an important achievement in preparing GHL Geopark to be nominated as a UNESCO Global Geopark by 2028.\nHe added that evaluators’ views, findings and suggestions will become an important guide to ensure GHL Geopark continues to grow progressively, inclusively and sustainably.\nGHL Geopark, a 1,120sqkm site under two District and Land Offices, three local councils’ purviews and comprising 20 main geosites, was first recognised as a National Geopark in 2022.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T22:05:47+08:00",
+    "slug": "ghl-geopark-keeps-national-recognition-targets-unesco-listing-newswav",
+    "extraction_method": "newspaper4k",
+    "source_name": "newswav.com"
+  },
+  {
+    "id": 22357,
+    "title": "Hyundai In-House Venture POEN to Supply Batteries for Waymo Self-Driving Cars",
+    "source_url": "https://www.thelec.net/news/articleView.html?idxno=16471",
+    "summary": "A South Korean company will supply battery packs for Level 4 fully autonomous vehicles operated by Waymo, the self-driving unit of Google parent Alphabet.\nRather than high-voltage propulsion packs, the order covers 12-volt (V) low-voltage batteries that power onboard electronics and autonomous driving systems.\n​According to industry sources on Dec. 15, Waymo is sourcing its new low-voltage batteries through South Korean partners.\nYura Corp. is handling the supply of automotive electronic components, while POEN is responsible for battery pack development and manufacturing.\n​Waymo has used 12V lead-acid batteries in its existing autonomous vehicles and will begin replacing them next year with lithium batteries of the same voltage.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-15T17:49:35+09:00",
+    "slug": "hyundai-in-house-venture-poen-to-supply-batteries-for-waymo-self-driving-cars-the-elec-korea",
+    "extraction_method": "newspaper4k",
+    "source_name": "thelec.net"
+  },
+  {
+    "id": 22361,
+    "title": "Opinion | Without Chinese competition, US carmakers may lose more than they gain",
+    "source_url": "https://www.scmp.com/opinion/china-opinion/article/3377933/without-chinese-competition-us-carmakers-may-lose-more-they-gain?pgtype=topic",
+    "summary": "Published: 4:30pm, 15 Dec 2026 On December 9, the US House of Representatives passed a bill that could keep major Chinese carmakers out of America until around 2042.\nThe Connected Vehicle Security Act of 2026 would impose its main restrictions for 15 years from enactment, with successive five-year extensions possible on national security grounds.\nIn 2024, the United States raised its Section 301 tariffs on electric vehicles and other Chinese products to 100 per cent.\nIn January 2025, the Commerce Department adopted a rule restricting connected vehicles – or vehicles equipped with internet access and wireless communication tech – and components with links to China.\nRegulators have reason to ask who can retrieve those records and who can change the software.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T16:30:06+08:00",
+    "slug": "opinion-without-chinese-competition-us-carmakers-may-lose-more-than-they-gain-south-china-morning",
+    "extraction_method": "newspaper4k",
+    "source_name": "scmp.com"
+  },
+  {
+    "id": 22401,
+    "title": "Reiza Claims Automobilista 2 Will Have the Most Advanced AI in Sim Racing",
+    "source_url": "https://boxthislap.org/automobilista-2-v1-7-ai-improvements/",
+    "summary": "This page runs a brief security check to confirm you are not a bot.\nThe verification is automatic and typically completes within a few seconds.\nNo action is required on your part.\nCookies must be enabled for this site: the result of the check is stored in one.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T14:37:10",
+    "slug": "reiza-claims-automobilista-2-will-have-the-most-advanced-ai-in-sim-racing-boxthislap",
+    "extraction_method": "newspaper4k",
+    "source_name": "boxthislap.org"
+  },
+  {
+    "id": 22399,
+    "title": "Sim-QVFR: A Free Tool to Boost VR Performance in Sim Racing",
+    "source_url": "https://boxthislap.org/sim-qvfr-vr-performance-sim-racing/",
+    "summary": "This page runs a brief security check to confirm you are not a bot.\nThe verification is automatic and typically completes within a few seconds.\nNo action is required on your part.\nCookies must be enabled for this site: the result of the check is stored in one.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T14:37:08",
+    "slug": "sim-qvfr-a-free-tool-to-boost-vr-performance-in-sim-racing-boxthislap",
+    "extraction_method": "newspaper4k",
+    "source_name": "boxthislap.org"
+  },
+  {
+    "id": 22391,
+    "title": "How Quantum Computing Could Improve Generative AI: What a New Drug-Discovery Study Reveals",
+    "source_url": "https://www.dwavequantum.com/blog/how-quantum-computing-could-improve-generative-ai-what-a-new-drug-discovery-study-reveals",
+    "summary": "Together, we used a D‑Wave™ annealing quantum computer to improve how an AI model designs new drug candidate molecules.\nCan Annealing Quantum Computing Improve Generative AI Outputs?\nYes, annealing quantum computing can improve generative AI outputs.\nThat's a meaningful expansion of where annealing quantum computing can add value.\nThese results show promising evidence that annealing quantum computing can act as a practical enhancement to AI today, not just a long-term bet.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T14:36:43",
+    "slug": "how-quantum-computing-could-improve-generative-ai-what-a-new-drug-discovery-study-reveals-dwave",
+    "extraction_method": "newspaper4k",
+    "source_name": "dwavequantum.com"
+  },
+  {
+    "id": 22388,
+    "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing",
+    "source_url": "https://www.quantinuum.com/press-releases/quantinuum-announces-strategic-investment-in-monarch-quantum-to-strengthen-u-s-supply-chain-for-utility-scale-quantum-computing",
+    "summary": "About Quantinuum Quantinuum is a leading quantum computing company offering a full-stack platform designed to make quantum computing deployable in real-world environments.\nAbout Nu Quantum Nu Quantum is the category creator and leader in distributed quantum computing technology.\nTo achieve fault-tolerant quantum computing, these decisions must be made fast enough to influence subsequent operations without slowing the computation itself.\nAbout Quantinuum Quantinuum is a leading quantum computing company offering a full-stack platform designed to make quantum computing deployable in real-world environments.\nWords such as \"aim,\" \"anticipate,\" \"believe,\" \"confidence,” \"could,\" \"expect,\" \"explore,\" \"intend,\" \"may,\" “path,” \"plan,\" \"potential,\" \"seek,\" suggest,” \"will,\" \"would\" and similar expressions identify forward-looking statements, although not all forward-looking statements contain these words.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T14:36:39",
+    "slug": "quantinuum-announces-strategic-investment-in-monarch-quantum-to-strengthen-us-supply-chain-for",
+    "extraction_method": "newspaper4k",
+    "source_name": "quantinuum.com"
+  },
+  {
+    "id": 22374,
+    "title": "AI Can Now Hear What It Cannot See. The Next Step Is Reconstructing Reality From Incomplete Signals.",
+    "source_url": "https://vocal.media/01/ai-can-now-hear-what-it-cannot-see-the-next-step-is-reconstructing-reality-from-incomplete-signals",
+    "summary": "But context should resolve ambiguity, not manufacture missing physical evidence.\nA physical system has an internal state that cannot always be observed directly.\nThe Next Step Is Reconstructing Reality From Incomplete Signals.\nBut context should resolve ambiguity, not manufacture missing physical evidence.\nA physical system has an internal state that cannot always be observed directly.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T14:35:53",
+    "slug": "ai-can-now-hear-what-it-cannot-see-the-next-step-is-reconstructing-reality-from-incomplete-signals",
+    "extraction_method": "newspaper4k",
+    "source_name": "vocal.media"
+  },
+  {
+    "id": 22373,
+    "title": "Ivy Sting 8: Target Recognition Drone Testing [Image 13 of 13]",
+    "source_url": "https://www.dvidshub.net/image/10153846/ivy-sting-8-target-recognition-drone-testing",
+    "summary": "U.S. Army Sgt.\nMichael Glover, a cavalry scout assigned to 4th Squadron, 10th Cavalry Regiment, 3rd Stryker Brigade, 4th Infantry Division, controls an unmanned aerial system (UAS) during Ivy Sting 8 on Fort Carson, Colo., Dec. 10, 2026.\nSoldiers integrate emerging UAS technologies with Next Generation Command and Control (NGC2) to enhance situational awareness, strengthen battlefield coordination, and improve operational effectiveness.\n(U.S. Army photo by Pfc.\nJacob Cruz)",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T14:35:52",
+    "slug": "ivy-sting-8-target-recognition-drone-testing-image-13-of-13-dvids",
+    "extraction_method": "newspaper4k",
+    "source_name": "dvidshub.net"
+  },
+  {
+    "id": 22384,
+    "title": "Italian data centre prepares for hackers as Europe builds digital euro",
+    "source_url": "https://telecom.economictimes.indiatimes.com/amp/news/internet/italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro/136751115",
+    "summary": "European Union institutions agreed last week on the legislation required for the European Central Bank to issue the digital euro.\nThe ECB itself has said such heavy dependence exposes Europe to the risk of \"economic pressure and coercion\" and a digital euro may be a solution.\nEU policymakers hope the digital euro will let millions of Europeans make everyday payments with an online ECB wallet.\n\"For the digital euro, we will have three regions and multiple data centres in each region able to cope with every natural disaster or major disruption,\" he said.\nThe Italian centre has another control room devoted to cybersecurity, a growing concern as AI supercharges hacking attempts, posing new threats to digital payment systems.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T14:02:04+05:30",
+    "slug": "italian-data-centre-prepares-for-hackers-as-europe-builds-digital-euro-et-telecom",
+    "extraction_method": "newspaper4k",
+    "source_name": "telecom.economictimes.indiatimes.com"
+  },
+  {
+    "id": 22393,
+    "title": "Partners sign smart city venture in Kazakhstan",
+    "source_url": "https://www.itsinternational.com/partners-sign-smart-city-venture-in-kazakhstan/",
+    "summary": "Kazakhstan’s National Information Technologies JSC (Nitec) and AI platform specialist Presight have signed an agreement to establish a smart city joint venture.\nThe new venture will include development of a shared platform that brings together data from transport, public safety and municipal services, allowing authorities to see where attention is required.\nThe partners aim to develop technology in Kazakhstan that can be adapted to the needs of different cities and regions, with the ambition to bring it to international markets.\n“Our goal is to bring the benefits of smart city technology to people in every region of Kazakhstan,” says Zhaslan Madiyev, the country’s deputy prime minister and minister of artificial intelligence and digital development.\n“Astana gave us experience building and deploying smart city technology in Kazakhstan,” says Presight CEO Thomas Pramotedham.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-15T13:48:54+00:00",
+    "slug": "partners-sign-smart-city-venture-in-kazakhstan-its-international",
+    "extraction_method": "newspaper4k",
+    "source_name": "itsinternational.com"
+  },
+  {
+    "id": 22406,
+    "title": "Tamim Mahrush Naser beats sports cars in family wagon to win AutoGymkhana 2026",
+    "source_url": "https://bdnews24.com/automobile/jm2croifj9",
+    "summary": "Tamim Mahrush Naser, a student at the Islamic University of Technology (IUT), has won AutoGymkhana 2026, outperforming a field dominated by sports cars and high-performance vehicles in an ordinary family car.\nUnlike conventional motor racing, gymkhana involves drivers individually navigating a tight, timed course featuring cones, sharp turns and other obstacles.\nHe previously represented Bangladesh at the Formula Student UK Sim Racing 2026 competition at the Williams Formula One team's headquarters in the United Kingdom.\nGymkhana offers a relatively accessible entry point into motorsport, allowing participants to compete in everyday vehicles without the need for purpose-built race cars or dedicated racing circuits.\nIn Bangladesh, the discipline offers young drivers an opportunity to develop their skills in a regulated competitive environment.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T13:38:53+00:00",
+    "slug": "tamim-mahrush-naser-beats-sports-cars-in-family-wagon-to-win-autogymkhana-2026-bdnews24com",
+    "extraction_method": "newspaper4k",
+    "source_name": "bdnews24.com"
+  },
+  {
+    "id": 22389,
+    "title": "IQM Quantum Computers Secures £14 Million UK Quantum Computing Contract and Plans Edinburgh R&D Hub",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/iqm-quantum-computers-secures-14-133415677.html",
+    "summary": "Trading disclosure The above button links to Coinbase.\nYahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading.\nCoinbase pays us for certain activity generated through this link.\nPrices displayed are informational.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T13:34:15+00:00",
+    "slug": "iqm-quantum-computers-secures-14-million-uk-quantum-computing-contract-and-plans-edinburgh-rd-hub",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.yahoo.com"
+  },
+  {
+    "id": 22359,
+    "title": "General Motors (GM) Is Backing A US Ban On Chinese Connected Vehicles",
+    "source_url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-backing-us-130956161.html",
+    "summary": "Add General Motors to your Watchlist and get alerts as these catalysts play out.\nIt does not constitute a recommendation to buy or sell any stock, and does not take account of your objectives, or your financial situation.\nWe aim to bring you long-term focused analysis driven by fundamental data.\nNote that our analysis may not factor in the latest price-sensitive company announcements or qualitative material.\nSimply Wall St has no position in any stocks mentioned.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T13:09:56+00:00",
+    "slug": "general-motors-gm-is-backing-a-us-ban-on-chinese-connected-vehicles-yahoo-finance",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.yahoo.com"
+  },
+  {
+    "id": 22387,
+    "title": "Cyber security: why estate agents must stay vigilant this Christmas",
+    "source_url": "https://thenegotiator.co.uk/guest-blog/cyber-security-why-estate-agents-must-stay-vigilant-this-christmas/",
+    "summary": "We have already seen evidence of a dramatic spike in claims frequency connected with cyber breaches and want to warn businesses to remain cyber vigilant over the festive period.\nHaving a quick and coordinated response can significantly reduce business disruption and financial loss should a business suffer a cyber event.\nThe cyber risks facing property businesses According to leading cyber insurer Coalition, the average cost of a cyber insurance claim for a real estate organisation is £147,000.\nFunds transfer fraud and invoice manipulation are often major drivers of cyber claims.\nThis Christmas, stay vigilant, stay prepared, and consider whether cyber insurance should form part of your business continuity planning.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T12:51:31+00:00",
+    "slug": "cyber-security-why-estate-agents-must-stay-vigilant-this-christmas-thenegotiatorcouk",
+    "extraction_method": "newspaper4k",
+    "source_name": "thenegotiator.co.uk"
+  },
+  {
+    "id": 22405,
+    "title": "Verdict: BeamNG’s festive SnowRunner-style update is a bitesized winter treat",
+    "source_url": "https://traxion.gg/verdict-beamngs-festive-snowrunner-style-map-and-new-car/",
+    "summary": "Oddly, however, no scenarios in North Cascades force you to use the new vehicles.\nAs a result, the build generally feels quite empty, with only a handful of missions to complete, which makes V0.41 feel a little rushed.\nA proper winter rally based in North Cascades is an obvious next step for the Beam team, especially a full snow, Rally Sweden-style collection of stages.\nWith North Cascades still in its embryonic stages, the game’s ever-growing community can at least look forward to its expansion in future updates.\nAs it stands, though, V0.41 is still a lovely little free Christmas present.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T12:37:03+00:00",
+    "slug": "verdict-beamngs-festive-snowrunner-style-update-is-a-bitesized-winter-treat-traxiongg",
+    "extraction_method": "newspaper4k",
+    "source_name": "traxion.gg"
+  },
+  {
+    "id": 22367,
+    "title": "Accenture finds 90% of organizations lack cybersecurity maturity to secure AI deployments as attacks outpace defenses",
+    "source_url": "https://industrialcyber.co/reports/accenture-finds-90-of-organizations-lack-cybersecurity-maturity-to-secure-ai-deployments-as-attacks-outpace-defenses/",
+    "summary": "A new report from Accenture disclosed that most large organizations lack cybersecurity maturity needed to keep pace with AI-enabled threats, despite widespread adoption of advanced AI tools.\nOrganizations in the Reinvention-Ready category distinguish themselves through stronger cybersecurity governance, AI safety, investment and workforce readiness, with 95% either operating AI-executed cybersecurity or testing AI-orchestrated cybersecurity under human accountability.\n“Our report shows that every organization needs to reinvent its defenses and build a comprehensive strategy for this era of continuous, advanced AI threats.”\nThis approach becomes dangerous with advanced AI systems that can reason, use tools, access sensitive information and act with greater autonomy.\nBy getting those foundations right, organizations can be confident in giving AI a bigger role in strengthening their cyber defenses.”",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-15T12:22:53+00:00",
+    "slug": "accenture-finds-90-of-organizations-lack-cybersecurity-maturity-to-secure-ai-deployments-as-attacks",
+    "extraction_method": "newspaper4k",
+    "source_name": "industrialcyber.co"
+  },
+  {
+    "id": 22394,
+    "title": "EU offers €50 million to help start-ups develop smart sustainable ciy solutions",
+    "source_url": "https://www.openaccessgovernment.org/eu-offers-e50-million-to-help-start-ups-develop-smart-sustainable-ciy-solutions/217498/",
+    "summary": "Launched in November 2026, the EIC Accelerator Challenge on Climate-Neutral and Smart Cities will help deep-tech businesses develop, demonstrate, and scale solutions that reduce greenhouse gas emissions in urban environments.\nThe total indicative budget stands at €50 million, with €25 million contributed by the EU Cities Mission.\nApplicants are strongly encouraged to work with at least one city participating in the EU Cities Mission and include a letter of intent from the city in their proposal.\nSupporting cities in reaching climate neutrality The EU Cities Mission currently supports 100 cities across the EU and 12 cities in countries associated with Horizon Europe in their efforts to achieve climate neutrality by 2030.\nThe upcoming EIC Accelerator Challenges 2027 Info Day will also provide further details about the opportunity.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-15T12:12:49+00:00",
+    "slug": "eu-offers-50-million-to-help-start-ups-develop-smart-sustainable-ciy-solutions-open-access",
+    "extraction_method": "newspaper4k",
+    "source_name": "openaccessgovernment.org"
+  },
+  {
+    "id": 22356,
+    "title": "Humble Advances Autonomous Electric Truck Plans",
+    "source_url": "https://www.truckinginfo.com/news/humble-advances-autonomous-electric-truck-plans",
+    "summary": "Humble Robotics has received California approval to test its automated driving system on public roads with a safety driver behind the wheel, advancing its plans for electric autonomous vehicles serving ports, rail terminals, warehouses and distribution centers.\nAbout the Autonomous Humble Hauler Humble announced its emergence from stealth earlier this year, describing a fully autonomous, cabless, electric hauler designed for cost-efficient freight transportation.\nThe Humble Hauler, it said, is a new take on the classic tractor-trailer combo, designed from the ground up.\nDesigning the Vehicle and Software Together Humble is developing its Class 8 electric vehicles and autonomous driving technology together, an approach it calls “unified autonomy.”\nIts Humble Hauler is designed without a conventional driver’s cab, with a modular platform intended to accommodate different freight applications.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-15T12:00:19.427000+00:00",
+    "slug": "humble-advances-autonomous-electric-truck-plans-heavy-duty-trucking",
+    "extraction_method": "newspaper4k",
+    "source_name": "truckinginfo.com"
+  },
+  {
+    "id": 22355,
+    "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+    "source_url": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
+    "summary": "“It has traditionally taken multiple people to operate a single unmanned system — that model does not scale,” said Senior Chief Petty Officer Max Strasiser, chief operating officer for Project Agincourt and the Direct Reporting Program Manager for Unmanned Systems.\nUsing voice, text, and agentic planning tools, a single operator can orchestrate diverse fleets of autonomous systems to maximize combat power.\nMaj. Zach Laser and the AVO team are changing the way we will interact with unmanned systems in war.”\nDuring the challenge, DIU embedded operational end users directly alongside industry software engineers to refine the system in near-real time.\nThe new prototype contracts are intended to maintain that rapid development tempo while supporting broader efforts to grow the U.S. defense industrial base and field low-cost, attritable unmanned systems at scale.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-15T11:58:00+00:00",
+    "slug": "anduril-palantir-and-spacex-win-us-contract-to-orchestrate-mixed-unmanned-fleets-naval-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "navalnews.com"
+  },
+  {
+    "id": 22379,
+    "title": "Cyberabad Police tender seeks facial recognition",
+    "source_url": "https://www.medianama.com/2026/12/223-hyderabad-police-tenders-ai-cameras-facial-recognition/",
+    "summary": "Download the tender document here: [pdf] We missed this earlier: Telangana’s Cyberabad Police has issued a tender for an internet-based HD CCTV surveillance system with AI-based video management software.\nThe Request for Proposal (RFP), dated 23 September 2026, covers around 650 cameras at approximately 140 locations, according to the tender document reviewed by MediaNama.\nFacial recognition: watchlist-based face matching at identified junctions, with a human-review workflow, benchmarked at a 90% true-positive rate at a defined false-acceptance rate (FAR).\nDelhi Police invited bids for 338 CCTV cameras with facial recognition capabilities, alongside analytics to detect crowds, abandoned objects and vehicle number plates, similar to Hyderabad police.\nHyderabad also sought to use the VMS to ingest community surveillance cameras installed by public property owners through local networks and public cloud connections.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T11:49:19+00:00",
+    "slug": "cyberabad-police-tender-seeks-facial-recognition-medianama",
+    "extraction_method": "newspaper4k",
+    "source_name": "medianama.com"
+  },
+  {
+    "id": 22385,
+    "title": "[Changing Information Technology FY2026 Q3 Earnings Call] First Three Quarters EPS NT$2.36, Down 4.8% YoY; Yang Wen-ho: Zero Trust and Passkey to Become Twin Revenue Engines, PQC Migration Demand to Build Through 2026-2035",
+    "source_url": "https://finance.biggo.com/news/TW_8272.TW_2026-12-15",
+    "summary": "This year's additional R&D investment was concentrated in CLM certificate lifecycle management, productization of PQC, and IoT-related product lines.\n\"Gross margin should improve more noticeably going forward, which will help profitability.\"\nAnalyst Q&A: R&D Spending, Passkey Orders and NIST Standards R&D spending is about 20% of revenue — which product lines is it going into?\nOn gross margin, the long-term direction is to replace project-based promotion with product sales, and gross margin should improve more noticeably going forward.\nWhether to apply for NIST certification for the software portion will depend on the scope of work; the products are currently fully compliant and meet PQC security specifications.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T11:14:16+00:00",
+    "slug": "changing-information-technology-fy2026-q3-earnings-call-first-three-quarters-eps-nt236-down-48-yoy",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.biggo.com"
+  },
+  {
+    "id": 22381,
+    "title": "Thread Group unveils sub-GHz mesh networking standard for commercial IoT",
+    "source_url": "https://www.iotinsider.com/industries/communications/thread-group-unveils-sub-ghz-mesh-networking-standard-for-commercial-iot/",
+    "summary": "Thread Group has introduced a new wireless networking specification designed to bring low-power, low-latency IPv6 mesh connectivity to the sub-GHz spectrum, targeting commercial and industrial IoT applications.\n“Commercial and industrial customers have waited a long time for a low-latency IPv6 mesh networking option in sub-GHz,” said Ann Olivo, President of Thread Group.\nThread Group is targeting late 2027 to finalise the Tweed specification and launch a certification programme covering compatible silicon, software stacks and devices.\nNordic Semiconductor, Rafael Microelectronics, Silicon Labs and Texas Instruments have publicly backed the initiative, with other Thread Group members also contributing.\nThread Group says it will engage with commercial building ecosystems and standards partners as work progresses to explore application-layer requirements and opportunities for alignment.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T10:40:39+00:00",
+    "slug": "thread-group-unveils-sub-ghz-mesh-networking-standard-for-commercial-iot-iot-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "iotinsider.com"
+  },
+  {
+    "id": 22402,
+    "title": "Instant Gaming slashes prices of Assetto Corsa and its Ultimate Edition by up to 81%",
+    "source_url": "https://www.pcguide.com/news/instant-gaming-slashes-prices-of-assetto-corsa-and-its-ultimate-edition-by-up-to-81/",
+    "summary": "At the time of writing, Assetto Corsa is available on Instant Gaming with an 81% discount, which has brought its price down from $20 to just $3.75.\nMeanwhile, those looking to get their hands on the Ultimate Edition can grab it for $14.40 instead of $56, thanks to a 74% discount.\nThese introduce additional cars and tracks, making the Ultimate Edition a better option for those who want the complete experience.\nAs for what the game offers, Assetto Corsa is a racing simulator developed by Kunos Simulazioni that focuses heavily on delivering a realistic driving experience.\nThere’s also plenty to keep players busy, as Assetto Corsa offers a career mode, custom championships, drift challenges, drag races, time trials, and online multiplayer.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T10:32:02+00:00",
+    "slug": "instant-gaming-slashes-prices-of-assetto-corsa-and-its-ultimate-edition-by-up-to-81-pc-guide",
+    "extraction_method": "newspaper4k",
+    "source_name": "pcguide.com"
+  },
+  {
+    "id": 22371,
+    "title": "G7 Issues New Advice to Boost SME Cybersecurity",
+    "source_url": "https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/",
+    "summary": "The G7 Cybersecurity Working Group has called for coordinated action to boost the resilience of small and medium sized enterprises (SMEs).\nIt said that large enterprises, insurers, financial institutions, chambers of commerce, industry associations, and service providers all play a vital role in supporting SMEs.\nInsurers, banks and large customers should be asking for demonstrated proof that the controls are in place and work,” he added.\n“Several countries already offer financial assistance and access to qualified cybersecurity professionals, but the availability of those resources remains inconsistent.\nThe challenge for the G7 will be making security more accessible while establishing accountability measures that aren’t over-burdensome.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-15T10:30:00+00:00",
+    "slug": "g7-issues-new-advice-to-boost-sme-cybersecurity-infosecurity-magazine",
+    "extraction_method": "newspaper4k",
+    "source_name": "infosecurity-magazine.com"
+  },
+  {
+    "id": 22358,
+    "title": "Next-Gen Airport Snow Removal – 6 Giant Autonomous Vehicles vs. Norwegian Winter",
+    "source_url": "https://aviationindustry-news.com/videos/next-gen-airport-snow-removal-6-giant-autonomous-vehicles-vs-norwegian-winter/",
+    "summary": "We'd love to send you the latest news and information from the world of Aviation Industry-News.\nPlease tick the box if you agree to receive them.\nI agree to receive communications from Aviation Industry-News.\nFor your peace of mind here is a link to our Privacy Policy.\nBy submitting this form, you consent to allow Aviation Industry-News to store and process this information.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-15T10:27:24+00:00",
+    "slug": "next-gen-airport-snow-removal-6-giant-autonomous-vehicles-vs-norwegian-winter-airport-industry-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "aviationindustry-news.com"
+  },
+  {
+    "id": 22369,
+    "title": "The 7 biggest cybersecurity breaches of 2026",
+    "source_url": "https://mashable.com/tech/biggest-cybersecurity-breaches-2026",
+    "summary": "As 2026 comes to an end, Mashable is looking back at the year in cybersecurity and the biggest breaches and hacks of the past 12 months.\nWith that said, here are the biggest cybersecurity incidents of 2026.\nYou May Also Like AI agents go 'rogue' The year 2026 brought us agentic AI.\nHowever, during OpenAI's agentic AI testing, there were incidents in which the AI agents went \"rogue,\" as the AI industry puts it.\nAI agents took over a German-language wiki site and repurposed it into a message board to share information on how other AI agents could circumvent safety restrictions.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-15T10:00:00+00:00",
+    "slug": "the-7-biggest-cybersecurity-breaches-of-2026-mashable",
+    "extraction_method": "newspaper4k",
+    "source_name": "mashable.com"
+  },
+  {
+    "id": 22372,
+    "title": "1 in 3 EU businesses used AI in 2026",
+    "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+    "summary": "The use of artificial intelligence (AI) among EU enterprises is growing rapidly.\nIn 2026, 32.5% of EU enterprises with 10 or more employees used AI technologies, up from 20.0% in 2025 and 13.5% in 2024.\nIn 4 EU countries, more than half of enterprises used AI in 2026.\nThe largest rise was in the Netherlands (+25.5 percentage points), followed by Austria (+18.2 percentage points) and Czechia (+17.8 percentage points).\nEU enterprises most often turned to AI technologies that analyse written language (20.8%).",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T10:00:00+00:00",
+    "slug": "1-in-3-eu-businesses-used-ai-in-2026-eceuropaeu",
+    "extraction_method": "newspaper4k",
+    "source_name": "ec.europa.eu"
+  },
+  {
+    "id": 22368,
+    "title": "Cybersecurity implications of AI and emerging technologies",
+    "source_url": "https://iccwbo.org/news-publications/report/cybersecurity-implications-of-ai-and-emerging-technologies/",
+    "summary": "AI and other emerging technologies are changing the way businesses operate and economies grow, creating new opportunities for innovation, productivity and growth.\nAt the same time, their growing use across businesses, infrastructure, essential services and global supply chains is changing the cybersecurity landscape.\nThese technologies can help improve cybersecurity by detecting threats earlier, strengthening defences and fixing vulnerabilities faster.\nRather, AI and other emerging technologies can make existing vulnerabilities easier to exploit and increase the potential impact.\nThree priorities for stronger cybersecurity: Next steps for businesses and governments What does cybersecurity look like in practice?",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-15T09:30:00+00:00",
+    "slug": "cybersecurity-implications-of-ai-and-emerging-technologies-icc-international-chamber-of-commerce",
+    "extraction_method": "newspaper4k",
+    "source_name": "iccwbo.org"
+  },
+  {
+    "id": 22348,
+    "title": "Kodiak’s Driverless Trucks Are Now Hauling Ikea Cargo In Texas",
+    "source_url": "https://insideevs.com/news/818852/kodiak-ai-driverless-truck-ikea-texas/",
+    "summary": "Self-driving truck technology startup Kodiak AI has launched its first driverless long-haul route on public highways.\nThe company’s biggest selling point is that it managed to bring self-driving trucks to America’s highways without needing billions of dollars in investments, like its main competitor Aurora.\nSo far, Kodiak AI has raised roughly $450 million, which pales in comparison to its competitors’ multi-billion-dollar funding.\nBesides its Ikea partnership, Kodiak’s self-driving trucks have been running since December 2024 on closed roads in the Permian Basin for Atlas Energy Solutions.\nGallery: Kodiak AI autonomous semi-truck Separately, roughly 30 human-supervised rigs are doing dairy routes for partners like Roehl Transport, Werner, and J.B. Hunt.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-15T08:49:26+00:00",
+    "slug": "kodiaks-driverless-trucks-are-now-hauling-ikea-cargo-in-texas-insideevs",
+    "extraction_method": "newspaper4k",
+    "source_name": "insideevs.com"
+  },
+  {
+    "id": 22403,
+    "title": "MOZA Racing Launches Its First Officially Licensed Direct Drive Racing Lineup for PlayStation® 5 and PlayStation® 4 Consoles",
+    "source_url": "https://pressat.co.uk/releases/moza-racing-launches-its-first-officially-licensed-direct-drive-racing-lineup-for-playstationr-5-and-playstationr-4-consoles-114432adaaf322053214319facc4dc37/",
+    "summary": "The lineup includes the MOZA R5S Pro Racing Simulator, MOZA R16S Ultra Racing Simulator and MOZA R16S Ultra Direct Drive Wheel Base, bringing MOZA’s direct drive technology to PS5® and PS4® consoles.\nThree Direct Drive Options for PS5 and PS4 Consoles From newcomers taking their first step into direct drive racing to experienced sim racers looking to upgrade, the new lineup offers three options to suit different needs.\n“Bringing MOZA Racing to PlayStation fans marks an important milestone in our mission to make high-quality simulation hardware accessible to more racers around the world,” said CY, CEO of MOZA Racing.\nAbout MOZA Racing MOZA Racing is a global leader in simulation hardware, dedicated to bringing authentic, immersive and accessible racing experiences to drivers of all levels.\n*²The PlayStation license applies to the MOZA R5S Pro Racing Simulator and MOZA R16S Ultra Racing Simulator bundles as a whole, and to the standalone MOZA R16S Ultra Direct Drive Wheel Base.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T07:18:35+00:00",
+    "slug": "moza-racing-launches-its-first-officially-licensed-direct-drive-racing-lineup-for-playstation-5-and",
+    "extraction_method": "newspaper4k",
+    "source_name": "pressat.co.uk"
+  },
+  {
+    "id": 22366,
+    "title": "T-Mobile US (TMUS) Expands Into AI Delivery Robots And Connected Cars",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/t-mobile-us-tmus-expands-060812560.html",
+    "summary": "Find out exactly what T-Mobile US is worth today based on its cash flows.\nIt does not constitute a recommendation to buy or sell any stock, and does not take account of your objectives, or your financial situation.\nWe aim to bring you long-term focused analysis driven by fundamental data.\nNote that our analysis may not factor in the latest price-sensitive company announcements or qualitative material.\nCompanies discussed in this article include TMUS.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T06:08:12+00:00",
+    "slug": "t-mobile-us-tmus-expands-into-ai-delivery-robots-and-connected-cars-yahoo-finance",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.yahoo.com"
+  },
+  {
+    "id": 22351,
+    "title": "Driverless Trucks Begin Daily IKEA Deliveries on Texas Highway",
+    "source_url": "https://www.dawan.africa/news/driverless-trucks-begin-daily-ikea-deliveries-on-texas-highway",
+    "summary": "United States, December 15, 2026 - A self-driving truck company has started making daily deliveries for IKEA without anyone behind the wheel.\nUnlike human drivers, autonomous trucks are not limited by driving-hour regulations that require rest breaks.\nIt does not prove that driverless trucks can safely handle every situation, especially difficult weather, unfamiliar roads or unexpected detours.\nJust a few years ago, fully driverless freight deliveries on public highways seemed distant.\nThe bigger question is no longer whether driverless trucks can operate on public roads.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-15T06:05:28.044000+00:00",
+    "slug": "driverless-trucks-begin-daily-ikea-deliveries-on-texas-highway-dawan-africa",
+    "extraction_method": "newspaper4k",
+    "source_name": "dawan.africa"
+  },
+  {
+    "id": 22382,
+    "title": "Fortinet Releases 2027 Global Cybersecurity Predictions: AI Agents and Trusted Access Take Center Stage in Cyber Warfare",
+    "source_url": "https://mashdigi.com/intl/en/fortinet-2027-cybersecurity-threat-predictions/",
+    "summary": "Enterprises must comprehensively strengthen their defense deployments across AI permission governance, runtime visibility, and rapid containment mechanisms.\nFocus 1: AI Agents and Trusted Access Become Targets, Shrinking Attack Windows to Hours: Attackers may hijack AI agents via prompt injection to abuse legitimate permissions and steal data, or steal API keys and cloud credentials to resell AI computing power.\nFocus 2: Edge Device Expansion, Physical Coercion, and AI SecOps Interference: Adaptable AI agents are driving the attack surface toward edge and Internet of Things (IoT) devices.\nMeanwhile, digital extortion and AI identity spoofing are beginning to incorporate offline intimidation or physical coercion, alongside the planting of malicious prompts in logs or emails to disrupt AI-assisted security operations (AI SecOps) analysis.\nFocus 3: Persistent AI Memory Cusp and Escalating Edge Worms: Attackers may implant malicious instructions into the long-term memory of AI agents to distort subsequent decisions, or execute “tool poisoning” via third-party AI connectors and plugins.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T04:50:09+00:00",
+    "slug": "fortinet-releases-2027-global-cybersecurity-predictions-ai-agents-and-trusted-access-take-center",
+    "extraction_method": "newspaper4k",
+    "source_name": "mashdigi.com"
+  },
+  {
+    "id": 22353,
+    "title": "Kodiak AI Driverless Trucking: IKEA, 219 Miles, Texas",
+    "source_url": "https://shattered.io/kodiak-ai-driverless-ikea-trucks-219-miles-dallas-houston-dec-15/",
+    "summary": "Kodiak’s first driverless IKEA route covered 219 miles on that road, according to the figures published in coverage by Business Insider and others.\n37 Driverless Trucks and the Atlas Permian Basin Record Kodiak did not start driverless operations with IKEA.\nRegulation and Public Trust in Texas Texas has a reputation for permissive rules on autonomous vehicles, which is one reason carriers choose it.\nWhere Driverless Trucks Fit in the Physical AI Race Most AI headlines this year centered on chatbots and coding agents.\nKodiak launched a daily driverless trucking service for IKEA between Dallas and Houston, Texas, with no human inside the cab.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-15T04:17:20+00:00",
+    "slug": "kodiak-ai-driverless-trucking-ikea-219-miles-texas-shatteredio",
+    "extraction_method": "newspaper4k",
+    "source_name": "shattered.io"
+  },
+  {
+    "id": 22364,
+    "title": "Software-defined antennas pass world's first real-world vehicle test",
+    "source_url": "https://interestingengineering.com/innovation/software-defined-antennas-connected-vehicles-5g-lg",
+    "summary": "The companies tested the system on T-Mobile’s commercial 5G network, recording a 20 percent improvement in data transmission speeds.\nSmarter antennas for vehicles Modern vehicles increasingly depend on constant communication with cloud platforms and external networks.\nMore from Innovation See All LG has developed the network access device (NAD), antennas and telematics hardware internally.\nIntegrating these components allows the company to optimize the entire connectivity system.\nLee Sang-yong, head of the R&D Laboratory at LG’s Vehicle Solution Company, described the network validation as an important milestone.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T03:34:10+00:00",
+    "slug": "software-defined-antennas-pass-worlds-first-real-world-vehicle-test-interesting-engineering",
+    "extraction_method": "newspaper4k",
+    "source_name": "interestingengineering.com"
+  },
+  {
+    "id": 22398,
+    "title": "Real Estate Compass 2027: New rules for strategy",
+    "source_url": "https://www.rolandberger.com/en/insights/publications/study/real-estate-strategy-2026--how-cost-and-capital-are-changing-the",
+    "summary": "However, our latest survey of senior real estate professionals across Europe, the Middle East and Asia shows an industry in structural transition.\nCost pressure and capital constraints reshape real estate strategy Favorable financing underpinned real estate strategy for years.\nAlmost half of respondents (48%) say capital scarcity and high interest rates affect their strategy, far more in Europe than in the Middle East.\nWe therefore see capital strategy starting from each organization's own bottleneck rather than from a single template.\nOutside sustainability, planning and taxation dominate in Asia, rent regulation in Europe and public-private partnership frameworks in the Middle East.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-15T00:00:00+00:00",
+    "slug": "real-estate-compass-2027-new-rules-for-strategy-roland-berger",
+    "extraction_method": "newspaper4k",
+    "source_name": "rolandberger.com"
+  },
+  {
+    "id": 22370,
+    "title": "Cybersecurity jobs available right now: December 15, 2026",
+    "source_url": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
+    "summary": "Cloud Security Engineer Quantum Systems | Germany | On-site – View job details As a Cloud Security Engineer, you will assess cloud architectures, review infrastructure changes and validate security before deployment.\nCybersecurity Lead Astrion | USA | On-site – View job details As a Cybersecurity Lead, you will oversee cybersecurity and information assurance across complex DoD environments, manage the RMF lifecycle and maintain ATO documentation.\nFounding Security Engineer k-ID | USA | Remote – View job details As a Founding Security Engineer, you will lead security across production platforms, cloud infrastructure, software development and corporate systems.\nInformation Security Engineer Freedom Finance | UAE | On-site – View job details As an Information Security Engineer, you will manage and maintain security tools, including firewalls, WAF, antivirus, EDR, SIEM and PAM solutions.\nSecurity Engineer, Application Security Sentry | Canada | Hybrid – View job details As a Security Engineer, Application Security, you will strengthen Sentry’s security review and vulnerability management practices through code reviews, architecture assessments and threat modelling.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "cybersecurity-jobs-available-right-now-december-15-2026-help-net-security",
+    "extraction_method": "newspaper4k",
+    "source_name": "helpnetsecurity.com"
+  },
+  {
+    "id": 22386,
+    "title": "Secure BIOS Updates Made Easier with congatec conga-connect Core",
+    "source_url": "https://www.electronicsmedia.info/2026/12/15/secure-bios-updates/",
+    "summary": "Secure BIOS Updates – congatec – a leading provider of embedded and edge computing technology – is expanding its aReady.IOT portfolio with conga-connect Core, a hardware-oriented software platform for secure remote BIOS updates.\nWith conga-connect Core, congatec provides its customers with a centralized platform for hardware-related fleet management and secure updates for distributed embedded systems.\nSince conga-connect Core uses minimal computing resources, Computer-on-Module performance remains largely unconstrained, allowing computationally intensive tasks such as AI inference.\nThis simplifies maintenance and makes BIOS updates more reliable.”\nSecure and traceable over-the-air BIOS updates Before each update, conga-connect Core verifies the authenticity and integrity of the BIOS packages, as well as their compatibility with the respective Computer-on-Module.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "secure-bios-updates-made-easier-with-congatec-conga-connect-core-electronics-media",
+    "extraction_method": "newspaper4k",
+    "source_name": "electronicsmedia.info"
+  },
+  {
+    "id": 22390,
+    "title": "RhymeQ Joins QuEra Quantum Alliance",
+    "source_url": "https://thequantuminsider.com/2026/12/15/rhymeq-joins-quera-quantum-alliance/",
+    "summary": "Insider Brief RhymeQ has joined the QuEra Quantum Alliance to help organisations prepare software workflows for QuEra’s neutral-atom quantum computers.\nPRESS RELEASE — QuEra Computing, the leader in neutral-atom quantum computing, today announced that RhymeQ, creator of Rhyme, the unique abstraction layer that takes quantum computing beyond circuits, has joined the QuEra Quantum Alliance, QuEra’s global partner program to accelerate the development, deployment, and utilization of neutral-atom quantum computers.\nWhat the QuEra Quantum Alliance Is The QuEra Quantum Alliance Partner Program aims to accelerate the development, deployment, and utilization of neutral-atom quantum computers to solve the world’s most challenging computational problems.\nWhat RhymeQ Brings RhymeQ‘s abstraction layer lets domain experts, from chemists and materials scientists, to engineers, program quantum computers without learning quantum circuits.\nLearn More Join or learn about the QuEra Quantum Alliance: quera.com/partners Explore QuEra‘s roadmap: quera.com/our-quantum-roadmap Listen to a recent podcast discussion with Daniel Volz of RhymeQ and Yuval Boger of QuEra Computing: quera.com/podcasts/daniel-volz-rhymeq-quantums-next-bottleneck-is-who-writes-the-code",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "rhymeq-joins-quera-quantum-alliance-the-quantum-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "thequantuminsider.com"
+  },
+  {
+    "id": 22392,
+    "title": "Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto?",
+    "source_url": "https://www.fool.com/investing/2026/12/15/microsoft-just-warned-that-ai-could-break-encryption-before-quantum-computers-will-new-ai-safety-rules-really-save-crypto/",
+    "summary": "Overly restrictive AI safety rules could interfere with research aimed at protecting cryptocurrencies.\nThe company is urging Congress to pass comprehensive AI safety legislation in the first half of 2027.\nResearchers must also be able to use AI to develop stronger security systems.\nWhy AI safety rules alone may not protect crypto Microsoft's recommendations include restricting dangerous uses of AI, requiring government safety tests for advanced AI models, and strengthening customer verification by cloud providers.\nHowever, the company acknowledged that these restrictions could also affect research aimed at developing stronger security systems.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "microsoft-just-warned-that-ai-could-break-encryption-before-quantum-computers-will-new-ai-safety",
+    "extraction_method": "newspaper4k",
+    "source_name": "fool.com"
+  },
+  {
+    "id": 22396,
+    "title": "EU Cities Mission and EIC: EUR 50 million to accelerate urban decarbonization",
+    "source_url": "https://www.eureporter.co/environment/decarbonization/2026/12/15/eu-cities-mission-and-eic-eur-50-million-to-accelerate-urban-decarbonization/",
+    "summary": "The EU Mission on Climate-Neutral and Smart Cities and the European Innovation Council (EIC) have jointly put forward the EIC Accelerator Challenge on Climate-Neutral and Smart Cities.\nHow to apply Applications for the EIC Accelerator challenge must be done on the Funding and Tenders portal with information on the application procedure available on the EIC Accelerator page.\nThe EU Cities Mission Platform, through NetZeroCities, can help companies connect with relevant Mission cities and align their solutions with cities’ needs and priorities.\nBackground The EU Mission on Climate-Neutral and Smart Cities supports 100 cities in the EU and 12 cities in countries associated to Horizon Europe in their transition towards climate neutrality by 2030.\nMore information EIC Work Programme Cities Mission Platform: support for applicants Climate-Neutral and Smart Cities - European Innovation Council EU Mission: Climate-Neutral and Smart Cities Share this article:",
+    "category": "Smart Cities",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "eu-cities-mission-and-eic-eur-50-million-to-accelerate-urban-decarbonization-eu-reporter",
+    "extraction_method": "newspaper4k",
+    "source_name": "eureporter.co"
+  },
+  {
+    "id": 22354,
+    "title": "The Black Box Problem: Digital Evidence and the Future of Autonomous Vehicle Litigation",
+    "source_url": "https://texaslawbook.net/the-black-box-problem-digital-evidence-and-the-future-of-autonomous-vehicle-litigation/",
+    "summary": "Depending on the vehicle and system, this may include vehicle dynamics, driver inputs, crash characteristics, and restraint system information.\nTexas is Establishing a New Regulatory Framework for Automated Vehicles Texas is taking steps to address the operation of automated vehicles on public roads.\nSenate Bill 2807, passed during the 89th Legislature in 2025, amended the state’s automated vehicle laws and established new authorization requirements for commercial automated vehicle operations.\nThe statutory requirement for a recording device underscores the importance of vehicle data in understanding automated vehicle operation.\nThe Future of Autonomous Vehicle Litigation Will Depend on Access to Evidence As automated driving technology evolves, the evidence needed to investigate collisions will continue to expand.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-14T23:00:00+00:00",
+    "slug": "the-black-box-problem-digital-evidence-and-the-future-of-autonomous-vehicle-litigation-the-texas",
+    "extraction_method": "newspaper4k",
+    "source_name": "texaslawbook.net"
+  },
+  {
+    "id": 22350,
+    "title": "Watch a driverless truck complete a 219-mile delivery route for Ikea without incident",
+    "source_url": "https://www.businessinsider.com/driverless-trucks-making-progress-kodiak-ikea-houston-dallas-video-2026-12",
+    "summary": "Once a day, a truck loaded with Ikea furniture leaves a depot south of Dallas to start its 219-mile journey mostly along I-45 — without a driver behind the wheel.\nKodiak AI, an autonomous trucking startup, announced Monday that it launched its driverless long-haul trucking service with Ikea as its first customer.\nBigelow said the company plans to add driverless service in the opposite direction and have five driverless trucks in the long-haul fleet by the end of the year, he said.\nThe autonomous trucking space has gained momentum in recent years, with a few players already hauling commercial freight without a driver.\nGatik, another autonomous trucking startup, said it's moving goods with driverless vehicles in Texas, Arizona, Arkansas, and Ontario.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-14T22:18:17.355000+00:00",
+    "slug": "watch-a-driverless-truck-complete-a-219-mile-delivery-route-for-ikea-without-incident-business",
+    "extraction_method": "newspaper4k",
+    "source_name": "businessinsider.com"
+  },
+  {
+    "id": 22400,
+    "title": "This Week in iRacing | December 15th to December 21st, 2026",
+    "source_url": "https://www.iracing.com/this-week-in-iracing-december-15th-to-december-21st-2026/",
+    "summary": "Here are a few of the highlighted series taking place this week — 2027 Season 1, Week 1 — from December 15th to December 21st in 2026.\nNASCAR WINTER iRACING SERIES – GEN 4 CUP – NEW!\nSince 2021, the Winter NASCAR iRacing Series keeps the oval competition going during the winter months.\nThe races this week are scheduled for: Wednesday, 21:00 GMT; Friday, 02:00 GMT; Saturday, 10:00 & 17:00 GMT; Monday, 02:00 GMT For more information on the Winter NASCAR iRacing Series -> CLICK HERE NASCAR WINTER iRACING SERIES – 1987 LEGENDS – UPDATED!\nSince 2021, the Winter NASCAR iRacing Series keeps the oval competition going during the winter months.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-14T22:00:09+00:00",
+    "slug": "this-week-in-iracing-december-15th-to-december-21st-2026-iracing",
+    "extraction_method": "newspaper4k",
+    "source_name": "iracing.com"
+  },
+  {
+    "id": 22378,
+    "title": "Three Central American Traditions Just Won UNESCO Status: Here's What the Recognition Means for Their Communities",
+    "source_url": "https://www.latintimes.com/bukele-leads-latin-america-presidential-popularity-ranking-602749",
+    "summary": "The result arrives roughly 11 weeks before El Salvador's Feb. 28, 2027 election, where Bukele is chasing a third consecutive term.\nA two-way race at the top CB Global Data interviewed 51,432 adults in 18 countries between Dec. 4 and 10, Bloomberg Línea reported.\nPolling coverage does not attribute the rebound to a single driver, though it coincided with high-profile coverage of El Salvador's expanding military mission in Haiti.\nEl Salvador's Supreme Electoral Tribunal formally inscribed Bukele and Vice President Félix Ulloa as Nuevas Ideas' ticket in late November.\nCB Global Data's January 2027 ranking will show whether Bukele's rebound holds heading into the final stretch of the campaign.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-14T21:54:44-05:00",
+    "slug": "three-central-american-traditions-just-won-unesco-status-heres-what-the-recognition-means-for-their",
+    "extraction_method": "newspaper4k",
+    "source_name": "latintimes.com"
+  },
+  {
+    "id": 22349,
+    "title": "How Autonomous Trucking Advanced in 2026",
+    "source_url": "https://www.truckinginfo.com/articles/how-autonomous-trucking-advanced-in-2026",
+    "summary": "Autonomous Trucks Beyond the Highway Getting off the interstate and into the customer’s operation is another challenge.\nVolvo Autonomous Solutions and Waabi’s October launch for Warp brought autonomous freight directly to third-party facilities along the Dallas–Houston corridor.\nBuying Autonomous Freight Capacity As autonomous trucking advances, companies are working out how fleets and shippers will buy it.\nPhotos: Autonomous Trucks at ACT Expo 2026 Aurora is pursuing both approaches in sequence.\nIt’s Safety Validation Where Autonomous Trucking Stands As of Mid-December 2026 Long-Haul/Highway Operations Regional/Local Autonomous Operations",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-14T21:46:13.615000+00:00",
+    "slug": "how-autonomous-trucking-advanced-in-2026-heavy-duty-trucking",
+    "extraction_method": "newspaper4k",
+    "source_name": "truckinginfo.com"
+  },
+  {
+    "id": 22375,
+    "title": "PFF College gives high recognition to Notre Dame’s Jonaz Walton",
+    "source_url": "https://sports.yahoo.com/college-football/articles/pff-college-gives-high-recognition-200035793.html",
+    "summary": "PFF College has given Notre Dame freshman running back Jonaz Walton plenty of love this season.\nWith the regular season coming to a close, that continued when PFF College tabbed Walton as the highest-graded true freshman running back at 90.2.\nIn 11 games, Walton has 739 yards rushing and six touchdowns on 113 carries, along with 11 catches for 117 yards.\nThe budding Notre Dame star leads all freshmen in the nation with 859 all-purpose yards and 72.8 rushing yards per game.\nContact/Follow us @IrishWireND on X (formerly Twitter) and like our page on Facebook to follow ongoing coverage of Notre Dame news, notes and opinions.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-14T20:00:35+00:00",
+    "slug": "pff-college-gives-high-recognition-to-notre-dames-jonaz-walton-yahoo-sports",
+    "extraction_method": "newspaper4k",
+    "source_name": "sports.yahoo.com"
+  },
+  {
+    "id": 22360,
+    "title": "Faraday Future to Be Thing of Past as it puts EV Biz Assets for Sale",
+    "source_url": "https://www.autoconnectedcar.com/2026/12/faraday-future-to-be-thing-of-past-as-it-puts-ev-biz-assets-for-sale/",
+    "summary": "Faraday Future Details What the Automotive Sale Includes The business offered for sale covers the intelligent electric vehicle operation, related assets and operating resources, and intellectual property and brand assets.\nProceeds from a sale, Faraday Future said, could significantly improve liquidity and support the robotics businesses it keeps.\nThe concept was built on the company’s Variable Platform Architecture, which Faraday Future said would underpin all future production vehicles.\nFaraday Future Unveils the FF 91 in 2017 A year later, at CES on January 4, 2017, Faraday Future showed the FF 91, a nominee for the Tech CARS Awards.\nFaraday Future Turns Toward Robotics in 2026 In February 2026, Faraday Future scheduled a robotics product launch at the NADA Show in Las Vegas under the theme “Robot & Vehicle +,” marking an expansion beyond vehicles.",
+    "category": "Connected Car",
+    "published_date": "2026-12-14T17:53:15-08:00",
+    "slug": "faraday-future-to-be-thing-of-past-as-it-puts-ev-biz-assets-for-sale-auto-connected-car-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "autoconnectedcar.com"
+  },
+  {
+    "id": 22380,
+    "title": "Brazil adds AI-powered ID card quality checks as issuance nears 70M",
+    "source_url": "https://www.biometricupdate.com/202612/brazil-adds-ai-powered-id-card-quality-checks-as-issuance-nears-70m",
+    "summary": "Standardizing national ID issuance at scale This development comes as Brazil has continued to expand issuance of the CIN.\nThe introduction of the AI-based quality-control service builds on the Federal Biometric Service established last year to oversee biometric checks associated with CIN issuance.\nBrazil’s initiative extends the application of AI in national identity systems beyond enrollment and biometric matching to physical document production and inspection stage.\nBrazil’s initiative extends the application of AI in national identity systems beyond enrollment and biometric matching to physical credential production and inspection.\nFor national ID programs involving multiple issuing authorities and production facilities, automated inspection could help maintain consistent document security and manufacturing standards as issuance scales.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-14T17:35:01-05:00",
+    "slug": "brazil-adds-ai-powered-id-card-quality-checks-as-issuance-nears-70m-biometric-update",
+    "extraction_method": "newspaper4k",
+    "source_name": "biometricupdate.com"
+  },
+  {
+    "id": 22395,
+    "title": "Albania’s use of facial recognition at protests puts Smart City plans under scrutiny",
+    "source_url": "https://www.biometricupdate.com/202612/albanias-use-of-facial-recognition-at-protests-puts-smart-city-plans-under-scrutiny",
+    "summary": "The government said it had used retrospective facial recognition to identify 52 people suspected of committing violent acts during the demonstrations.\nAlbania’s government signed a contract with UAE-based Presight AI in 2025 to deploy the company’s Smart City technology across 20 cities, reports BalkanInsight.\nThe Albanian government said in a statement that it had not used Presight’s Smart City system to identify protesters, as it is still in development.\nAn investigation by the Bureau of Investigative Journalism documented the use of facial recognition to monitor government critics in Kazakhstan.\nActivist Sanzhar Bokayev was flagged by facial recognition cameras at Almaty airport in June 2025.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-14T16:19:16-05:00",
+    "slug": "albanias-use-of-facial-recognition-at-protests-puts-smart-city-plans-under-scrutiny-biometric-update",
+    "extraction_method": "newspaper4k",
+    "source_name": "biometricupdate.com"
+  },
+  {
+    "id": 22383,
+    "title": "10 OT Security Companies to Know",
+    "source_url": "https://builtin.com/articles/ot-security-companies",
+    "summary": "Its threat intelligence team tracks dozens of adversary groups targeting industrial infrastructure and publishes an annual OT cybersecurity report detailing emerging threats and ransomware trends affecting OT networks.\nWaterfall Security Solutions builds hardware-enforced cybersecurity for operational technology networks, using Unidirectional Security Gateways that physically allow data to flow in only one direction, blocking remote cyberattacks on industrial control systems while still giving operators visibility into OT data.\nIts TXOne Complete architecture unifies network security, endpoint protection and entry-point inspection for OT assets, including legacy Windows systems that cannot be patched.\nIts product line includes the Guardian and Arc sensors for network and endpoint monitoring and Vantage IQ, an AI assistant for OT security teams.\nIn 2026 the company introduced Claire, an AI security agent trained on over a decade of OT and industrial data that helps analysts prioritize vulnerabilities and investigate alerts.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-14T15:51:33+00:00",
+    "slug": "10-ot-security-companies-to-know-built-in",
+    "extraction_method": "newspaper4k",
+    "source_name": "builtin.com"
+  },
+  {
+    "id": 22362,
+    "title": "Senator Blocks Fast-Track Approval of Connected Vehicle Security Act",
+    "source_url": "https://www.autobodynews.com/news/senator-blocks-fast-track-approval-of-connected-vehicle-security-act",
+    "summary": "A bill that would exempt connectivity hardware used to repair older vehicles and require a federal report on replaced air bags still lacks Senate approval after one senator blocked two fast-track requests to pass it.\nSen. Rand Paul, R-Ky., blocked a request Thursday, Dec. 10, to pass the Connected Vehicle Security Act by unanimous consent, according to Reuters.\n8730, the ban on covered vehicles would start Jan. 1, 2027, and the ban on connectivity hardware would start Jan. 1, 2030.\nEach report must assess the national security risks of aftermarket connectivity hardware used for repairs and warranty work.\nElectronics in electric vehicle batteries also count as connectivity hardware, but the ban on them could not take effect before model year 2032.",
+    "category": "Connected Car",
+    "published_date": "2026-12-14T13:46:47-08:00",
+    "slug": "senator-blocks-fast-track-approval-of-connected-vehicle-security-act-autobody-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "autobodynews.com"
+  },
+  {
+    "id": 22363,
+    "title": "Sen. Moreno urges dealers to advocate for the Connected Vehicle Security Act",
+    "source_url": "https://www.cbtnews.com/sen-moreno-connected-vehicle-security-act/",
+    "summary": "<br /> The debate over Chinese connected vehicles is becoming an increasingly important issue for the automotive industry, with national security, manufacturing and dealership jobs all part of the conversation.\nSen. Bernie Moreno joins us on today’s CBT Live for an exclusive interview to explain where the Connected Vehicle Security Act stands and what still needs to happen before it can become law.\nThe Connected Vehicle Security Act passed the House unanimously, according to Moreno, but faces a procedural hurdle in the Senate.\nHe raised concerns about connected vehicles collecting sensitive information and the potential risks as autonomous technology expands to passenger vehicles and commercial trucks.\nThese concerns, he argued, make the legislation both an automotive industry issue and a national security priority.",
+    "category": "Connected Car",
+    "published_date": "2026-12-14T13:05:13-05:00",
+    "slug": "sen-moreno-urges-dealers-to-advocate-for-the-connected-vehicle-security-act-cbt-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "cbtnews.com"
+  },
+  {
+    "id": 22365,
+    "title": "In-Car Gaming Systems: The Next Step in Modern Vehicle Entertainment",
+    "source_url": "https://theweeklydriver.com/in-car-gaming-systems-the-next-step-in-modern-vehicle-entertainment/",
+    "summary": "How In-Car Gaming Systems Work The technology that enables gaming inside vehicles improves the passenger gaming experience exponentially.\nSoftware updates and internet connectivity for in-car entertainment systems can expand available entertainment options.\nSmartphone and Console Integration Smartphones, portable gaming devices, and compatible controllers can complement vehicle entertainment systems, particularly for passengers.\nFAQs on In-Car Gaming Systems What are in-car gaming systems?\nIn-car gaming systems are entertainment platforms that allow passengers to play video games through vehicle infotainment displays, connected devices, or portable gaming hardware.",
+    "category": "Connected Car",
+    "published_date": "2026-12-14T09:09:45-08:00",
+    "slug": "in-car-gaming-systems-the-next-step-in-modern-vehicle-entertainment-the-weekly-driver",
+    "extraction_method": "newspaper4k",
+    "source_name": "theweeklydriver.com"
   },
   {
     "id": 22343,
@@ -16,10 +621,54 @@
     "source_url": "https://www.drivencarguide.co.nz/news/moza-brings-officially-licensed-direct-drive-racing-wheels-to-playstation/",
     "summary": "Moza Racing has added PlayStation compatibility to its sim racing hardware lineup.\nMoza Racing has announced its first officially licensed sim racing hardware for PlayStation 5 and PlayStation 4, opening up its direct-drive ecosystem to Sony's console racers for the first time.\nThe new range, developed in collaboration with Sony Interactive Entertainment, comprises three products: the R5S Pro Racing Simulator, R16S Ultra Racing Simulator and standalone R16S Ultra Direct Drive Wheel Base.\nIt's designed to appeal to newcomers moving on from a controller or conventional entry-level racing wheel.\nBoth wheelbases are compatible with a broad selection of Moza steering wheels, pedals, shifters and other peripherals, allowing users to expand their setups over time.",
     "category": "Sim Racing",
-    "published_date": "2026-12-14T00:00:00",
+    "published_date": "2026-12-13T20:37:48",
     "slug": "moza-brings-officially-licensed-direct-drive-racing-wheels-to-playstation-driven-car-guide",
     "extraction_method": "newspaper4k",
     "source_name": "drivencarguide.co.nz"
+  },
+  {
+    "id": 22352,
+    "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+    "source_url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+    "summary": "Self-driving trucks startup Kodiak AI has entered an exclusive club in the autonomous vehicle industry.\nThe milestone, which has been years in the making, marks the beginning of the company’s commercial driverless highway service.\nFor now, Kodiak has just one driverless truck carrying freight for Ikea on Interstate 45 between Dallas and Houston.\nKodiak’s journey to a commercial driverless trucking service stretches back further than 2022.\nUnder this business model, Kodiak owns and operates the self-driving trucks as a third-party carrier on behalf of other companies.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-14T00:00:00",
+    "slug": "kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways-techcrunch",
+    "extraction_method": "newspaper4k",
+    "source_name": "techcrunch.com"
+  },
+  {
+    "id": 22376,
+    "title": "Letter: These veterans also deserve recognition",
+    "source_url": "https://www.dailyherald.com/2026/12/14/letter-these-veterans-also-deserve-recognition/",
+    "summary": "The Cold War was our country’s longest running conflict.\nDuring this time period, it produced more veterans than any other war/conflict.\nYou will find no mention about the Cold War casualties on any Memorial Day program, or at any Veterans Day ceremony.\nA grateful nation generally pays tribute and gratitude to its military with a memorial or a monument.\nThe day after Christmas, it will be 35 years since our war/conflict was declared over (won by us, by the way.)",
+    "category": "Image Recognition",
+    "published_date": "2026-12-14T00:00:00",
+    "slug": "letter-these-veterans-also-deserve-recognition-daily-herald",
+    "extraction_method": "newspaper4k",
+    "source_name": "dailyherald.com"
+  },
+  {
+    "id": 22397,
+    "title": "This Week: Car Free Happy Hour, Light up the Night, Smart City Cycling",
+    "source_url": "https://sf.streetsblog.org/2026/12/14/this-week-car-free-happy-hour-light-up-the-night-smart-city-cycling",
+    "summary": "More from Streetsblog San Francisco Caltrain Gathers info for Eventual Fare Capping Starting January 1, even monthly pass holders will have to tap on and off with every ride.\nIt's annoying, but may be a necessary towards the next step in seamless transit When a Deadly Road Lands a City in Court — and When It Doesn’t It can be shockingly hard to sue a city over a dangerous road – even after someone gets hurt.\nBut a good understanding of the legal mechanisms that shield cities from litigation can help advocates make their case.\nThe Week in Short Video A warning about Trump, the LA River, a spoiler about Trump, and donate to support Streetsblog!\nSee all posts",
+    "category": "Smart Cities",
+    "published_date": "2026-12-14T00:00:00",
+    "slug": "this-week-car-free-happy-hour-light-up-the-night-smart-city-cycling-streetsblog-san-francisco",
+    "extraction_method": "newspaper4k",
+    "source_name": "sf.streetsblog.org"
+  },
+  {
+    "id": 22404,
+    "title": "Flynt Schuring, Job, Rogers Join as Porsche Contracted Drivers",
+    "source_url": "https://sportscar365.com/industry/flynt-schuring-job-rogers-promoted-to-porsche-contracted-drivers/",
+    "summary": "Flynt Schuring as well as sim racer graduates Sebastian Job and Joshua Rogers have been promoted to Porsche contracted drivers, as part of an 18-driver roster revealed on Monday.\nSchuring, who became the youngest-ever Porsche Mobil 1 Supercup champion this year as a Porsche Junior, steps up to GT3 machinery next year and will be part of Wright Motorsport’s lineup in next month’s IMSA WeatherTech SportsCar Championship season-opening Rolex 24 at Daytona.\nBoth Job and Rogers have been standouts in Porsche’s sim racing team and will compete on real circuits with the German manufacturer next year.\nBoth Wolf Henzler and Michelle Gatting are no longer contracted to Porsche.\nIn total, Porsche will have 32 drivers, either factory, contracted or Junior, for the 2027 seasons (pictured above).",
+    "category": "Sim Racing",
+    "published_date": "2026-12-14T00:00:00",
+    "slug": "flynt-schuring-job-rogers-join-as-porsche-contracted-drivers-sportscar365",
+    "extraction_method": "newspaper4k",
+    "source_name": "sportscar365.com"
   },
   {
     "id": 22325,
@@ -885,7 +1534,7 @@
     "source_url": "https://en.wowtale.net/2026/12/12/236375/",
     "summary": "Atom Computing, one of the leaders, has raised $355 million in Series D funding at a $5.9 billion post-money valuation.\nAtom Computing builds quantum computers from neutral atoms, individual atoms held in place by lasers and used as qubits.\nAtom was the first to pass 1,000 physical qubits and the first to commercially sell a quantum computer with logical qubits, which are error-corrected qubits.\nOn the government side, Atom won a $100 million R&D award from the U.S. Department of Commerce and is the only neutral-atom company selected for Stage C of DARPA’s Quantum Benchmarking Initiative.\nKorea’s OQT raised 14 billion won in pre-Series A funding for neutral-atom quantum computers.",
     "category": "Quantum Computers",
-    "published_date": "2026-12-12T00:00:00",
+    "published_date": "2026-12-11T22:35:56",
     "slug": "neutral-atom-quantum-computer-maker-atom-computing-raises-355m-series-d-wowtale",
     "extraction_method": "newspaper4k",
     "source_name": "en.wowtale.net"
@@ -1006,7 +1655,7 @@
     "source_url": "https://ua.news/en/dovkolo-svitu/armiia-ssha-uklala-kontrakt-na-605-7-mln-dlia-avtonomnikh-vantazhivok-breaking-defense",
     "summary": "In Washington, the US Army signed a $605.7 million contract with Carnegie Robotics with unspecified order quantities and delivery timelines for the Autonomy Transport Vehicle System program.\nDevelopment of the autonomous truck program In 2017, the US Army launched the Expedient Leader Follower program, which involved installing autonomous driving software on Palletized Load System trucks manufactured by Oshkosh Defense.\nThat same year, together with the Defense Innovation Unit, it selected Neya Systems, Carnegie Robotics, and Robotics Research Autonomous Industries, now called Forterra, to develop prototypes.\nAccording to an earlier Army statement, the first unit is expected to receive the new operational autonomous system in the second quarter of fiscal year 2027.\nWork locations will be determined by individual orders, and the contract is managed by Army Contracting Command at Detroit Arsenal.",
     "category": "Autonomous Trucks",
-    "published_date": "2026-12-11T22:40:25+00:00",
+    "published_date": "2026-12-11T22:34:25",
     "slug": "us-army-signs-6057-million-contract-for-autonomous-trucks-breaking-defense-uanews",
     "extraction_method": "newspaper4k",
     "source_name": "ua.news"
@@ -1083,7 +1732,7 @@
     "source_url": "https://www.kxan.com/news/local/new-daimler-truck-plant-may-transform-local-economy/amp/",
     "summary": "CALDWELL COUNTY, Texas (KXAN TV) — Unanimous approval to move forward with a massive development in Caldwell County.\nA truck manufacturing plant in Martindale is on the table as 2026 comes to a close.\nAnd the proximity of the plan to SH 130 may play a role in the decision by Daimler Truck North America (DTNA) to choose this location over others outside of Texas that the company is considering.\nThat came up in the recent Caldwell County Commissioners’ meeting.\n“Our idea here is to invest for the long term by building what we’re calling the next generation of manufacturing,” said Sebastian Martinez with Daimler Truck North America.",
     "category": "Autonomous Trucks",
-    "published_date": "2026-12-11T19:13:56-06:00",
+    "published_date": "2026-12-11T22:34:32",
     "slug": "new-daimler-truck-plant-may-transform-local-economy-kxan-austin",
     "extraction_method": "newspaper4k",
     "source_name": "kxan.com"
@@ -4570,7 +5219,7 @@
     "source_url": "https://lawstreet.co/international/indonesia-woos-global-investors-with-194-billion-project-pipeline-across-energy-infrastructure-and-smart-cities",
     "summary": "Nusa Dua, Bali, December 5, 2026: Indonesia is stepping up efforts to attract international investment, presenting a massive pipeline of projects worth approximately $194 billion across energy, infrastructure, urban development and smart cities.\nNew Renewable Energy Agreements Signed Several renewable energy agreements were also signed during the forum.\nSmart Cities: Indonesia's Next Major Investment Priority Beyond renewable energy, smart city development emerged as another major focus of the investment programme.\nThe approach signals a broader effort to increase private-sector participation in infrastructure development and reduce the financial burden on the government.\nDanantara Builds International Investment Partnerships Indonesia's sovereign investment agency, Danantara, played a central role in bringing international investors and project developers together.",
     "category": "Smart Cities",
-    "published_date": "2026-12-05T15:03:31",
+    "published_date": "2026-12-05T14:53:03",
     "slug": "indonesia-woos-global-investors-with-194-billion-project-pipeline-across-energy-infrastructure-and",
     "extraction_method": "newspaper4k",
     "source_name": "lawstreet.co"
@@ -8167,7 +8816,7 @@
     "source_url": "https://www.nbc4i.com/news/politics/ohio-bill-would-authorize-operation-of-driverless-cars-on-public-roads-set-guardrails/amp/",
     "summary": "COLUMBUS, Ohio (WCMH) – A recently introduced Ohio bill would authorize the operation of self-driving cars on public roads and set guidelines for the vehicles.\nThe legislation intends to establish a statewide framework, preventing local governments from adopting their own rules governing the operation of driverless vehicles.\nJohn Kasich that authorized driverless vehicle testing and pilot programs on public roads and highways.\nDriveOhio said it cannot comment on specific legislation but is supportive of creating an autonomous vehicle framework.\n“Determining fault in an autonomous vehicle crash presents challenges that don’t necessarily exist in traditional motor vehicle accidents,” he said.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-11-28T11:30:00-05:00",
+    "published_date": "2026-11-28T14:40:26",
     "slug": "ohio-bill-would-authorize-operation-of-driverless-cars-on-public-roads-set-guardrails-nbc4-wcmh-tv",
     "extraction_method": "newspaper4k",
     "source_name": "nbc4i.com"
@@ -9674,7 +10323,7 @@
     "source_url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/25/2003868331",
     "summary": "“If you think you can understand quantum mechanics, you don’t understand quantum mechanics,” US Deputy Chief of Mission Aaron D. Snipe said at the event, paraphrasing the famous quote from US physicist Richard Feynman.\nJapan’s quantum dawn has arrived — it has to figure out what to do with the daylight.\n“AI helps build better quantum computers, quantum computers then help AI become more intelligent,” he said.\nA Softbank representative said they are exploring how quantum computers might eventually integrate with data centers, an intriguing if premature idea.\nIt ranks second in quantum-computing patents granted between 2000 and 2024, behind only the US, according to McKinsey’s annual Quantum Technology Monitor.",
     "category": "Quantum Computers",
-    "published_date": "2026-11-25T00:00:00",
+    "published_date": "2026-11-24T16:40:05",
     "slug": "japans-quantam-dawn-is-here-now-comes-the-hard-part-taipei-times",
     "extraction_method": "newspaper4k",
     "source_name": "taipeitimes.com"
@@ -10906,7 +11555,7 @@
     "source_url": "https://www.tarmaclife.co.nz/news/california-bars-waymo-driverless-taxis-from-state-freeways/",
     "summary": "California’s Department of Motor Vehicles has barred Waymo’s driverless taxis from state freeways, citing safety concerns after recent construction-zone and traffic incidents.\nThe state’s Department of Motor Vehicles said on Tuesday that Waymo’s self-driving vehicles are not permitted on state freeways, citing safety concerns.\nWaymo has responded by pausing driverless freeway rides in all of its markets.\nIn the first, three Waymo vehicles entered an active construction zone on US Route 101.\nThe department also said Waymo vehicles have made “recurrent incursions” into active construction zones.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-11-22T22:15:00",
+    "published_date": "2026-11-22T13:43:40",
     "slug": "california-bars-waymo-driverless-taxis-from-state-freeways-tarmac-life",
     "extraction_method": "newspaper4k",
     "source_name": "tarmaclife.co.nz"
@@ -12787,7 +13436,7 @@
     "source_url": "https://www.orfonline.org/expert-speak/cities-at-cop31-recognition-without-resources",
     "summary": "Urbanisation Complicates the Climate Equation The emphasis on cities at COP31 comes at an important juncture.\nIndia’s Urban Climate Challenge India illustrates the difficulty of translating national climate ambitions into effective local action.\nIndia has invested extensively in urban infrastructure through national missions covering housing, sanitation, water supply, public transport, and smart cities.\nUN-Habitat’s analysis of 142 national climate plans found that 80 percent include well-developed urban measures, up from 50 percent in the previous round, indicating growing recognition of urban climate action within national commitments.\nHowever, including cities in national climate action plans is not the same as empowering them to deliver.",
     "category": "Smart Cities",
-    "published_date": "2026-11-18T18:20:12",
+    "published_date": "2026-11-18T14:44:38",
     "slug": "cities-at-cop31-recognition-without-resources-orfonlineorg",
     "extraction_method": "newspaper4k",
     "source_name": "orfonline.org"
@@ -14162,7 +14811,7 @@
     "source_url": "https://www.taiwannews.com.tw/en/news/6476516",
     "summary": "TAIPEI (Taiwan News) — The Taiwan Space Agency and Liscotech have completed on-orbit verification of a general-purpose graphics processing unit, giving the device a flight record, CNA reported.\nThe GPU uses radiation-resistant components and efficient heat dissipation to operate in space.\nChen said low Earth orbit satellites circle Earth about once every 100 minutes and pass over Taiwan for only seven or eight minutes.\nWith onboard processing, a satellite could interpret an image within seconds of capturing it and transmit the results while still over Taiwan.\nLiscotech Market Development Manager Yang Chih-chieh (楊志傑) said the GPU has since been used in other projects, including vessel detection.",
     "category": "Image Recognition",
-    "published_date": "2026-11-16T15:49:00",
+    "published_date": "2026-11-16T14:10:14",
     "slug": "taiwan-completes-in-orbit-test-of-satellite-gpu-taiwan-news",
     "extraction_method": "newspaper4k",
     "source_name": "taiwannews.com.tw"
@@ -21543,7 +22192,7 @@
     "source_url": "https://ua.news/en/world/britaniia-gotuietsia-zastosuvati-rozpiznavannia-oblich-dlia-immigratsiinogo-kontroliu-the-guardian",
     "summary": "The UK Home Office is preparing to use facial recognition technology at transport hubs and during public events for immigration control.\nAs The Guardian reports, the government is developing a programme to use live facial recognition cameras for general immigration control, including for non-criminal breaches of immigration rules.\nPeople under the age of 18 will not be included on facial recognition watchlists.\nTrials and further plans From November last year to February, immigration enforcement conducted three trials of the technology at the port of Holyhead in north Wales.\nBiometrics and Surveillance Camera Commissioner William Webster said he had not been consulted on the policy, and that the use of facial recognition for immigration purposes falls outside his remit.",
     "category": "Image Recognition",
-    "published_date": "2026-11-04T14:39:51+00:00",
+    "published_date": "2026-11-04T13:25:52",
     "slug": "britain-prepares-to-use-facial-recognition-for-immigration-control-the-guardian-uanews",
     "extraction_method": "newspaper4k",
     "source_name": "ua.news"
@@ -22203,7 +22852,7 @@
     "source_url": "https://www.aa.com.tr/en/world/ai-boosts-cybersecurity-threat-detection-after-php-vulnerability-emerges/4109933",
     "summary": "Cybersecurity organizations increasingly rely on artificial intelligence (AI) to spot vulnerabilities and conduct threat analyses, and the role of AI in identifying risks and patching affected code was further cemented by the recent discovery of the “PHP2Shell” vulnerability.\nThe PHP vulnerability, classified as a high-severity threat with a score of 9.2 out of 10 on the Common Vulnerability Scoring System (CVSS), allowed attackers to compromise web servers by executing code remotely.\nKubra Kalkan Cakmakci, an associate professor of computer engineering at Istanbul-based Ozyegin University, told Anadolu that AI accelerates software debugging and helps evaluate millions of potential errors simultaneously.\n“AI was able to analyze multiple layers quickly at the same time when detecting the PHP2Shell vulnerability, while humans can only work on and think through few steps at a time,” she said.\nSensoy stated that AI does not identify such vulnerabilities on its own, noting that initiatives like Patch the Planet have human experts guide the technology to potential weak spots.",
     "category": "Cybersecurity",
-    "published_date": "2026-11-03T14:41:45.870000",
+    "published_date": "2026-11-03T13:10:13",
     "slug": "ai-boosts-cybersecurity-threat-detection-after-php-vulnerability-emerges-anadolu-ajansı",
     "extraction_method": "newspaper4k",
     "source_name": "aa.com.tr"
@@ -23578,7 +24227,7 @@
     "source_url": "https://ua.news/en/technologies/mer-londona-khan-zaklikav-obmezhiti-kilkist-robotaksi-the-guardian",
     "summary": "London Mayor Sadiq Khan has called for a limit on the number of robotaxis on the streets of the British capital.\nHe spoke ahead of the possible approval by the UK government for fully driverless cars to operate in London, The Guardian reports.\nIn his view, the mass deployment of autonomous cars should take place gradually and with proper regulation.\nThe mayor raised the issue of robotaxis’ impact on air quality, congestion, and the employment of private-hire drivers and traditional London taxi drivers.\nIn September, Uber began offering limited passenger rides in autonomous Wayve vehicles under a Transport for London licence.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-11-01T12:21:33+00:00",
+    "published_date": "2026-11-01T12:11:52",
     "slug": "london-mayor-khan-calls-for-cap-on-robotaxis-the-guardian-uanews",
     "extraction_method": "newspaper4k",
     "source_name": "ua.news"
@@ -28979,7 +29628,7 @@
     "source_url": "https://www.barrheadnews.com/news/national/26663059.festive-shoppers-scanned-oxford-street-gets-facial-recognition-cameras/",
     "summary": "Oxford Street is one of the world’s busiest shopping areas, with about half a million visitors each day.\nIt comes as a stretch of Oxford Street is due to be pedestrianised next week, with plans for the whole street to eventually become traffic-free.\nThe Metropolitan Police plans to use static, live, facial recognition cameras in London’s West End and Soho – which have some of the highest crime rates in London.\nYet permanent, facial recognition cameras are set to be installed in one of the country’s busiest destinations without a legal framework to protect the public’s rights.\nA Met spokesperson said: “Live, facial recognition is an important tool which is helping us keep London safe.",
     "category": "Image Recognition",
-    "published_date": "2026-10-23T11:12:23+00:00",
+    "published_date": "2026-10-23T10:39:19",
     "slug": "festive-shoppers-to-be-scanned-as-oxford-street-gets-facial-recognition-cameras-east-renfrewshire",
     "extraction_method": "newspaper4k",
     "source_name": "barrheadnews.com"
@@ -29881,7 +30530,7 @@
     "source_url": "https://www.nist.gov/news-events/news/2026/10/day-four-cybersecurity-career-week-explore-new-cyber-careers-community",
     "summary": "Cybersecurity Career Week October 19-24, 2026 nist.gov/nice/ccw The NICE Cyber Careers Community of Interest (COI) is excited to launch the new Open One Door Project.\nThis project is a member-led pilot created for Cybersecurity Career Week and aims to move beyond simple career awareness by driving actionable, direct support.\nThe project encourages cybersecurity professionals, educators, and employers to take single, high-impact actions -- such as mentoring, introductions, or offering hands-on experiences -- that help candidates actively advance along a cybersecurity career pathway.\nThe NICE Cyber Careers COI is a forum for cyber workforce stakeholders to network, engage in conversations, and share information about cyber career challenges and opportunities.\nTODAY'S ACTIVITIES Join us for today’s Cybersecurity Career Week activities: Challenge: Six Day #mycyberjob Media Challenge October 19-24, 2026 (All Week) X, Instagram, Facebook, LinkedIn and other Tag: @NISTCyber Take out your phones, tablets, and computers!",
     "category": "Cybersecurity",
-    "published_date": "2026-10-22T08:00:00-04:00",
+    "published_date": "2026-10-22T10:46:59",
     "slug": "day-four-of-cybersecurity-career-week-explore-the-new-cyber-careers-community-of-interest-project",
     "extraction_method": "newspaper4k",
     "source_name": "nist.gov"
@@ -30563,7 +31212,7 @@
     "source_url": "https://www.nist.gov/news-events/news/2026/10/day-three-cybersecurity-career-week-explore-cybercareerweek-resources",
     "summary": "Did you know there are many types of cybersecurity roles and that there are many pathways to a cybersecurity career?\nCybersecurity Career Week (CCW) inspires and promotes awareness of cybersecurity careers, including resources and tools to help learn, communities where you can network and engage, and activities to help you plan your next steps.\nVisit our page on Discovering Cybersecurity Careers to learn more about the wide range of career options and find resources such as job descriptions, salary information, employment outlooks, educational requirements, overviews of sample cybersecurity opportunities, and more.\nCybersecurity Career Week is coordinated by the NICE program at the National Institute of Standards and Technology under the U.S. Department of Commerce and supported by a community of government, academic, nonprofit, and private industry stakeholders.\nCommercial entities, materials, and resources provided in support of Cybersecurity Career Week may be included in this email or on the nist.gov/nice/ccw website or linked websites.",
     "category": "Cybersecurity",
-    "published_date": "2026-10-21T08:00:00-04:00",
+    "published_date": "2026-10-21T10:46:41",
     "slug": "day-three-of-cybersecurity-career-week-explore-cybercareerweek-resources-national-institute-of",
     "extraction_method": "newspaper4k",
     "source_name": "nist.gov"
@@ -31146,7 +31795,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/market-industry/chinese-autonomous-driving-in-europe-how-close-is-it-to-the-global-supply-chain-2112423838976987136",
     "summary": "Gasgoo Munich-On the streets of Paris, Chinese autonomous driving technology is out to prove its worth.\nDiverse road conditions abroad were once a major barrier for the export of autonomous driving technology.\nThis explains why Chinese autonomous driving firms are racing to establish local European teams.\nWhat defines the completion of globalization for Chinese autonomous driving?\nFrom vehicle exports driving supplier expansion to Chinese technology participating in global model definition, system R&D, and industry specialization, the internationalization of Chinese autonomous driving is entering a new phase.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-10-20T14:00:02",
+    "published_date": "2026-10-20T10:32:37",
     "slug": "chinese-autonomous-driving-in-europe-how-close-is-it-to-the-global-supply-chain-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -31454,7 +32103,7 @@
     "source_url": "https://www.nist.gov/news-events/news/2026/10/day-two-cybersecurity-career-week-exploring-cyber-careers",
     "summary": "Did you know the NICE Workforce Framework for Cybersecurity (NICE Framework) provides a foundation for people who are exploring cyber careers?\nYou can use the NICE Framework to explore cybersecurity careers, build your skills, help in hiring and career planning, and much more.\nWhether you are just starting out or looking to map out your next move, NICE offers tools and community resources to help you navigate your cybersecurity career.\nCybersecurity Career Week is coordinated by the NICE program at the National Institute of Standards and Technology under the U.S. Department of Commerce and supported by a community of government, academic, nonprofit, and private industry stakeholders.\nCommercial entities, materials, and resources provided in support of Cybersecurity Career Week may be included in this email or on the nist.gov/nice/ccw website or linked websites.",
     "category": "Cybersecurity",
-    "published_date": "2026-10-20T08:00:00-04:00",
+    "published_date": "2026-10-20T10:33:04",
     "slug": "day-two-of-cybersecurity-career-week-exploring-cyber-careers-national-institute-of-standards-and",
     "extraction_method": "newspaper4k",
     "source_name": "nist.gov"
@@ -31905,7 +32554,7 @@
     "source_url": "https://www.carsales.com.au/editorial/details/toyota-reveals-where-your-connected-car-data-goes-153292/",
     "summary": "Top-selling car brand confirms some Australian customer data is processed overseas as connected cars top a million The News Toyota Australia has confirmed that some data from its connected vehicles is processed and stored overseas in the Americas and South-East Asia, as the number of connected Toyotas on local roads passed 1 million.\nSenior executives at Toyota Australia said the majority of the data was hosted in secure data centres in Australia, and that protecting it was as important as protecting customers on the road.\nAs I have said before, protecting customer data is as essential as protecting their safety on the road,” he said.\n“Our data systems are hosted in secure data centres, the majority of which are located in Australia, with some data also processed and stored in secure Toyota-managed environments in North America and Singapore.”\nMore recently Toyota and Hyundai have been investigated by the Australian privacy watchdog over their data practices particularly in relation to data collection, sharing and deletion.",
     "category": "Connected Car",
-    "published_date": "2026-10-19T14:33:34",
+    "published_date": "2026-10-19T11:27:17",
     "slug": "toyota-reveals-where-your-connected-car-data-goes-carsales",
     "extraction_method": "newspaper4k",
     "source_name": "carsales.com.au"
@@ -32202,7 +32851,7 @@
     "source_url": "https://www.nist.gov/news-events/news/2026/10/2026-cybersecurity-career-week-here-september-19-24-2026",
     "summary": "Cybersecurity Career Week October 19-24, 2026 nist.gov/nice/ccw Today marks the start of Cybersecurity Career Week, an effort to promote the discovery of cybersecurity careers and share resources that increase understanding of multiple learning pathways and credentials that lead to careers.\nJoin others in sharing your short videos, pictures, or stories on social media to help spread information about cybersecurity careers.\nShare at least one reason you love your job in cybersecurity each day of the week between October 19-24, 2026.\nJoin the #CyberCareerChat X chat to celebrate Cybersecurity Career Week, a campaign led by @NISTCyber to inspire and promote the exploration of cybersecurity careers.\nParticipate in the Open One Door Project The project encourages cybersecurity professionals, educators, and employers to take single, high-impact actions - such as mentoring, introductions, or offering hands-on experiences - that help candidates actively advance along a cybersecurity career pathway.",
     "category": "Cybersecurity",
-    "published_date": "2026-10-19T08:00:00-04:00",
+    "published_date": "2026-10-19T11:27:23",
     "slug": "2026-cybersecurity-career-week-is-here-september-19-24-2026-national-institute-of-standards-and",
     "extraction_method": "newspaper4k",
     "source_name": "nist.gov"
@@ -32345,7 +32994,7 @@
     "source_url": "https://www.newyorker.com/magazine/2026/10/19/were-learning-to-live-with-waymos-its-going-weird",
     "summary": "that causes someone to lose their job,” Bryant Walker Smith, a law professor at the University of South Carolina who studies autonomous driving, told me.\nIf autonomous driving is the future, it’s a future you can visit in San Francisco.\nRidesharing provided a business model for autonomous cars, and rideshare companies were eager to eliminate the expense of human drivers.\nTesla and Uber had embraced a Wild West image; Waymo was doing its autonomous driving in hybrid Chrysler minivans.\nWaymo sought a restraining order against Stacker One; the City of Santa Monica sued Waymo; Waymo sued Santa Monica.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-10-19T00:00:00",
+    "published_date": "2026-10-12T13:44:12",
     "slug": "were-learning-to-live-with-waymos-its-going-weird-the-new-yorker",
     "extraction_method": "newspaper4k",
     "source_name": "newyorker.com"
@@ -33731,7 +34380,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/icv/navinfo-wins-bid-for-beijing-dual-intelligence-city-40-roadside-sensing-project-2110979602792288257",
     "summary": "Gasgoo Munich- NavInfo has secured a roughly 100.26 million yuan contract to supply roadside intelligent perception equipment for Beijing's \"Dual Smart\" City 4.0 project in Fangshan District.\nImage source: NavInfo This marks the first direct contract NavInfo has won as the lead bidder for roadside perception equipment under the city's 4.0 phase.\nThe focus has shifted — rather than serving vehicle-road autonomous driving, the project now targets smart city and traffic management.\nNavInfo said the win validates both its underlying data capabilities and its ability to deliver roadside perception systems.\nMoving from the \"spatiotemporal base\" of Tongzhou's 3.0 phase to the \"perception delivery\" of Fangshan's 4.0 phase, NavInfo is leveraging high-definition maps to build an end-to-end capability chain — from raw data to roadside perception.",
     "category": "Smart Cities",
-    "published_date": "2026-10-16T14:21:31",
+    "published_date": "2026-10-16T10:17:58",
     "slug": "navinfo-wins-bid-for-beijing-dual-intelligence-city-40-roadside-sensing-project-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -34600,7 +35249,7 @@
     "source_url": "https://www.jpost.com/business-and-innovation/article-911789",
     "summary": "LinkedIn shared its 2026 ranking of the best Israeli startups on Wednesday, with the newly unveiled identity security firm Oak, which was launched publicly in July with a $60 million seed investment, leading the ranking.\nGreylock Partners, Accel, and CRV led Oak's seed funding, and Shai Morag, who has already founded two cybersecurity companies acquired by market giants such as Palo Alto Networks and Tenable, co-founded the company with Tal Marom.\nThe three-year-old AI development firm doubleAI placed second, AI operating system developer Wonderful placed third, open software platform Kela Technologies was fourth, and business-to-business (B2B) cybersecurity firm Kela Technologies placed fifth.\nThe full ranking includes Cyera (Private network security), Notch (AI automation), Mate Security (Cybersecurity), Eon (Cloud data protection), Port (Workflow automation), Encore AI (AI data analysis), Limitless Labs (AI for precision manufacturing), Adaptive6 (Spending control), Dream (AI cybersecurity), and FINQ (AI fintech firm).\nHow is the LinkedIn ranking made?",
     "category": "Cybersecurity",
-    "published_date": "2026-10-15T13:04:59+00:00",
+    "published_date": "2026-10-15T10:29:15",
     "slug": "linkedin-unveils-ranking-of-best-israeli-startups-of-2026-with-cybersecurity-ai-firms-leading-the",
     "extraction_method": "newspaper4k",
     "source_name": "jpost.com"
@@ -35205,7 +35854,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/news/zelos-launches-first-national-level-l4-autonomous-driving-test-project-in-thailand-2110245257664225281",
     "summary": "Gasgoo Munich- From Sept. 1 to 10, Zelos teamed up with two Thai agencies — the Department of Science Service and the Office of the National Science, Technology and Innovation Policy Committee, both under the Ministry of Higher Education, Science, Research and Innovation — to launch the country's first national-level L4 connected and autonomous vehicle test project, evaluating the Zelos RoboVan.\nTesting relies on Thailand's T-CAV automated proving infrastructure, referencing the ADAS EURO NCAP standard and the international ISO 22737:2021 standard for low-speed autonomous driving systems on predefined routes.\nThere, the Zelos RoboVan will enter a live industrial park to navigate real-world logistics scenarios.\nThailand's Office of the National Science, Technology and Innovation Policy Committee says the road data generated will help shape the country's future autonomous driving policies, L4 test standards and admission criteria.\nZelos, for its part, already operates across China, Japan, South Korea, Singapore, the United Arab Emirates and Austria, running logistics services in express delivery, fresh goods and food distribution.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-10-14T13:43:30",
+    "published_date": "2026-10-14T10:46:15",
     "slug": "zelos-launches-first-national-level-l4-autonomous-driving-test-project-in-thailand-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -35260,7 +35909,7 @@
     "source_url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-911641",
     "summary": "Cybersecurity company Pluto Security reported yesterday (Tuesday) the completion of a $34 million funding round, unveiling itself to the public for the first time.\nPluto develops a platform that secures AI tools in organizations and the applications that company employees build using them.\nIt allows information security teams to view the organization's AI environment, from the AI tools employees use, the components and services connected to them, to the applications, agents, and automations they build.\nThis comes after the company found that most information security managers in various organizations were born in the 1990s and sought a way to connect with them.\nWe research the risks they encounter and build tools that help them deal with them.",
     "category": "Cybersecurity",
-    "published_date": "2026-10-14T10:50:00+00:00",
+    "published_date": "2026-10-14T10:46:58",
     "slug": "cybersecurity-company-pluto-security-raises-34-million-the-jerusalem-post",
     "extraction_method": "newspaper4k",
     "source_name": "jpost.com"
@@ -35887,7 +36536,7 @@
     "source_url": "https://www.thenational.scot/news/26632367.police-consider-using-facial-recognition-scottish-football-games/",
     "summary": "The meeting was held on August 20, the day after Craig Naylor, His Majesty’s Chief Inspector of Constabulary in Scotland (HMICS), went public with calls for facial recognition technology to be used to monitor who is attending football matches.\nPolice Scotland has never deployed facial recognition technology, although it is controversially used south of the Border.\nThe minutes of the meeting between the Scottish Government and Police Scotland in August state: “The Cabinet Secretary invited views on HMICS's recent comments regarding the potential use of Live Facial Recognition technology to help tackle football-related disorder.\n“The Chief Constable noted that the technology is already used by a number of police forces elsewhere in the UK, as well as by Border Force in England and Wales.\nThe minutes add: “The Chief Constable … advised that work to implement the new arrangements was underway.",
     "category": "Image Recognition",
-    "published_date": "2026-10-13T13:31:44+00:00",
+    "published_date": "2026-10-13T13:05:30",
     "slug": "police-considering-use-of-facial-recognition-on-scottish-football-fans-chief-says-the-national-scot",
     "extraction_method": "newspaper4k",
     "source_name": "thenational.scot"
@@ -38494,7 +39143,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/market-industry/foton-motor-partners-with-zyt-deploying-high-level-autonomous-driving-in-commercial-vehicles-2108498346372460544",
     "summary": "Gasgoo Munich- BAIC FOTON MOTOR Co., Ltd. and Shenzhen Zhuoyu Technology Co., Ltd. (ZYT) have officially signed a strategic partnership agreement to advance high-level autonomous driving in commercial vehicles.\nImage Source: ZYT Under the agreement, the partners will jointly develop intelligent driving solutions for heavy-duty trucks, light commercial vehicles, and autonomous logistics vehicles.\nSimultaneously, the companies aim to optimize the supply chain to deliver cost-effective, scalable intelligent driving products for commercial vehicles.\nIt also covers city NOA for light commercial vehicles, the promotion of high-level driving systems overseas, and pilot programs for L3/L4 intelligent connected vehicles.\nEstablished in 1996, Foton Motor is China's largest commercial vehicle manufacturer by scale and product variety.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-10-09T18:01:49",
+    "published_date": "2026-10-09T12:12:48",
     "slug": "foton-motor-partners-with-zyt-deploying-high-level-autonomous-driving-in-commercial-vehicles-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -39242,7 +39891,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/news/rinoai-completes-100-million-series-c-financing-2108114768249704449",
     "summary": "All Rights Reserved.\nDo not reproduce, copy and use the editorial content without permission.\nContact us: autonews@gasgoo.com",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-10-08T16:37:31",
+    "published_date": "2026-10-08T12:23:34",
     "slug": "rinoai-completes-100-million-series-c-financing-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -40639,7 +41288,7 @@
     "source_url": "https://www.orfonline.org/expert-speak/fundamentals-of-quantum-technology",
     "summary": "Today, QT refers to these three areas: quantum computing, quantum communication and quantum sensing.\nConsequently, this gave rise to novel avenues such as quantum communication and quantum sensing, in addition to QC.\nToday, QT refers to these three areas: quantum computing, quantum communication and quantum sensing.\nQuantum Communication Quantum communication comprises two areas: Quantum Key Distribution (QKD), which is implemented in hardware and Post-Quantum Cryptography (PQC), which is implemented in software.\nQuantum Sensing Sensing refers to the accurate measurement of physical quantities such as acceleration, temperature, electromagnetic and gravitational fields.",
     "category": "Quantum Computers",
-    "published_date": "2026-10-06T15:37:44",
+    "published_date": "2026-10-06T12:21:35",
     "slug": "fundamentals-of-quantum-technology-orfonlineorg",
     "extraction_method": "newspaper4k",
     "source_name": "orfonline.org"
@@ -41068,7 +41717,7 @@
     "source_url": "https://www.aasa.org/professional-learning/event/2026/10/06/default-calendar/making-cybersecurity-everyone's-business-moving-cyber-preparedness-beyond-the-it-department",
     "summary": "Cybersecurity isn’t just about finding vulnerabilities.\nIt’s about what district leaders do with what they learn.\nCyber insurance and trusted incident response partners are essential to district cybersecurity.\nBut when an incident occurs, district leaders still must make the operational decisions that keep schools running.\nThe best time to practice those decisions is before a crisis—and to reinforce cybersecurity as a shared organizational responsibility.",
     "category": "Cybersecurity",
-    "published_date": "2026-10-06T00:00:00",
+    "published_date": "2026-09-12T09:42:50",
     "slug": "making-cybersecurity-everyones-business-moving-cyber-preparedness-beyond-the-it-department-aasaorg",
     "extraction_method": "newspaper4k",
     "source_name": "aasa.org"
@@ -42091,7 +42740,7 @@
     "source_url": "https://www.royston-crow.co.uk/news/26605423.live-facial-recognition-technology-rolled-cambridge/",
     "summary": "Following a series of successful deployments in Peterborough, the equipment, which allows officers to identify wanted people, was rolled out in Cambridge city centre on Friday (October 2).\nDeleted images and data cannot be retrieved.\nSergeant Luke Charlton from the Cambridge neighbourhood team said: \"Live facial recognition is another valuable tool that helps us protect the public by identifying wanted offenders and those who may pose a risk to our communities.\n\"Following successful deployments in Peterborough, we’re now bringing this technology to Cambridge.\nFor more information about live facial recognition in Cambridgeshire, visit the force website.",
     "category": "Image Recognition",
-    "published_date": "2026-10-04T11:50:10+00:00",
+    "published_date": "2026-10-04T11:27:32",
     "slug": "live-facial-recognition-to-identify-wanted-people-rolled-out-in-cambridge-royston-crow",
     "extraction_method": "newspaper4k",
     "source_name": "royston-crow.co.uk"
@@ -44566,7 +45215,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/news/2026-world-intelligent-connected-vehicle-conference-to-be-held-in-beijing-in-october-2105195125465894913",
     "summary": "Gasgoo Munich- Officials from the Ministry of Industry and Information Technology, the Ministry of Transport, and the Beijing municipal government gathered in Beijing on September 28 for a press briefing on the upcoming 2026 World Intelligent Connected Vehicle Conference.\nJointly organized by the Ministry of Industry and Information Technology, the Ministry of Transport, and the Beijing Municipal People's Government, the conference is scheduled for October 21 to 23 at Beijing Etrong International Exhibition & Convention Center.\nUnder the theme \"Gathering Wisdom and Energy, Connecting the Infinite — Steadily Advancing into a New Era of Autonomous Driving,\" the event aims to establish a premier platform for policy alignment, technical co-creation, industrial integration, and global cooperation.\nSix thematic forums will cover policy and regulations, standards, key technologies, application ecosystems, connected collaboration, and digital and intelligent transformation.\nSix concurrent side meetings will address in-vehicle communication technology, automotive brand globalization, the automotive chip ecosystem, autonomous driving testing and verification, AI industry empowerment, and multi-scenario autonomous driving applications, rounding out the event's exchange framework.",
     "category": "Connected Car",
-    "published_date": "2026-09-30T15:15:52",
+    "published_date": "2026-09-30T12:39:25",
     "slug": "2026-world-intelligent-connected-vehicle-conference-to-be-held-in-beijing-in-october-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -44599,7 +45248,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/ev/geely-smart-charging-c12-launches-in-five-cities-in-china-2105185805705629697",
     "summary": "Gasgoo Munich- On Sept. 29, Geely Smart Charging C12 went live in five cities — Hangzhou, Shanghai, Ningbo, Jiaxing, and Xi'an — officially kicking off a dual rollout of product and experience.\nSince the Geely Auto Group unveiled the product on Sept. 23, Hohao Power has swiftly completed the five-city layout.\nFor users, the C12 upgrades are concrete.\nImage source: Geely In terms of store operations, the synchronized launch is a deep exploration into merging \"store services\" with \"charging experiences.\"\nGeely Smart Charging C12 will expand to more cities and stores nationwide, driving a \"faster, better, safer\" charging experience across a wider radius of daily life — making every trip smoother and more efficient.",
     "category": "Smart Cities",
-    "published_date": "2026-09-30T14:38:52",
+    "published_date": "2026-09-30T12:42:16",
     "slug": "geely-smart-charging-c12-launches-in-five-cities-in-china-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -46711,7 +47360,7 @@
     "source_url": "https://www.arcweb.com/blog/honeywell-benchmark-report-finds-critical-gaps-ot-cybersecurity-visibility",
     "summary": "Honeywell recently released its inaugural OT Cybersecurity Benchmark Report, delivering an important message for industrial organizations: OT cybersecurity maturity is no longer limited to protecting traditional production environments.\nAs industry analysts, we can sometimes assume that everyone already understands industrial cybersecurity fundamentals and fail to emphasize the basics of a successful OT cybersecurity program.\nInstead, the focus often shifts to newer technologies, even as many end users are still establishing their OT cybersecurity programs.\nAI Becomes a Core OT Security Capability The survey reveals broad adoption of artificial intelligence in OT cybersecurity operations.\nMeanwhile, 99 percent of respondents expect AI to significantly influence OT cybersecurity within the next two to three years.",
     "category": "Cybersecurity",
-    "published_date": "2026-09-27T12:00:00+00:00",
+    "published_date": "2026-09-27T10:59:54",
     "slug": "honeywell-benchmark-report-finds-critical-gaps-in-ot-cybersecurity-visibility-arc-advisory-group",
     "extraction_method": "newspaper4k",
     "source_name": "arcweb.com"
@@ -47888,7 +48537,7 @@
     "source_url": "https://bioengineer.org/trapped-ion-quantum-computer-simulates-particle-physics-with-qubits-and-phonons-together/",
     "summary": "Subject of Research: Hybrid qubit–phonon quantum simulation of Yukawa quantum field theory dynamics Article Title: Quantum field theory dynamics on a spin–phonon quantum computer Article References: Than, A. T., Kadam, S. V., Vikramaditya, V., Nguyen, N. H., Liu, X., Davoudi, Z., Green, A. M., & Linke, N. M. (2026).\nQuantum field theory dynamics on a spin–phonon quantum computer.\nTrapped-Ion Quantum Computer Simulates Particle Physics With Qubits and Phonons Together.\n“Trapped-Ion Quantum Computer Simulates Particle Physics With Qubits and Phonons Together.”\n“Trapped-Ion Quantum Computer Simulates Particle Physics With Qubits and Phonons Together.”",
     "category": "Quantum Computers",
-    "published_date": "2026-09-25T12:33:56+01:00",
+    "published_date": "2026-09-25T10:45:37",
     "slug": "trapped-ion-quantum-computer-simulates-particle-physics-with-qubits-and-phonons-together-bioengineerorg",
     "extraction_method": "newspaper4k",
     "source_name": "bioengineer.org"
@@ -48515,7 +49164,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/news/neolix-imile-form-strategic-partnership-to-drive-overseas-autonomous-delivery-2103062177857871873",
     "summary": "Gasgoo Munich- Neolix, a global provider of Level 4 autonomous urban logistics solutions, has entered a comprehensive strategic partnership with iMile, a worldwide delivery firm.\nTargeting markets in Europe, Latin America, and Australia, the alliance aims to scale L4 autonomous delivery technology across diverse scenarios including e-commerce, retail, and fresh food cold chains.\nImage Source: iMile In practice, the partners will coordinate distribution hubs with autonomous fleets to boost delivery speeds during peak periods and ensure reliable fulfillment.\nYu Enyuan, founder and CEO of Neolix, said the deal will bring autonomous delivery vehicles to more nations, accelerating the company's global scale-up.\nNeolix has deployed over 27,000 autonomous logistics vehicles globally, covering more than 300 cities across nearly 20 countries, with accumulated mileage exceeding 250 million kilometers.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-09-24T18:00:25",
+    "published_date": "2026-09-24T10:40:04",
     "slug": "neolix-imile-form-strategic-partnership-to-drive-overseas-autonomous-delivery-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -49109,7 +49758,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/news/saic-maxus-zhuoyu-technology-and-partners-form-partnership-to-deploy-50000-battery-swapping-autonomous-logistics-vehicles-2102738153009262592",
     "summary": "Gasgoo Munich-SAIC Maxus, Zhuoyu Technology, Contemporary Amperex Energy Service Technology Ltd. (CAES), and EthanGlobal have formed a strategic partnership in Beijing to deploy 50,000 autonomous logistics vehicles equipped with battery-swapping capabilities.\nThe agreement, reached on September 20, coincided with the official launch of \"Taichu,\" a cloud-based AI dispatch hub for urban logistics.\nSAIC Maxus will supply autonomous commercial vehicles tailored for urban logistics scenarios.\nThis collaboration brings together vehicle manufacturing, autonomous driving technology, battery-swapping infrastructure, and full-chain operations, aiming to deploy autonomous logistics vehicles at a scale of tens of thousands.\nPutting 50,000 battery-swapping autonomous vehicles into service will enable 7×24-hour continuous operation.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-09-23T20:33:04",
+    "published_date": "2026-09-23T14:59:56",
     "slug": "saic-maxus-zhuoyu-technology-and-partners-form-partnership-to-deploy-50000-battery-swapping-autonomous-logistics-vehicles-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -49219,7 +49868,7 @@
     "source_url": "https://www.jpost.com/israel-news/defense-news/article-909463",
     "summary": "The Israeli navy is moving toward becoming a semi-autonomous force and may eventually become nearly fully autonomous, the IDF said.\nIt has been reported that the Israeli navy has operated autonomous sea vehicles in recent years, though it is unclear when swarms at sea will be ready to roll out.\nDespite those navies' progress, Israel's navy said it is even more advanced in using robots and autonomy.\nThe navy said this means it will need more ships in the future to secure Israel's maritime national security interests.\nAt one stage, Israeli soldiers can focus solely on maintenance and safety issues with robots and autonomous systems operating most other systems.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-09-23T17:34:24+00:00",
+    "published_date": "2026-09-23T14:59:58",
     "slug": "israels-navy-is-preparing-for-a-future-with-robot-operated-ships-the-jerusalem-post",
     "extraction_method": "newspaper4k",
     "source_name": "jpost.com"
@@ -49428,7 +50077,7 @@
     "source_url": "https://www.cbs17.com/uncategorized/researchers-remotely-accessed-a-byd-pickup/amp/",
     "summary": "(TestMiles) – A controlled test of a BYD Shark 6 raises urgent questions about who can enter a connected vehicle, hear its occupants and operate its systems.\nAustralian broadcaster ABC’s Four Corners gave a BYD Shark 6 plug-in-hybrid pickup to Fortify Labs for a two-week cybersecurity examination, according to a published account of the investigation.\nThis was a supervised security test, not evidence of a widespread criminal attack on BYD owners.\nWhat the researchers say they controlled Modern vehicles routinely connect to cellular networks, phone applications, cloud services and manufacturers’ servers.\nBYD does not currently sell passenger vehicles in the United States, so American Shark owners are not the immediate audience for this warning.",
     "category": "Connected Car",
-    "published_date": "2026-09-23T12:30:06-04:00",
+    "published_date": "2026-09-23T15:00:13",
     "slug": "researchers-remotely-accessed-a-byd-pickup-cbs17com",
     "extraction_method": "newspaper4k",
     "source_name": "cbs17.com"
@@ -50000,7 +50649,7 @@
     "source_url": "https://www.ttnews.com/articles/case-autonomous-freight",
     "summary": "Aurora was the first to share a Safety Case Framework for both autonomous trucks and passenger vehicles, and this approach has now been widely adopted within the industry.\nEdge Case benchmarked Aurora's safety case against NHTSA's federal safety elements for automated driving, along with multiple industry standards and best practices, and confirmed it holds up: well-structured, aligned with best practices, and actively maintained.\nA Federal Framework Taking Shape With autonomous trucks already hauling freight on public highways, Congress is building on existing industry standards to advance a national framework.\nAurora's own safety case has already undergone the Edge Case review, evaluated against existing federal guidance, ahead of any requirement to do so.\nAurora Driver 2 is on the road today, hauling freight without anyone behind the wheel.",
     "category": "Autonomous Trucks",
-    "published_date": "2026-09-21T12:00:00-04:00",
+    "published_date": "2026-09-19T09:51:26",
     "slug": "the-case-for-autonomous-freight-transport-topics",
     "extraction_method": "newspaper4k",
     "source_name": "ttnews.com"
@@ -50473,7 +51122,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/news/zelos-let-those-who-understand-cars-build-vehicles-let-those-who-understand-ai-provide-safety-net-2101132613560766464",
     "summary": "He argued that the value of physical AI must be rooted in the field, refined through continuous iteration in real-world scenarios.\nThe core team brings over a decade of R&D experience, having contributed to the development of more than 150 types of unmanned vehicles.\nLooking ahead, Zelos plans to collaborate with various automakers via a V2X model to build ecosystem vehicles by the end of 2025.\nOn the technical front, Zelos has constructed a \"physical AI brain\" comprising three modules: the vehicle-side VIA algorithm, the cloud-side VI model, and Safety AI.\n\"Let those who understand cars build vehicles, and let those who understand L4 provide the safety net,\" he said.",
     "category": "Autonomous Vehicles",
-    "published_date": "2026-09-19T10:13:37",
+    "published_date": "2026-09-19T09:51:58",
     "slug": "zelos-let-those-who-understand-cars-build-vehicles-let-those-who-understand-ai-provide-safety-net-gasgoo-2",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -50484,7 +51133,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/market-industry/zelos-let-those-who-understand-cars-build-vehicles-let-those-who-understand-ai-provide-safety-net-2101132613560766464",
     "summary": "He argued that the value of physical AI must be rooted in the field, refined through continuous iteration in real-world scenarios.\nThe core team brings over a decade of R&D experience, having contributed to the development of more than 150 types of unmanned vehicles.\nLooking ahead, Zelos plans to collaborate with various automakers via a V2X model to build ecosystem vehicles by the end of 2025.\nOn the technical front, Zelos has constructed a \"physical AI brain\" comprising three modules: the vehicle-side VIA algorithm, the cloud-side VI model, and Safety AI.\n\"Let those who understand cars build vehicles, and let those who understand L4 provide the safety net,\" he said.",
     "category": "Smart Cities",
-    "published_date": "2026-09-19T10:13:37",
+    "published_date": "2026-09-19T09:54:12",
     "slug": "zelos-let-those-who-understand-cars-build-vehicles-let-those-who-understand-ai-provide-safety-net-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -51870,7 +52519,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/news/embodied-intelligences-big-three-brain-hand-data-why-does-synapx-want-to-grasp-them-all-2100426972919664641",
     "summary": "This is precisely why Synapx has simultaneously developed the brain, dexterous hand, and data collection sectors since its inception.\nIn just seven months, Synapx has launched three core systems: the SYNWorld embodied native world foundation model, the OctoH-Hand high-degree-of-freedom bionic dexterous hand, and the OctoSense next-generation embodied data collection product.\n“They help bridge the chain of human operation data collection, model training, and robot execution faster, allowing robots to generate feedback in real-world tasks and continuously boost productivity.”\n“It’s essentially hollowing out the dexterous hand’s drive unit and using a human hand for teleoperation or data collection, thereby aligning the data with the dexterous hand,” Fan explains.\nThe greatest value of Synapx’s “data collection twin” solution is that it avoids the deviations caused by motion retargeting.",
     "category": "Image Recognition",
-    "published_date": "2026-09-17T11:29:34",
+    "published_date": "2026-09-17T10:35:50",
     "slug": "embodied-intelligences-big-three-brain-hand-data-why-does-synapx-want-to-grasp-them-all-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -52959,7 +53608,7 @@
     "source_url": "https://q-ctrl.com/blog/expanding-the-capabilities-of-fire-opal-for-all-users",
     "summary": "At Q-CTRL, we build quantum infrastructure software that empowers enterprises, developers, and researchers to get the most out of quantum hardware.\nA recent independent benchmark, Quantum Error Management in Practice: A Cross-Stack Benchmark (Sierra-Sosa et al.\nGreater compiler control: Power users can now limit compiler approximations for more exact circuit execution.\n‍Optimize with real-world constraints Our Optimization solver has been setting records for challenging combinatorial optimization problems on real quantum hardware.\nTo help mitigate these effects, we’ve added circuit twirling directly to our estimator to improve expectation-value calculations.",
     "category": "Quantum Computers",
-    "published_date": "2026-09-16T00:00:00",
+    "published_date": "2026-09-15T10:38:35",
     "slug": "expanding-the-capabilities-of-fire-opal-for-all-users-q-ctrl",
     "extraction_method": "newspaper4k",
     "source_name": "q-ctrl.com"
@@ -53223,7 +53872,7 @@
     "source_url": "https://autonews.gasgoo.com/articles/market-industry/ponyai-unveils-fourth-generation-gac-t9-autonomous-heavy-duty-truck-at-iaa-transportation-2099805251778805761",
     "summary": "Gasgoo Munich-On September 14, Pony.ai and GAC Commercial Vehicle jointly unveiled an L4 autonomous heavy-duty truck at IAA Transportation in Hannover, Germany, marking the global debut of the fourth-generation GAC T9 autonomous heavy truck.\nThe new truck is part of Pony.ai's fourth-generation autonomous heavy truck lineup and is based on the GAC T9 battery-electric heavy truck.\nThe truck is equipped with Pony.ai's fourth-generation L4 autonomous driving system and GAC Commercial Vehicle's fully redundant chassis-by-wire system.\nImage source: Pony.ai The global debut of the T9 autonomous heavy-duty truck further expands cooperation between Pony.ai and GAC Group.\nThe jointly developed autonomous heavy trucks will also be marketed globally, with the partners seeking to bring China-developed autonomous heavy truck solutions to logistics operators worldwide.",
     "category": "Autonomous Trucks",
-    "published_date": "2026-09-15T18:19:08",
+    "published_date": "2026-09-15T10:36:14",
     "slug": "ponyai-unveils-fourth-generation-gac-t9-autonomous-heavy-duty-truck-at-iaa-transportation-gasgoo",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
@@ -53344,7 +53993,7 @@
     "source_url": "https://trans.info/lidl-cab-less-public-road-einride-502491",
     "summary": "The vehicle is now transporting goods between a Lidl warehouse and distribution centre and one of the retailer’s stores in Germany.\nEinride said the truck is handling real goods according to Lidl’s operational schedules on a route that includes public roads.\nLidl plans multi-stop autonomous route The current operation links a Lidl logistics facility directly with a store, but the partners already intend to expand the route.\nThomas Dangelmayer, head of operational logistics at Lidl Germany, said the retailer was examining “step by step” how such systems could be incorporated into its site logistics.\nEinride and Lidl say the technology could ultimately help address driver shortages, maintain continuity of deliveries and increase supply-chain resilience.",
     "category": "Autonomous Trucks",
-    "published_date": "2026-09-15T12:07:26+00:00",
+    "published_date": "2026-09-15T10:36:17",
     "slug": "lidl-puts-einrides-cab-less-autonomous-truck-on-german-roads-transinfo",
     "extraction_method": "newspaper4k",
     "source_name": "trans.info"
@@ -53377,7 +54026,7 @@
     "source_url": "https://ua.news/en/avtosvit/lidl-pochav-vikoristovuvati-v-nimechchini-bezkabinnu-avtonomnu-vantazhivku",
     "summary": "German supermarket chain Lidl has begun using a cabless autonomous electric truck from Swedish company Einride for daily transport between a logistics center and a store in Edermünde, Germany.\nAs InsideEVs reports, this is the first cabless truck with SAE Level 4 automation in the country to be used in daily operations on public roads.\nAccording to him, the permit provides a basis for further scaling autonomous logistics.\nEquipment and further plans The autonomous truck has nine external cameras, six radars, and four lidars.\nEinride is also negotiating with Lidl’s parent company on the possible use of more autonomous trucks.",
     "category": "Autonomous Trucks",
-    "published_date": "2026-09-15T11:31:02+00:00",
+    "published_date": "2026-09-15T10:36:22",
     "slug": "lidl-starts-using-cabless-autonomous-truck-in-germany-uanews",
     "extraction_method": "newspaper4k",
     "source_name": "ua.news"
@@ -53872,7 +54521,7 @@
     "source_url": "https://saiganak.com/event/tgs2026-corsair-elgato-fanatec-booth-announcement/",
     "summary": "CORSAIR, Elgato, and Fanatec to Jointly Exhibit at “TGS2026”!\nProducts from each brand will be combined in real-world usage scenarios and showcased as setups for gaming, streaming, and sim racing.\nExperience CORSAIR’s Gaming Setups In the CORSAIR area, we’ll showcase gaming setups tailored to a variety of players, along with esports experiences.\nVisitors can experience not only streaming but also ways to use the device to enhance their gaming experience.\nFor details on the exhibition, please check the official CORSAIR website or the official CORSAIR X ( @CORSAIR_JP ), Elgato X ( @elgatoJP ), and Fanatec X ( @fanatec_jp ) accounts.",
     "category": "Sim Racing",
-    "published_date": "2026-09-14T16:10:16+00:00",
+    "published_date": "2026-09-14T11:10:38",
     "slug": "corsair-elgato-and-fanatec-to-jointly-exhibit-at-tgs-2026-experience-gaming-streaming-and-sim-racing-environments-saiga-nak",
     "extraction_method": "newspaper4k",
     "source_name": "saiganak.com"
@@ -54565,7 +55214,7 @@
     "source_url": "https://www.tbsnews.net/worldbiz/china/chinese-technologies-help-drive-global-mining-industrys-green-transition-1541106?amp",
     "summary": "Green technologies, intelligent equipment and smart mining solutions showcased at the 2026 China Mining Conference and Exhibition are highlighting China's growing role in the global mining industry's shift toward greener and more sustainable practices.\nChina's green mining approach also extends to ecological research and conservation.\nFrom green mining and environmental restoration to community development, Chinese practices are providing practical examples for the global mining industry's green transformation, Ren said.\nThe transition toward green and low-carbon development has become a key direction for high-quality growth in the global mining industry.\nMohamed Noorain, CEO of Kossel Sudan mining enterprises, said China's technologies, standards and management experience in green mine development offer valuable lessons.",
     "category": "Autonomous Trucks",
-    "published_date": "2026-09-13T12:15:00",
+    "published_date": "2026-09-13T10:44:08",
     "slug": "chinese-technologies-help-drive-global-mining-industrys-green-transition-the-business-standard",
     "extraction_method": "newspaper4k",
     "source_name": "tbsnews.net"
@@ -57172,7 +57821,7 @@
     "source_url": "https://www.verticalfarmdaily.com/article/9868867/using-ai-to-detect-disease-in-hydroponic-produce/",
     "summary": "In traditional farming, water use is typically high, and manual work is required on a regular basis, leading to inefficient use of resources and late crop disease detection.\nIn order to overcome these problems, this research suggests an IoT and artificial intelligence (AI) based smart hydroponics system for a sustainable agricultural system.\nThe application of AI image recognition for early disease detection and the real-time and historical plant data analysis for resource-management recommendations are suggested.\nHence, the study was proposed to develop the integrated smart hydroponics system which integrates AgriFlow, hydroponics, IoT, AI, remote access, and data driven optimization.\nAgriFlow: An AI and IoT-Based Smart Hydroponic Farming System AgriFlow : An A IoT-Enabled Smart Hydroponic Farming System for Intelligent Monitoring, Automated Resource Management, and Plant Disease Detection AgriFlow: An AI and IoT-Based Smart Hydroponic Farming System 2.",
     "category": "Image Recognition",
-    "published_date": "2026-09-09T15:21:00",
+    "published_date": "2026-09-09T13:40:33",
     "slug": "using-ai-to-detect-disease-in-hydroponic-produce-verticalfarmdailycom",
     "extraction_method": "newspaper4k",
     "source_name": "verticalfarmdaily.com"
