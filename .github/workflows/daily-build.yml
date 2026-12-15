@@ -90,7 +90,7 @@ jobs:
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
 
           # Add updated files
-          git add data/articles.db data/articles.json data/categories.json
+          git add data/articles.db data/articles.json data/categories.json data/meta.json
 
           # Check if there are changes to commit
           if git diff --cached --quiet; then

@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import RelatedArticles from '../../components/RelatedArticles.astro';
-import { formatRelativeTime, slugify } from '../../utils/formatTime';
+import { formatDate, isoDate, slugify } from '../../utils/formatTime';
+import { relatedArticles } from '../../utils/related';
 import type { GetStaticPaths } from 'astro';
 import articles from '../../../../data/articles.json';
 
@@ -34,21 +35,9 @@ const { article } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const categorySlug = slugify(article.category);
 
-// Format date for display
-function formatDate(dateString: string): string {
-  const date = new Date(dateString);
-  return date.toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric'
-  });
-}
-
-// Get related articles from the same category (excluding current, max 4)
-const sortedArticles = [...articles]
-  .filter((a) => a.category === article.category && a.slug !== article.slug)
-  .sort((a, b) => new Date(b.published_date).getTime() - new Date(a.published_date).getTime())
-  .slice(0, 4);
+// Up to four from the same category: by shared title keywords, then by nearness
+// in time (see utils/related.ts).
+const related = relatedArticles(article.slug);
 ---
 
 <BaseLayout title={article.title} activeCategory={article.category}>
@@ -65,7 +54,7 @@ const sortedArticles = [...articles]
         </div>
         <h1 class="article-detail-title">{article.title}</h1>
         <div class="article-byline">
-          <span>{formatDate(article.published_date)}</span>
+          <time datetime={isoDate(article.published_date)}>{formatDate(article.published_date, 'long')}</time>
           {article.source_name && (
             <>
               <span class="sep">&middot;</span>
@@ -104,7 +93,7 @@ const sortedArticles = [...articles]
     </div>
 
     <RelatedArticles
-      articles={sortedArticles}
+      articles={related}
       categoryName={article.category}
       categorySlug={categorySlug}
     />

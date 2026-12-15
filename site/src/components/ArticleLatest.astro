@@ -1,5 +1,5 @@
 ---
-import { formatRelativeTime, slugify } from '../utils/formatTime';
+import { formatDate, isoDate } from '../utils/formatTime';
 
 interface Props {
   article: {
@@ -33,7 +33,7 @@ function truncateHook(text: string, max: number = 180): string {
   <div class="article-meta">
     <span class="category-label">{article.category}</span>
     <span class="sep">&middot;</span>
-    <span>{formatRelativeTime(article.published_date)}</span>
+    <time datetime={isoDate(article.published_date)}>{formatDate(article.published_date)}</time>
     {article.source_name && (
       <>
         <span class="sep">&middot;</span>

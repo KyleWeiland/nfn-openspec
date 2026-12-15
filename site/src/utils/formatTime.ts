@@ -1,32 +1,56 @@
 /**
- * Format a date string as a relative timestamp or absolute date.
- *
- * - <1h  → "Xm ago"
- * - <24h → "Xh ago"
- * - <48h → "1d ago"
- * - >48h → "Apr 2, 2026"
+ * Dates are shown as absolute dates, never as "3h ago". The site is static: a
+ * relative time is worked out once, at build, and is wrong for every reader who
+ * arrives later. Everything here reads and prints UTC, so a build gives the same
+ * pages whatever the timezone of the machine that runs it.
  */
-export function formatRelativeTime(dateString: string): string {
-  if (!dateString) return "";
 
-  const date = new Date(dateString);
-  if (isNaN(date.getTime())) return "";
+const HAS_ZONE = /(?:Z|[+-]\d{2}:?\d{2})$/i;
 
-  const now = new Date();
-  const diffMs = now.getTime() - date.getTime();
-  const diffMinutes = Math.floor(diffMs / (1000 * 60));
-  const diffHours = Math.floor(diffMs / (1000 * 60 * 60));
+/**
+ * Milliseconds since the epoch for a stored date, or NaN. A date-time without an
+ * offset is read as UTC (JavaScript would read it as the build machine's local
+ * time).
+ */
+export function parseDate(dateString: string | null | undefined): number {
+  if (!dateString) return NaN;
+  const s = dateString.trim();
+  return new Date(s.includes("T") && !HAS_ZONE.test(s) ? `${s}Z` : s).getTime();
+}
 
-  if (diffMinutes < 1) return "just now";
-  if (diffMinutes < 60) return `${diffMinutes}m ago`;
-  if (diffHours < 24) return `${diffHours}h ago`;
-  if (diffHours < 48) return "1d ago";
+/** The value for a <time datetime="..."> attribute, or undefined. */
+export function isoDate(dateString: string | null | undefined): string | undefined {
+  const time = parseDate(dateString);
+  return isNaN(time) ? undefined : new Date(time).toISOString();
+}
 
-  return date.toLocaleDateString("en-US", {
-    month: "short",
+/**
+ * "Dec 13, 2026" (short, for lists) or "December 13, 2026" (long, for the
+ * article page). The year is always shown, so no label depends on when the site
+ * was built.
+ */
+export function formatDate(
+  dateString: string | null | undefined,
+  month: "short" | "long" = "short",
+): string {
+  const time = parseDate(dateString);
+  if (isNaN(time)) return "";
+  return new Date(time).toLocaleDateString("en-US", {
+    month,
     day: "numeric",
     year: "numeric",
+    timeZone: "UTC",
   });
+}
+
+/** "Dec 13, 20:37 UTC", for the masthead's "Updated" stamp. */
+export function formatStamp(dateString: string | null | undefined): string {
+  const time = parseDate(dateString);
+  if (isNaN(time)) return "";
+  const date = new Date(time);
+  const day = date.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  const clock = date.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
+  return `${day}, ${clock} UTC`;
 }
 
 /**

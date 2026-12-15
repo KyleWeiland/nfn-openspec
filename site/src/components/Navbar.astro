@@ -1,6 +1,6 @@
 ---
 import categories from '../../../data/categories.json';
-import { slugify } from '../utils/formatTime';
+import { formatStamp, isoDate, slugify } from '../utils/formatTime';
 
 interface Props {
   activeCategory?: string;
@@ -8,21 +8,53 @@ interface Props {
 
 const { activeCategory } = Astro.props;
 const base = import.meta.env.BASE_URL;
+
+const activeSlug = activeCategory ? slugify(activeCategory) : undefined;
+const activeName = categories.find((category) => slugify(category) === activeSlug);
+
+// data/meta.json is written by export_for_astro.py. A glob, not an import, so a
+// checkout that predates the file still builds (without the "Updated" stamp).
+const meta = Object.values(
+  import.meta.glob<{ last_fetch?: string | null }>('../../../data/meta.json', {
+    eager: true,
+    import: 'default',
+  }),
+)[0];
+const lastFetch = meta?.last_fetch;
+const updated = formatStamp(lastFetch);
 ---
 
 <header class="masthead">
   <div class="masthead-inner">
     <div class="masthead-title"><a href={base}>NoFrills.news</a></div>
-    <div class="masthead-tagline">No-frills tech news</div>
+    <div class="masthead-tagline">No-frills tech news{updated && (<> &middot; Updated <time datetime={isoDate(lastFetch)}>{updated}</time></>)}</div>
   </div>
 </header>
 
+{/* The links are written twice: once inside a <details> that is the menu below
+    1200px (closed until tapped, no script), once as the single row shown from
+    1200px. CSS shows one and hides the other, so a reader only ever meets one. */}
 <nav class="section-nav" aria-label="Categories">
-  <div class="section-nav-inner">
+  <details class="nav-menu">
+    <summary>Categories{activeName && (<> <span class="nav-current">{activeName}</span></>)}</summary>
+    <div class="nav-menu-list">
+      {categories.map((category) => (
+        <a
+          href={`${base}category/${slugify(category)}/`}
+          class={category === activeName ? "active" : undefined}
+          aria-current={category === activeName ? "true" : undefined}
+        >
+          {category}
+        </a>
+      ))}
+    </div>
+  </details>
+  <div class="nav-row">
     {categories.map((category) => (
       <a
         href={`${base}category/${slugify(category)}/`}
-        class={activeCategory && slugify(activeCategory) === slugify(category) ? "active" : ""}
+        class={category === activeName ? "active" : undefined}
+        aria-current={category === activeName ? "true" : undefined}
       >
         {category}
       </a>

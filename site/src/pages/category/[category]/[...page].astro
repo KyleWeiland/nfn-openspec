@@ -4,18 +4,13 @@ import ArticleItem from '../../../components/ArticleItem.astro';
 import Pagination from '../../../components/Pagination.astro';
 import { slugify } from '../../../utils/formatTime';
 import type { GetStaticPaths, Page } from 'astro';
-import articles from '../../../../../data/articles.json';
+import { articlesByCategory } from '../../../utils/articles';
 import categories from '../../../../../data/categories.json';
 
 export const getStaticPaths = (async ({ paginate }) => {
   return categories.flatMap((category) => {
-    const filteredArticles = articles.filter(
-      (article) => article.category.toLowerCase() === category.toLowerCase()
-    );
-
-    const sortedArticles = [...filteredArticles].sort((a, b) => {
-      return new Date(b.published_date).getTime() - new Date(a.published_date).getTime();
-    });
+    // Already newest first.
+    const sortedArticles = articlesByCategory.get(category) ?? [];
 
     return paginate(sortedArticles, {
       params: { category: slugify(category) },

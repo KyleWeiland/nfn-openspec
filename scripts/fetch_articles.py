@@ -2,7 +2,7 @@
 
 import sys
 import logging
-from datetime import datetime
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 # Configure logging
@@ -30,28 +30,44 @@ def check_dependencies():
         return False
 
 
-def resolve_published_date(gnews_date, newspaper_date):
+def resolve_published_date(gnews_date, newspaper_date, now=None):
     """Resolve the best available published date to an ISO format string.
 
     Args:
         gnews_date: RFC 2822 string from gnews (e.g. "Tue, 16 Feb 2021 11:50:43 GMT"), or None
         newspaper_date: datetime from Newspaper4k article.publish_date, or None
+        now: current UTC time as a naive datetime; defaults to datetime.utcnow()
 
     Returns:
-        ISO format date string
+        ISO format date string. Never later than `now`: an article cannot have
+        been published after we fetched it, so a date in the future (a
+        publisher's mistake, or a local time without its offset) is replaced
+        by the fetch time.
     """
+    if now is None:
+        now = datetime.utcnow()
+    fallback = now.strftime("%Y-%m-%dT%H:%M:%S")
+
+    resolved = None
     if gnews_date:
         try:
-            return parsedate_to_datetime(gnews_date).isoformat()
+            resolved = parsedate_to_datetime(gnews_date)
         except Exception:
             pass
 
-    if newspaper_date is not None:
-        if hasattr(newspaper_date, 'isoformat'):
-            return newspaper_date.isoformat()
-        return str(newspaper_date)
+    if resolved is None and newspaper_date is not None:
+        if not hasattr(newspaper_date, 'isoformat'):
+            return str(newspaper_date)
+        resolved = newspaper_date
 
-    return datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%S")
+    if resolved is None:
+        return fallback
+
+    # A date without an offset is read as UTC, as the site does.
+    as_utc = resolved if resolved.tzinfo else resolved.replace(tzinfo=timezone.utc)
+    if as_utc > now.replace(tzinfo=timezone.utc):
+        return fallback
+    return resolved.isoformat()
 
 
 def main():
