@@ -1,5 +1,5 @@
 ---
-import { formatRelativeTime } from '../utils/formatTime';
+import { formatDate, isoDate } from '../utils/formatTime';
 
 interface Props {
   article: {
@@ -23,7 +23,7 @@ const base = import.meta.env.BASE_URL;
     <p class="article-hook">{article.summary}</p>
   )}
   <div class="article-meta">
-    <span>{formatRelativeTime(article.published_date)}</span>
+    <time datetime={isoDate(article.published_date)}>{formatDate(article.published_date)}</time>
     {article.source_name && (
       <>
         <span class="sep">&middot;</span>

@@ -32,7 +32,7 @@ from database import (  # noqa: E402
     normalize_title,
     unique_slug,
 )
-from export_for_astro import clean_title, extract_source_name  # noqa: E402
+from export_for_astro import clean_title, effective_published_date, extract_source_name  # noqa: E402
 from fetch_articles import resolve_published_date  # noqa: E402
 
 
@@ -288,7 +288,39 @@ def test_resolve_published_date_falls_back_to_now():
     assert value[:4] == str(datetime.utcnow().year)
 
 
+def test_resolve_published_date_never_returns_a_future_date():
+    now = datetime(2026, 12, 13, 20, 30)
+    # A publisher's date months ahead (the row that led the homepage for two months).
+    assert resolve_published_date(None, datetime(2027, 6, 9), now=now) == "2026-12-13T20:30:00"
+    # A local time stored without its offset, a few hours ahead of UTC.
+    assert resolve_published_date(None, datetime(2026, 12, 14), now=now) == "2026-12-13T20:30:00"
+    assert resolve_published_date("Mon, 14 Dec 2026 01:00:00 GMT", None, now=now) == "2026-12-13T20:30:00"
+    # An offset is honoured: 22:40 at +05:30 is 17:10 UTC, which is in the past.
+    assert resolve_published_date("Sun, 13 Dec 2026 22:40:00 +0530", None, now=now) == "2026-12-13T22:40:00+05:30"
+    assert resolve_published_date(None, datetime(2026, 12, 13, 20, 30), now=now) == "2026-12-13T20:30:00"
+
+
 # --- export helpers --------------------------------------------------------
+
+@pytest.mark.parametrize("published, created, expected", [
+    # Published after we fetched it: the fetch time wins.
+    ("2027-06-09T00:00:00", "2026-10-13T13:05:41", "2026-10-13T13:05:41"),
+    ("2026-12-14T00:00:00", "2026-12-13T20:37:48", "2026-12-13T20:37:48"),
+    ("2026-12-14T02:00:00+00:00", "2026-12-13T20:37:48", "2026-12-13T20:37:48"),
+    # Ordinary rows are returned exactly as stored.
+    ("2026-12-13T22:40:00+05:30", "2026-12-13T20:34:00", "2026-12-13T22:40:00+05:30"),
+    ("2026-12-13T14:28:13-06:00", "2026-12-13T20:34:00", "2026-12-13T14:28:13-06:00"),
+    ("2026-12-13T19:00:04Z", "2026-12-13T20:34:00", "2026-12-13T19:00:04Z"),
+    ("2026-12-13T20:34:00", "2026-12-13T20:34:00", "2026-12-13T20:34:00"),
+    # Unreadable or missing values.
+    ("not a date", "2026-12-13T20:34:00", "2026-12-13T20:34:00"),
+    (None, "2026-12-13T20:34:00", "2026-12-13T20:34:00"),
+    ("2026-12-13T19:00:04Z", None, "2026-12-13T19:00:04Z"),
+    ("2026-12-13T19:00:04Z", "garbage", "2026-12-13T19:00:04Z"),
+])
+def test_effective_published_date(published, created, expected):
+    assert effective_published_date(published, created) == expected
+
 
 @pytest.mark.parametrize("title, expected", [
     ("Big News - The Source", "Big News"),

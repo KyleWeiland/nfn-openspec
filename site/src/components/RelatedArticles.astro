@@ -1,5 +1,5 @@
 ---
-import { formatRelativeTime } from '../utils/formatTime';
+import { formatDate, isoDate } from '../utils/formatTime';
 
 interface Props {
   articles: Array<{
@@ -26,7 +26,7 @@ const base = import.meta.env.BASE_URL;
           {/* On one line deliberately. Astro 7's compiler keeps whitespace between
               elements inside an expression, where Astro 4 to 6 dropped it; written
               this way the HTML is the same under both. */}
-          <span>{formatRelativeTime(article.published_date)}</span>{article.source_name && (<><span class="sep">&middot;</span><span>via {article.source_name}</span></>)}
+          <time datetime={isoDate(article.published_date)}>{formatDate(article.published_date)}</time>{article.source_name && (<><span class="sep">&middot;</span><span>via {article.source_name}</span></>)}
         </div>
       </div>
     ))}

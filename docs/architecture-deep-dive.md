@@ -214,7 +214,8 @@ nfn-openspec/
 ├── data/                             # Persisted data
 │   ├── articles.db                   # SQLite database
 │   ├── articles.json                 # Exported articles
-│   └── categories.json               # Exported categories
+│   ├── categories.json               # Exported categories
+│   └── meta.json                     # Time of the last fetch
 ├── feeds.config.json                 # Pipeline configuration
 ├── .github/workflows/
 │   └── daily-build.yml               # CI/CD automation
@@ -509,9 +510,14 @@ CATEGORIES_JSON = REPO_ROOT / "data" / "categories.json"
 1. Validates the database file exists
 2. Opens with `row_factory = sqlite3.Row` for dict-like access
 3. Executes: `SELECT id, title, source_url, summary, category, published_date, slug FROM articles ORDER BY published_date DESC`
-4. Converts rows to dicts
+4. Converts rows to dicts. `published_date` is replaced by `created_at` when it is
+   later than `created_at` or unreadable (`effective_published_date`): an article
+   cannot have been published after it was fetched, and a future-dated row would
+   otherwise lead the homepage. The database row is not changed
 5. Writes to `data/articles.json` with `indent=2, ensure_ascii=False`
-6. Returns the article list
+6. Writes `data/meta.json` with `last_fetch`, the greatest `created_at`, which the
+   masthead shows as "Updated ..."
+7. Returns the article list
 
 **Function: `export_categories(articles: list[dict]) -> list[str] | None`**
 
@@ -902,9 +908,12 @@ Static error page with a link back to home. Served by GitHub Pages when a route 
 
 **Slugification:** `"Quantum Computers"` → `"quantum-computers"` for URL construction.
 
-**Responsive behavior:**
-- Mobile: horizontal scroll with thin scrollbar
-- Desktop (>=768px): flex-wrap, no scroll
+**Responsive behavior** (since 2026-12; the drawing above predates it):
+- Below 1200px: a "Categories" `<details>` disclosure, closed until tapped, naming the
+  current category. No script
+- From 1200px: one row across the window, capped at 1500px, current category underlined
+- The links are rendered twice (disclosure and row); CSS shows one
+- The masthead also shows "Updated <date>, <time> UTC" from `data/meta.json`
 
 ### ArticleCard.astro
 

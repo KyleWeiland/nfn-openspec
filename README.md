@@ -320,7 +320,7 @@ nfn-openspec/
 │   │   ├── layouts/             # Page layouts
 │   │   ├── pages/               # Static pages and routes
 │   │   ├── styles/              # global.css
-│   │   └── utils/               # formatTime.ts helpers
+│   │   └── utils/               # dates (formatTime.ts), article index, related articles
 │   ├── public/                  # Static assets
 │   ├── astro.config.mjs         # Astro configuration
 │   └── package.json             # Node.js dependencies

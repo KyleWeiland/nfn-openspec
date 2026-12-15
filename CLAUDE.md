@@ -35,6 +35,22 @@ to GitHub Pages via GitHub Actions.
   earlier versions dropped. `RelatedArticles.astro` writes its byline spans on one
   line for that reason
 - All article data flows: gnews query → Python → SQLite → JSON export → Astro build
+- Dates on the site are absolute ("Dec 13, 2026", in a `<time>` element), never
+  relative: a static page cannot know how long ago something was when it is read.
+  `site/src/utils/formatTime.ts` reads and prints UTC, so builds do not depend on
+  the machine's timezone. Do not reintroduce "3h ago"
+- No article is dated after it was fetched. `export_for_astro.py` exports
+  `created_at` in place of a later `published_date` (the database row is left
+  alone) and `resolve_published_date()` applies the same rule to new rows
+- `export_for_astro.py` also writes `data/meta.json` (`last_fetch`), which the
+  masthead shows as "Updated ..." and the daily run commits
+- `site/src/utils/articles.ts` sorts and groups the article list once per build;
+  pages import it and must not sort `articles.json` themselves
+- "More in <category>" comes from `site/src/utils/related.ts`: title-keyword
+  matches within 30 days, then nearest in time, near-identical titles skipped
+- The menu is a `<details>` "Categories" disclosure below 1200px and a single row
+  (max 1500px) above. `Navbar.astro` renders the links twice and CSS shows one;
+  that duplication is deliberate (no script, works in older browsers)
 - Deduplication: check normalized title + source URL before processing
 - gnews returns direct article URLs — no redirect parsing needed
 - Summaries generated via Newspaper4k NLP; fallback truncates to ~300 words
@@ -79,7 +95,7 @@ to GitHub Pages via GitHub Actions.
 ## Testing
 - Test pipeline locally before pushing: `python scripts/fetch_articles.py`
 - Unit tests: `python -m pytest scripts/test_pipeline.py scripts/test_compare_dist.py -q`
-  (slugs, the slug migration, dedupe, junk detection, dates, config; and what the
+  (slugs, the slug migration, dedupe, junk detection, dates and the date clamp, config; and what the
   build comparison must catch). CI runs them in the
   `import-check` job on every PR touching `scripts/`
 - After a dependency change, run `python smoke_test.py` from `scripts/` (or
