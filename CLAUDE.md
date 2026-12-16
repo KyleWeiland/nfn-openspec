@@ -9,7 +9,7 @@ to GitHub Pages via GitHub Actions.
 - **Pipeline:** Python script (gnews + Newspaper4k) → SQLite — no API key needed
 - **Frontend:** Astro static site generator, reads from exported JSON
 - **Storage:** SQLite database committed to repo at data/articles.db
-- **CI/CD:** GitHub Actions daily cron
+- **CI/CD:** GitHub Actions, started daily by an AWS EventBridge rule
 - **Hosting:** GitHub Pages, served at the custom domain nofrills.news
 
 ## Directory Structure
@@ -78,7 +78,12 @@ to GitHub Pages via GitHub Actions.
 - Node.js 22+ with Astro 7 (CI runs 22; 22.23.4 is the floor Astro 7.5 declares, and local comparisons should run on Node 22 too). `site/package.json` pins exact versions (`site/.npmrc` sets
   `save-exact`); Dependabot proposes weekly grouped npm upgrades too
 - SQLite3 (standard library)
-- GitHub Actions for CI/CD. The daily run (cron `17 5 * * *`) has two jobs:
+- GitHub Actions for CI/CD. `daily-build.yml` has no `schedule:` trigger (GitHub
+  started scheduled runs up to 20 hours late). An EventBridge rule in Andrew's AWS
+  account dispatches it at 11:00 UTC with `scheduled: true`, using a fine-grained
+  token owned by Kyle that does not expire. Runbook and token rotation:
+  `docs/external-scheduler.md`. Do not add a cron back; it would run twice a day
+- The daily run has two jobs:
   `fetch-and-build` commits the data and uploads the Pages artifact, then `deploy`
   publishes it. A failed deploy can be re-run alone ("Re-run failed jobs") within a
   day. Dependabot also proposes weekly action bumps, majors included

@@ -226,7 +226,7 @@ The site updates automatically every day via GitHub Actions:
 
 ```
 ┌──────────────┐
-│  Daily Cron  │  5:17 AM UTC
+│  EventBridge │  11:00 AM UTC
 │  Trigger     │
 └──────┬───────┘
        │
@@ -256,7 +256,7 @@ The site updates automatically every day via GitHub Actions:
 └──────────────────────┘
 ```
 
-**Schedule:** Daily at 5:17 AM UTC (GitHub may start it later; off the hour to keep that delay short)
+**Schedule:** Daily at 11:00 AM UTC. The workflow has no cron of its own: an AWS EventBridge rule starts it through the `workflow_dispatch` API, because GitHub started scheduled runs many hours late. See `docs/external-scheduler.md`.
 
 **Workflow file:** `.github/workflows/daily-build.yml`
 
@@ -269,6 +269,7 @@ You can manually trigger the workflow from the GitHub Actions UI:
 3. Click **Run workflow**
 4. Choose options:
    - **skip_fetch:** Check this to rebuild the site without fetching new articles (useful for frontend changes or fixing broken builds)
+   - **scheduled:** Leave unchecked. The external scheduler sets it so its run commits as the daily update
 
 **Using GitHub CLI:**
 
@@ -283,7 +284,7 @@ gh workflow run daily-build.yml -f skip_fetch=true
 ### Commit Messages
 
 The workflow uses dynamic commit messages:
-- **Daily automated run:** `chore: daily article update [skip ci]`
+- **Daily automated run (`scheduled` input set):** `chore: daily article update [skip ci]`
 - **Manual run (with fetch):** `chore: manual article update [skip ci]`
 - **Manual rebuild (skip_fetch):** `chore: manual rebuild [skip ci]`
 

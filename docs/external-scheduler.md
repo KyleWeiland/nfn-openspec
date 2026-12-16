@@ -1,7 +1,30 @@
-# External scheduler setup
+# External scheduler
 
-Two parts: a GitHub token (Kyle), then EventBridge (Andrew). Do them in this order,
-and merge the workflow change (tasks 1.x) before step 3 of the EventBridge part.
+The daily run is started by an AWS EventBridge rule, not by a cron in the workflow.
+GitHub started scheduled runs 4 to 20 hours late (October to December 2026), so
+`daily-build.yml` has no `schedule:` trigger; the rule calls GitHub's
+`workflow_dispatch` API at 11:00 UTC every day with `scheduled: true`.
+
+## Current state
+
+| What | Where |
+|---|---|
+| Rule `nfn-daily-build`, cron `0 11 * * ? *` | Andrew's AWS account, EventBridge, event bus `default` |
+| API destination `github-nfn-daily-build-dispatch` | same account |
+| Connection `github-nfn-openspec` (holds the token) | same account |
+| Token `nfn-eventbridge-daily-trigger` | Kyle's GitHub account; fine-grained, Actions read and write on `nfn-openspec` only; **no expiration** (created 2026-12-16) |
+
+If the daily run stops appearing: check the rule's **Monitoring** tab for failed
+invocations, then check that the token still exists on Kyle's side. Without a run no
+`pipeline-failure` issue opens, so the CloudWatch alarm in step 5 is the only warning.
+A manual run (`gh workflow run daily-build.yml`) covers a missed day.
+
+To rotate the token: Kyle creates a new one as described under "Token", Andrew checks
+it with the `curl` call, then edits the connection and pastes `Bearer <new token>`.
+Nothing else changes.
+
+The rest of this page is the original setup, kept for rebuilding it. Two parts: a
+GitHub token (Kyle), then EventBridge (Andrew), in that order.
 
 ## Token (Kyle)
 
@@ -13,8 +36,8 @@ reach repositories its creator owns, so Kyle has to create it.
 2. **Token name:** `nfn-eventbridge-daily-trigger`
 3. **Description:** `Lets AWS EventBridge start the daily-build workflow. Used nowhere else.`
 4. **Resource owner:** `KyleWeiland`
-5. **Expiration:** one year (Custom, 366 days from today), or "No expiration" if you
-   would rather not renew it. Tell Andrew the date you chose.
+5. **Expiration:** "No expiration" (what the current token uses), or a date if you
+   would rather renew it. Tell Andrew the date you chose.
 6. **Repository access:** **Only select repositories** -> `nfn-openspec`
 7. **Permissions** -> **Repository permissions** -> **Actions: Read and write**.
    ("Metadata: Read-only" is added automatically.) Nothing else, and no account
@@ -120,4 +143,5 @@ Without a run there is no `pipeline-failure` issue, so a dead token is silent.
 - CloudWatch -> **Alarms** -> **Create alarm** -> metric **Events > By Rule Name >
   `nfn-daily-build` > FailedInvocations**, statistic Sum, period 1 day, threshold
   `>= 1`, treat missing data as good, notify an SNS topic with your email.
-- Put the token's expiry date in a calendar a week ahead, and record it in `CLAUDE.md`.
+- If the token has an expiry date, put it in a calendar a week ahead and record it
+  under "Current state" above. The current token does not expire.

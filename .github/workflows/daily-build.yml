@@ -3,7 +3,7 @@ name: Daily Article Update and Deployment
 on:
   # No `schedule:` trigger on purpose. GitHub started our scheduled runs 4 to 20 hours
   # late, so an AWS EventBridge rule dispatches this workflow at 11:00 UTC every day
-  # with `scheduled: true` (openspec/changes/external-scheduler/setup.md). Manual runs
+  # with `scheduled: true` (docs/external-scheduler.md). Manual runs
   # leave `scheduled` off.
   workflow_dispatch:
     inputs:

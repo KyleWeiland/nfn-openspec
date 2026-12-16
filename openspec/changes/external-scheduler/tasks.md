@@ -5,8 +5,8 @@ sends the `scheduled` input.
 
 ## 0. Token
 
-- [x] 0.1 Kyle creates the fine-grained token per `setup.md` and shares it with Andrew
-- [x] 0.2 Andrew checks it with the `curl` call in `setup.md` (expect 204)
+- [x] 0.1 Kyle creates the fine-grained token per `docs/external-scheduler.md` and shares it with Andrew
+- [x] 0.2 Andrew checks it with the `curl` call in `docs/external-scheduler.md` (expect 204)
 
 ## 1. Workflow
 
@@ -18,11 +18,11 @@ sends the `scheduled` input.
 
 ## 2. EventBridge
 
-- [ ] 2.1 Create the connection, API destination and rule per `setup.md` (11:00 UTC)
+- [x] 2.1 Create the connection, API destination and rule per `docs/external-scheduler.md` (11:00 UTC)
 - [ ] 2.2 Trigger a first run by moving the cron a few minutes ahead; confirm the run and 0 failed invocations; restore the cron
 - [ ] 2.3 Create the FailedInvocations alarm
 
 ## 3. Documentation
 
-- [ ] 3.1 `CLAUDE.md`, `README.md`, `docs/architecture-deep-dive.md`: daily run is started by EventBridge at 11:00 UTC; token owner and expiry date; how to rotate
+- [x] 3.1 `CLAUDE.md`, `README.md`, `docs/architecture-deep-dive.md`: daily run is started by EventBridge at 11:00 UTC; token owner and expiry date; how to rotate (runbook moved to `docs/external-scheduler.md`)
 - [ ] 3.2 Confirm three consecutive daily runs start within a few minutes of 11:00 UTC, then archive this change

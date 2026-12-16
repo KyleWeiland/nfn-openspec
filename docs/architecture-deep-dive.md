@@ -23,7 +23,7 @@ NoFrills.news is a fully automated news aggregation platform. A Python pipeline 
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                    GitHub Actions (Daily 5:17 UTC)                   │
+│        GitHub Actions (daily 11:00 UTC, started by EventBridge)     │
 │                    + Manual Dispatch Option                          │
 └──────────────────────────────┬──────────────────────────────────────┘
                                │ triggers
@@ -121,7 +121,7 @@ NoFrills.news is a fully automated news aggregation platform. A Python pipeline 
 | Storage | SQLite3 (stdlib) | Zero infrastructure, committed to repo |
 | Frontend | Astro 7 (static mode) | Pre-rendered, no framework JS, fast |
 | Styling | Vanilla CSS with custom properties | Light/dark mode, responsive, WCAG-compliant |
-| CI/CD | GitHub Actions | Free tier, daily cron + manual dispatch |
+| CI/CD | GitHub Actions | Free tier; dispatched daily by AWS EventBridge, or manually |
 | Hosting | GitHub Pages | Free, automatic from Actions |
 
 ## Architecture Decisions Worth Knowing
@@ -151,7 +151,9 @@ FATAL (pipeline halts):          GRACEFUL (skip & continue):
 ## CI/CD Workflow
 
 ```
-Trigger: cron 17 5 * * * UTC  OR  manual dispatch (with optional skip_fetch flag)
+Trigger: workflow_dispatch only. An AWS EventBridge rule dispatches it at 11:00 UTC
+         with scheduled=true (docs/external-scheduler.md); manual dispatch takes an
+         optional skip_fetch flag. The workflow has no cron.
     │
     ├── Setup Python 3.11 + pip cache
     ├── pip install -r scripts/requirements.txt  (pinned lock)
