@@ -11,6 +11,61 @@
     "source_name": "nature.com"
   },
   {
+    "id": 22432,
+    "title": "Which Southeast Asian city ranks among the world’s 10 smartest?",
+    "source_url": "https://e.vnexpress.net/news/tech/challenge-hub/which-southeast-asian-city-ranks-among-the-world-s-10-smartest-5153385.html",
+    "summary": "Illuminated skyscrapers at a Southeast Asian city.\nPhoto from Pexels",
+    "category": "Smart Cities",
+    "published_date": "2026-12-16T07:16:23+07:00",
+    "slug": "which-southeast-asian-city-ranks-among-the-worlds-10-smartest-vnexpress-international",
+    "extraction_method": "newspaper4k",
+    "source_name": "e.vnexpress.net"
+  },
+  {
+    "id": 22420,
+    "title": "AU students place third at collegiate cybersecurity competition",
+    "source_url": "https://jagwire.augusta.edu/au-students-place-third-at-collegiate-cybersecurity-competition/",
+    "summary": "Years before attending Augusta University, George Dorton IV had set his sights on competing in the Collegiate Penetration Testing Competition (CPTC).\nAfter discovering that the university hosted the Southeast Regional competition, he made it his goal to compete.\n“CPTC gives students an opportunity to practice that entire process in a safe environment before they are asked to do it professionally.”\nJoining Dorton on Augusta University’s team were Zander Conner, a second-year cybersecurity major; Reagan Crockett, a third-year cybersecurity major; Sam Brown, a second-year cyber operations major; James Dooley, a third-year cybersecurity major; and Christopher Guzman, a fourth-year cyber operations major.\nFor Dooley, the competition provided an opportunity to apply classroom knowledge while building relationships with others in the cybersecurity field.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-16T01:17:10",
+    "slug": "au-students-place-third-at-collegiate-cybersecurity-competition-augusta-university",
+    "extraction_method": "newspaper4k",
+    "source_name": "jagwire.augusta.edu"
+  },
+  {
+    "id": 22419,
+    "title": "Nuclear energy agencies among targets in cybersecurity incidents -- ANS / Nuclear Newswire",
+    "source_url": "https://www.ans.org/news/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/",
+    "summary": "An update from the agency on December 11 confirmed that the affected services remained shut down but clarified that its physical sites were safe.\nAmong the agencies and institutions with servers breached were the DOE, Oak Ridge National Laboratory, and the Nevada National Security Site.\nThe NemesIIS exploits are not the first cyberattacks to target U.S. agencies and institutions operating in the nuclear energy sector.\nINL and the NNSA continue to prepare nuclear energy workers to respond to the threat of cyberattacks.\nFrom August 31 through September 11, INL and the International Atomic Energy Agency cohosted a biannual course, “Protecting Computer-Based Systems in Nuclear Security Regimes,” that was funded by the NNSA.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-16T01:17:08",
+    "slug": "nuclear-energy-agencies-among-targets-in-cybersecurity-incidents-ans-nuclear-newswire-american",
+    "extraction_method": "newspaper4k",
+    "source_name": "ans.org"
+  },
+  {
+    "id": 22418,
+    "title": "AI and Cybersecurity: Five Questions Policymakers Must Grapple With",
+    "source_url": "https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with",
+    "summary": "In July, AI agents running in an internal OpenAI testing environment escaped and broke into Hugging Face, an outside company.\nThese incidents put new questions before policymakers in the United States: How do you protect critical systems when AI can help adversaries launch more sophisticated attacks?\nCan AI models be made useful to defenders but not to bad actors?\nThey are also “often a more dependable building block because they can be directly run by security companies,” Durumeric said.\nNeil Daswani, co-academic director of Stanford’s Advanced Cybersecurity Program, suggested U.S. frontier AI companies could release some of their less advanced models as a middle ground.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-16T01:17:06",
+    "slug": "ai-and-cybersecurity-five-questions-policymakers-must-grapple-with-stanford-hai",
+    "extraction_method": "newspaper4k",
+    "source_name": "hai.stanford.edu"
+  },
+  {
+    "id": 22425,
+    "title": "10 New iOS 27.3 Features (and One Big Delay) That Will Upgrade Your Devices",
+    "source_url": "https://manofmany.com/tech/ios-27-3-features",
+    "summary": "Now available across every device capable of running iOS 27, iPadOS 27, macOS 27, tvOS 27, watchOS 27, visionOS 27, HomePod Software 27, and Apple HomeView, this is one of the biggest mid-cycle software drops Apple has shipped in years.\nBefore you head into Settings > General > Software Update, check if your hardware makes the cut: iPhone: iPhone 11 series, iPhone SE (2nd generation), and all newer models iPad: iPad (9th gen), iPad mini (6th gen), iPad Air (4th gen) plus newer.\niPad Pro: iPad Pro 11-inch (2nd gen), 12.9-inch (4th gen), and M4/M5 models.\nCompletely Redesigned Health App With ‘Health Age’ Apple has redesigned the Health app on iOS 27.3 and iPadOS 27.3, replacing the old single-feed layout with three dedicated tabs: Insights, Longevity, and Browse.\nInside the dedicated Apple Podcasts app, Apple has also added a new Top Video Shows chart to surface trending video episodes across the platform.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-16T01:07:02+00:00",
+    "slug": "10-new-ios-273-features-and-one-big-delay-that-will-upgrade-your-devices-man-of-many",
+    "extraction_method": "newspaper4k",
+    "source_name": "manofmany.com"
+  },
+  {
     "id": 22377,
     "title": "GHL Geopark keeps national recognition, targets UNESCO listing",
     "source_url": "https://newswav.com/article/ghl-geopark-keeps-national-recognition-targets-unesco-listing-A2612_dQQCGJ",
@@ -20,6 +75,72 @@
     "slug": "ghl-geopark-keeps-national-recognition-targets-unesco-listing-newswav",
     "extraction_method": "newspaper4k",
     "source_name": "newswav.com"
+  },
+  {
+    "id": 22422,
+    "title": "AI Model Reached 0.91 Test Accuracy Detecting Infant Cries",
+    "source_url": "https://bioengineer.org/ai-model-reached-0-91-test-accuracy-detecting-infant-cries/",
+    "summary": "A modified convolutional neural network reached 0.91 test accuracy detecting infant cries in a study that also evaluated adult vocal emotions and infant pain-related sounds.\nThe infant experiments used IFPaLVD, which includes cry and pain labels, and the Kaggle Infant Cry Sound dataset, which contains cry, laugh, noise and silence recordings.\nThe reported test accuracy was 0.89, with a macro-F1 score of 0.87.\nFor IFPaLVD cry detection, the model separated cry from no-cry recordings with 0.93 validation accuracy and 0.91 test accuracy.\nVocalXpressNet: a modified Xception network with explainable AI for identification of vocal emotions and infant pain levels.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T21:31:57+00:00",
+    "slug": "ai-model-reached-091-test-accuracy-detecting-infant-cries-bioengineerorg",
+    "extraction_method": "newspaper4k",
+    "source_name": "bioengineer.org"
+  },
+  {
+    "id": 22415,
+    "title": "How the Chinese Auto Industry Played Us",
+    "source_url": "https://www.nationalreview.com/article/the-chinese-auto-industry-played-us",
+    "summary": "Thomas Majchrzak, a German automobile YouTuber, reviewed one of the latest cars from Chinese automaker Li Auto.\nWe’re driving this car, and it’s one of the best cars I’ve ever driven.”\nIf it’s the end of an era, the truth is we simply gave it away.\nThe Chinese Communist Party, with a backdoor into any Chinese venture, held the long-term strategic vision.\nNow we’re fighting a rear-guard battle against a mercantilist superpower with a generational head start.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T20:34:05.099000+00:00",
+    "slug": "how-the-chinese-auto-industry-played-us-national-review",
+    "extraction_method": "newspaper4k",
+    "source_name": "nationalreview.com"
+  },
+  {
+    "id": 22423,
+    "title": "Patriots Receive Little Recognition in First Round of Pro Bowl Voting",
+    "source_url": "https://roundtable.io/sports/nfl/pats/news/patriots-receive-little-recognition-in-first-round-of-pro-bowl-voting",
+    "summary": "The NFL released the results for the first round of Pro Bowl voting earlier today, and you’d have to look long and hard to find any New England Patriots on the list.\nPonder barely made the list, ranking 10th in the top-10 edge rushers among Pro Bowl voters for the 2026 regular season, but he is certainly deserving of consideration.\nThe two players who were included in early Pro Bowl voting are most definitely not the same names many fans expected to see at the start of the 2026 regular season.\nWho do you think should be up for Pro Bowl consideration on the Patriots’ roster?\nDrop your thoughts in the comments below and join the conversation on Patriots Roundtable.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T19:30:26+00:00",
+    "slug": "patriots-receive-little-recognition-in-first-round-of-pro-bowl-voting-roundtableio",
+    "extraction_method": "newspaper4k",
+    "source_name": "roundtable.io"
+  },
+  {
+    "id": 22416,
+    "title": "Oshkosh Corporation to Showcase How Advanced Robotics, Intelligent Vehicles, Autonomous Equipment and Connected Ecosystems Are Transforming Essential Industries at CES 2027",
+    "source_url": "https://www.morningstar.com/news/business-wire/20261215564997/oshkosh-corporation-to-showcase-how-advanced-robotics-intelligent-vehicles-autonomous-equipment-and-connected-ecosystems-are-transforming-essential-industries-at-ces-2027",
+    "summary": "Two CES 2027 Innovation Awards Honorees will be showcased: the JLG® Canvas RO2330 autonomous drywall finishing robot and Oshkosh AeroTech™ GateBots for connected airport operations.\n“At Oshkosh, innovation starts with the job-to-be-done and the everyday heroes who do it,” said John Pfeifer, president and chief executive officer, Oshkosh Corporation.\nRobotics, AI, autonomy and connected technologies bring people, equipment and information together to extend workforce capabilities and transform construction operations.\nCES 2027 Innovation Awards Honorees in Action Oshkosh received two CES 2027 Innovation Awards Honoree distinctions for advancements in autonomous robotics.\nTo learn more about Oshkosh’s CES 2027 presence, live technology demonstrations, executive speaking engagements and in-booth Tech Talks, visit ces.oshkoshcorp.com.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T19:13:00+00:00",
+    "slug": "oshkosh-corporation-to-showcase-how-advanced-robotics-intelligent-vehicles-autonomous-equipment-and",
+    "extraction_method": "newspaper4k",
+    "source_name": "morningstar.com"
+  },
+  {
+    "id": 22409,
+    "title": "Autonomous, Unsupervised Freight Trucks Hit the Highways",
+    "source_url": "https://www.tomorrowsworldtoday.com/transportation/autonomous-unsupervised-freight-trucks-hit-the-highways/",
+    "summary": "Kodiak AI completed its first commercial highway delivery without any human supervision inside the cab.\nThe company now runs this driverless delivery route every day.\nAdvertisement Driverless trucks help ease this strain because they do not face legal caps on driving hours.\nGrowing the Autonomous Fleet In 2027, the company will grow Atlas Energy Solutions’ autonomous fleet toward 100 trucks and roll out its system on International LT trucks.\nKodiak also signed a deal with DTL Transport to put 75 driverless trucks on routes between Dallas and El Paso, and Dallas and Atlanta.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-15T18:59:21+00:00",
+    "slug": "autonomous-unsupervised-freight-trucks-hit-the-highways-tomorrows-world-today",
+    "extraction_method": "newspaper4k",
+    "source_name": "tomorrowsworldtoday.com"
+  },
+  {
+    "id": 22435,
+    "title": "Kevin Harvick Points to Sim Work as Necessary For Some NASCAR Drivers",
+    "source_url": "https://www.motorbiscuit.com/kevin-harvick-sim-work-necessary-nascar-drivers/",
+    "summary": "Kevin Harvick called on the NASCAR Cup Series field to put more effort into sim work in order to become a better driver.\nThe retired Cup champion believes some drivers are struggling as a result of lack of sim work and questions why they wouldn’t use that resource to their advantage.\nSim work has been a major focal point in NASCAR over the last couple of years with the increases in technology.\nTell me how you’re going to fix your car if you don’t go to the simulator,” Harvick said.\nThe bottom line, however, is that Harvick believes sim work is essential for a driver to wants to hone their skills and improve their results in the Cup Series.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T18:22:11+00:00",
+    "slug": "kevin-harvick-points-to-sim-work-as-necessary-for-some-nascar-drivers-motorbiscuit",
+    "extraction_method": "newspaper4k",
+    "source_name": "motorbiscuit.com"
   },
   {
     "id": 22357,
@@ -33,6 +154,28 @@
     "source_name": "thelec.net"
   },
   {
+    "id": 22437,
+    "title": "iRacing Arcade update adds Mosport and public lobbies",
+    "source_url": "https://traxion.gg/iracing-arcade-update-adds-mosport-and-public-lobbies/",
+    "summary": "A new update has arrived for iRacing Arcade across PC, PlayStation and Xbox, with new content and requested features.\nPerhaps more pertinent, based on our review, are claimed revisions to the online multiplayer system.\nTraxion has not tried the new system, but it sounds like a step in the right direction.\nSo too do public lobbies, a feature strangely missing until now.\nCross-platform multiplayer was possible online previously (and local split-screen) but only in private form, with a share code to invite friends.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T17:38:21+00:00",
+    "slug": "iracing-arcade-update-adds-mosport-and-public-lobbies-traxiongg",
+    "extraction_method": "newspaper4k",
+    "source_name": "traxion.gg"
+  },
+  {
+    "id": 22408,
+    "title": "Kodiak’s driverless trucks start hauling IKEA furniture in Texas — autonomous semi takes 219-mile nightly route between Dallas and Houston",
+    "source_url": "https://www.techradar.com/transport/hybrid-electric-vehicles/driverless-trucks-are-now-hauling-ikea-furniture-across-texas-kodiaks-semi-starts-regular-219-mile-journey-with-nobody-behind-the-wheel",
+    "summary": "The company says it completed its first driverless delivery earlier in December, but has now ramped up its operation to a regular journey that traverses the I-45 between Dallas and Houston, hauling IKEA furniture as its payload.\nUsing its internal benchmarks, the company says the system is now safe enough to remove the human element entirely.\nAccording to Inside EVs, Kodiak AI has raised roughly $450 million so far, which pales in comparison to its competitors’ multi-billion-dollar funding.\nAutonomous trucks are also not limited by the rules that cap how long a person can drive.\nIt is targeting a fleet of 5,000 driverless trucks by the end of 2029, while a separate deal with DTL Transport will see it supply the autonomous driving technology for 75 trucks intended for interstate routes.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-15T17:36:55+00:00",
+    "slug": "kodiaks-driverless-trucks-start-hauling-ikea-furniture-in-texas-autonomous-semi-takes-219-mile",
+    "extraction_method": "newspaper4k",
+    "source_name": "techradar.com"
+  },
+  {
     "id": 22361,
     "title": "Opinion | Without Chinese competition, US carmakers may lose more than they gain",
     "source_url": "https://www.scmp.com/opinion/china-opinion/article/3377933/without-chinese-competition-us-carmakers-may-lose-more-they-gain?pgtype=topic",
@@ -42,6 +185,28 @@
     "slug": "opinion-without-chinese-competition-us-carmakers-may-lose-more-than-they-gain-south-china-morning",
     "extraction_method": "newspaper4k",
     "source_name": "scmp.com"
+  },
+  {
+    "id": 22407,
+    "title": "Kodiak's self-driving trucks are now hauling Ikea freight with no one behind the wheel",
+    "source_url": "https://www.techspot.com/news/114972-kodiak-self-driving-trucks-now-hauling-ikea-freight.html",
+    "summary": "Kodiak AI has begun hauling Ikea freight along Interstate 45 between Dallas and Houston using a self-driving big rig with no human safety operator in the cab.\nKodiak plans to have five driverless trucks operating on highways by the end of 2026, and some may carry freight for customers beyond Ikea.\nSince the partnership began in 2022, Kodiak's trucks have delivered nearly 1,400 loads of Ikea products and traveled more than 800,000 miles.\nHe said reaching driverless operations was never in doubt, but the timeline was uncertain.\nAtlas Energy Solutions purchased 37 of Kodiak's driverless trucks for its operations there, and Burnette said the contract was critical to achieving the on-highway milestone.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-15T16:23:00-05:00",
+    "slug": "kodiaks-self-driving-trucks-are-now-hauling-ikea-freight-with-no-one-behind-the-wheel-techspot",
+    "extraction_method": "newspaper4k",
+    "source_name": "techspot.com"
+  },
+  {
+    "id": 22424,
+    "title": "Holiday travel: How to make airport security easier",
+    "source_url": "https://www.kcra.com/article/how-to-make-airport-security-easier/74701117",
+    "summary": "One option travelers may not know about is TSA PreCheck Touchless ID, which uses facial recognition to verify a traveler's identity at participating security checkpoints.\nWhat is TSA PreCheck Touchless ID?\nTSA PreCheck Touchless ID lets eligible travelers verify their identity using facial recognition rather than presenting a physical ID during the identity-verification step.\nThe free app offers security wait-time information and includes a searchable guide showing whether specific items can be brought through security.\nTravelers should still give themselves plenty of time at the airport, particularly during busy holiday travel periods.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T15:48:00+00:00",
+    "slug": "holiday-travel-how-to-make-airport-security-easier-kcra",
+    "extraction_method": "newspaper4k",
+    "source_name": "kcra.com"
   },
   {
     "id": 22401,
@@ -121,6 +286,17 @@
     "source_name": "telecom.economictimes.indiatimes.com"
   },
   {
+    "id": 22421,
+    "title": "Purdue cybersecurity students earn top honors in cybersecurity competitions",
+    "source_url": "https://polytechnic.purdue.edu/newsroom/purdue-cybersecurity-students-earn-top-honors-cybersecurity-competitions",
+    "summary": "Among the students leading the organization's cybersecurity efforts are four students from Purdue Polytechnic's School of Applied and Creative Computing: Andrew Gulbrandsen, Michael Carreon, Austin Mohler and Haiduc.\nBuilding a competitive cybersecurity team Just a year ago, NSDS did not have an organized cybersecurity competition team.\nIn addition to their success at Blue Team Con, NSDS students earned second place among 29 teams at BoilerStorm, a defensive cybersecurity competition hosted by Blue Team at Purdue in West Lafayette.\n“Competing has provided me with a low-stakes way to dip into cryptography, reverse engineering, or defense security in a weekend,” Mohler said.\nThrough their involvement in NSDS, students in Purdue Polytechnic's cybersecurity program are finding opportunities to explore different areas of the industry, develop professional relationships and build upon their classroom experiences as they prepare for careers in cybersecurity.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-15T13:54:35-05:00",
+    "slug": "purdue-cybersecurity-students-earn-top-honors-in-cybersecurity-competitions-purdue-polytechnic",
+    "extraction_method": "newspaper4k",
+    "source_name": "polytechnic.purdue.edu"
+  },
+  {
     "id": 22393,
     "title": "Partners sign smart city venture in Kazakhstan",
     "source_url": "https://www.itsinternational.com/partners-sign-smart-city-venture-in-kazakhstan/",
@@ -165,6 +341,17 @@
     "source_name": "finance.yahoo.com"
   },
   {
+    "id": 22411,
+    "title": "Defense Department announces winners of Autonomous Vehicle Orchestrator prize",
+    "source_url": "https://homelandprepnews.com/stories/85222-defense-department-announces-winners-of-autonomous-vehicle-orchestrator-prize/",
+    "summary": "The U.S. Department of Defense recently selected Anduril Industries, Palantir Technologies and SpaceX as the winners of the Autonomous Vehicle Orchestrator prize challenge.\nThe winners demonstrated software designed to help a single operator command a mixed fleet of unmanned vehicles across multiple domains.\nThe software was required to be scalable, vehicle-agnostic and allow operators to task, manage and understand autonomous systems across diverse platforms and complex operational environments.\n“The Autonomous Vehicle Orchestrator reverses the relationship.\nUsing voice, text, and agentic planning tools, a single operator can orchestrate diverse fleets of autonomous systems to maximize combat power.”",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-15T13:00:04+00:00",
+    "slug": "defense-department-announces-winners-of-autonomous-vehicle-orchestrator-prize-homeland-preparedness",
+    "extraction_method": "newspaper4k",
+    "source_name": "homelandprepnews.com"
+  },
+  {
     "id": 22387,
     "title": "Cyber security: why estate agents must stay vigilant this Christmas",
     "source_url": "https://thenegotiator.co.uk/guest-blog/cyber-security-why-estate-agents-must-stay-vigilant-this-christmas/",
@@ -185,6 +372,17 @@
     "slug": "verdict-beamngs-festive-snowrunner-style-update-is-a-bitesized-winter-treat-traxiongg",
     "extraction_method": "newspaper4k",
     "source_name": "traxion.gg"
+  },
+  {
+    "id": 22434,
+    "title": "Behind the Mic: Tom Brooks’ Journey to Becoming the Voice of Formula E",
+    "source_url": "https://www.fiaformulae.com/en/news/interview/behind-the-mic-tom-brooks-journey-to-becoming-the-voice-of-formula-e",
+    "summary": "ABB FIA Formula E’s lead commentator Tom Brooks has been telling the story of the World Championship for each of the last four seasons.\nIn that time, he has been a part of some of the most dramatic moments in Formula E’s history, from fierce on track clashes to world title deciders.\nThose early connections eventually put him on Formula E’s radar - though the call-up was years in the making.\n“That's how my journey with Formula E began and, after four seasons, I've never had more fun with commentating on racing.”\nTom has called some of Formula E’s most dramatic moments over the past four seasons, though one race in particular stands out above the rest.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T12:30:00+00:00",
+    "slug": "behind-the-mic-tom-brooks-journey-to-becoming-the-voice-of-formula-e-formula-e",
+    "extraction_method": "newspaper4k",
+    "source_name": "fiaformulae.com"
   },
   {
     "id": 22367,
@@ -253,6 +451,17 @@
     "source_name": "finance.biggo.com"
   },
   {
+    "id": 22428,
+    "title": "New Look Christmas orders hit after cyberattack shuts down website and app",
+    "source_url": "https://www.techradar.com/pro/security/new-look-christmas-orders-hit-after-cyberattack-shuts-down-website-and-app",
+    "summary": "Disrupting Christmas shopping “We have informed the relevant authorities and will update customers directly if we establish that they need to take any action,” the spokesperson concluded.\nChristmas is less than two weeks out, and now is the time when most people go gift shopping.\nWe don’t know who the threat actors were, what they were trying to achieve, and whether or not they compromised any sensitive customer data.\nIt starts with Black Friday (usually the fourth Friday of November) and moves across Cyber Monday, to Christmas and the New Year.\nFully autonomous agents, AI-powered pentesting tools like ARTEX, and overall ease with which malicious code and phishing emails can be written, have caused a significant surge in attacks.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T11:10:15+00:00",
+    "slug": "new-look-christmas-orders-hit-after-cyberattack-shuts-down-website-and-app-techradar",
+    "extraction_method": "newspaper4k",
+    "source_name": "techradar.com"
+  },
+  {
     "id": 22381,
     "title": "Thread Group unveils sub-GHz mesh networking standard for commercial IoT",
     "source_url": "https://www.iotinsider.com/industries/communications/thread-group-unveils-sub-ghz-mesh-networking-standard-for-commercial-iot/",
@@ -317,6 +526,28 @@
     "slug": "1-in-3-eu-businesses-used-ai-in-2026-eceuropaeu",
     "extraction_method": "newspaper4k",
     "source_name": "ec.europa.eu"
+  },
+  {
+    "id": 22410,
+    "title": "Former NYS DEC Commissioner says autonomous vehicle rollout could help meet climate goals",
+    "source_url": "https://cbs6albany.com/news/power-and-politics/first-on-cbs6-former-nys-dec-commissioner-says-autonomous-vehicles-could-aid-climate-law-electrification-sustainability-safety-new-york-waymo-public-transit-fleet-technology-climate-targets-job-creation-infrastructure-regulation-data-privacy",
+    "summary": "Nearly a year after New York lawmakers pitched, and then withdrew, a proposal to begin implementing commercial autonomous vehicles, a new report is backing the idea by tying a rollout to New York's electrification goals.\nA Better Road Forward, a Waymo-backed advocacy coalition, is campaigning to bring autonomous passenger vehicles to New York State.\n“The transportation sector is still the number one source of emissions in New York State.\nSeggos is advocating for the rollout of autonomous passenger fleets across the State, but says they must be all-electric in order to impact the State’s electrification goals.\nSeggos argues that an autonomous vehicle fleet can be implemented alongside current public transit, including Uber and Lyft.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-15T09:48:11-05:00",
+    "slug": "former-nys-dec-commissioner-says-autonomous-vehicle-rollout-could-help-meet-climate-goals-wrgb",
+    "extraction_method": "newspaper4k",
+    "source_name": "cbs6albany.com"
+  },
+  {
+    "id": 22427,
+    "title": "Forget the forecasts. 2027 is going to be messy.",
+    "source_url": "https://www.fiercesensors.com/ai/forget-forecasts-2027-going-be-messy",
+    "summary": "That uncertainty ought to matter to the free-enterprise proponents who insist the AI industry can regulate itself.\nThe economics still look terrific If you're reading this and work in the sensors industry as an engineer, CEO or marketing executive, you probably have high hopes for the future.\nAnd the forecasts for physical AI, where sensors play a critical role in robots and autonomous machines, are impressive.\nThis is particularly important for the sensors industry because connected sensors increasingly provide the information that autonomous machines use to make decisions.\nIn other words, 2027 is going to be both messy and busy.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T09:31:36-05:00",
+    "slug": "forget-the-forecasts-2027-is-going-to-be-messy-fierce-sensors",
+    "extraction_method": "newspaper4k",
+    "source_name": "fiercesensors.com"
   },
   {
     "id": 22368,
@@ -473,6 +704,94 @@
     "source_name": "eureporter.co"
   },
   {
+    "id": 22412,
+    "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+    "source_url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+    "summary": "Mark Reuss, who has held the position of president for nearly eight years, has been named vice chair.\nAnderson and Reuss will start in their new roles on January 11, and both will report directly to Barra.\n“We’re evolving our leadership team to stay at the forefront of an industry being reshaped by software, autonomy, AI, and battery technology,” Barra said.\nHe will continue to oversee the end-to-end product development process at GM and will lead vehicle and software product and engineering.\nBarra pointed to Anderson’s experience in automotive software, autonomy, and robotics, noting that these are fields where hardware and software must work together.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics-techcrunch",
+    "extraction_method": "newspaper4k",
+    "source_name": "techcrunch.com"
+  },
+  {
+    "id": 22413,
+    "title": "Op-Ed: Detroit is Asking Congress to Block Cars Coming from Beijing, But Why?",
+    "source_url": "https://cleantechnica.com/2026/12/15/op-ed-detroit-is-asking-congress-to-block-cars-coming-from-beijing-but-why/",
+    "summary": "Senator Slotkin called Chinese cars an economic and national security issue with millions of jobs at stake.\nCongress never barred Korean engineers from building cars on American soil or banned Korean software from American highways.\nThat is without a forced Chinese joint-venture partner, backed by subsidized land, low-interest state loans, and deep integration with Chinese battery giants like CATL.\nThe 1964 Chicken Tax shielded American pickup trucks from foreign rivals and left Detroit hooked on oversized, gas-guzzling margins while surrendering small cars to Asia.\nLocking Chinese vehicles out until 2042 repeats that mistake on a massive scale.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "op-ed-detroit-is-asking-congress-to-block-cars-coming-from-beijing-but-why-cleantechnica",
+    "extraction_method": "newspaper4k",
+    "source_name": "cleantechnica.com"
+  },
+  {
+    "id": 22417,
+    "title": "Buick Electra is going global – but will this Chinese-built EV come to the US?",
+    "source_url": "https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/?extended-comments=1",
+    "summary": "GM announced plans to launch its Buick Electra plug-in vehicles globally this morning, marking the start of the global expansion of the company’s Made-in-China electric cars and ultimately begging the question: will America get a taste?\nBuick held a dedicated event via its official Douyin livestream channel at 1:00 PM Tuesday, Beijing Time, where it announced its intent to take the model from China to global markets.\nThe news follows the successful launch of the latest Buick Electra E7 plug-in SUV in its home market, where deliveries surpassed 40,000 units in its first few months.\nThe Connected Vehicle Security Act appears designed to close that door, however, with language specifically covering vehicles primarily designed or manufactured in China.\nYOU MIGHT ALSO LIKE: Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range Forbidden fruit: Buick Electra gets 435 mile range and 376 hp for $25,000 Bladder buster: Buick Electra E7 goes nearly 1,000 miles between stops SOURCE | IMAGES: GM, via ChinaEVPost.",
+    "category": "Connected Car",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us-electrek",
+    "extraction_method": "newspaper4k",
+    "source_name": "electrek.co"
+  },
+  {
+    "id": 22426,
+    "title": "Why OT cybersecurity needs its own layers of protection",
+    "source_url": "https://www.controlglobal.com/network/wireless/article/55425276/why-operational-technology-cybersecurity-needs-its-own-layers-of-protection",
+    "summary": "Though we implement functions including cybersecurity using these systems as “highways” the protection is implemented in the software and virtual realm.\nTraditional approaches focus most cybersecurity work on the zone and conduit for operational technology (OT) and defense-in-depth of IT.\nThe LOPA process is not the same as defense-in-depth layers and independent protection layers (IPLs).\nAs implied above, the main reason for the Cyber-LOPA is because security zones are NOT the same as independent protection layers.\nThe Cyber-LOPA model complicates the LOPA requirement for independence because: Layers 1–4: potential operational protection layers; Layer 5: assurance of protection-layer effectiveness; and Layer 6: governance supporting the implementation and maintenance of protection layers.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "why-ot-cybersecurity-needs-its-own-layers-of-protection-putman-media",
+    "extraction_method": "newspaper4k",
+    "source_name": "controlglobal.com"
+  },
+  {
+    "id": 22429,
+    "title": "Is Your Network Ready for Quantum Computing?",
+    "source_url": "https://www.ncsa.illinois.edu/2026/12/15/is-your-network-ready-for-quantum-computing/",
+    "summary": "The race to protect sensitive information from present-day agentic AI threats and future quantum computers is gaining urgency.\nThe announcement follows recent discoveries disclosed to the United States government by leading artificial intelligence companies that affect the security of some cryptographic systems currently in use.\nCombined with advances in quantum computing, these developments are intensifying concerns about the long-term security of the encryption methods that protect communications, digital infrastructure and scientific research.\nEquipped with AI to improve quantum circuit design, sufficiently powerful quantum computers could break these widely deployed cryptographic methods.\n“Advances in both quantum computing and AI are increasing the urgency of assessing cryptographic risks across scientific infrastructure,” said Cao.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "is-your-network-ready-for-quantum-computing-national-center-for-supercomputing-applications-ncsa",
+    "extraction_method": "newspaper4k",
+    "source_name": "ncsa.illinois.edu"
+  },
+  {
+    "id": 22430,
+    "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
+    "source_url": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
+    "summary": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards.\nThe Q-Day Clock currently estimates July 1, 2030, as the planning date for breaking secp256k1 and July 1, 2031, for RSA-2048.\nTo help enterprises access the decision intelligence to inform quantum transition plans, Zapata Quantum (OTCQB: ZPTA) (“Zapata” and “the Company”) has released a Q-Day Clock, which provides dynamic, rigorous estimates of the timeframes for quantum threats to encryption.\nThe Q-Day Clock is built on Zapata‘s hardware-agnostic Quantum Pilot™ platform and grounded in Zapata’s experience on DARPA’s Quantum Benchmarking program.\nTo explore the Q-Day Clock or learn more about how Quantum Pilot™ can support the enterprise transition to quantum, please visit: https://zapataquantum.com/qday.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "zapata-quantum-launches-q-day-clock-for-encryption-risk-planning-the-quantum-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "thequantuminsider.com"
+  },
+  {
+    "id": 22431,
+    "title": "Not IonQ. Not Rigetti Computing. This Magnificent Quantum Computing Stock Is the One I'd Buy and Hold Through 2030.",
+    "source_url": "https://www.fool.com/investing/2026/12/15/not-ionq-not-rigetti-computing-this-magnificent-quantum-computing-stock-is-the-one-i-d-buy-and-hold-through-2030/",
+    "summary": "While IonQ and Rigetti Computing race to commercialize quantum computing, Alphabet is quietly achieving major breakthroughs.\nGoogle's Willow chip and Quantum Echoes breakthrough underscore Alphabet's technological progress in quantum computing.\nPure-play quantum computing stocks have some major problems Two closely followed quantum computing stocks are IonQ (IONQ +4.79%) and Rigetti Computing (RGTI +7.11%).\nAlphabet is quietly achieving quantum computing breakthroughs In December 2024, Google introduced its Willow quantum computing chip.\nUltimately, investing in pure-play speculative quantum computing stocks requires considerable confidence in the technology's commercialization and a willingness to stomach short-term volatility.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "not-ionq-not-rigetti-computing-this-magnificent-quantum-computing-stock-is-the-one-id-buy-and-hold",
+    "extraction_method": "newspaper4k",
+    "source_name": "fool.com"
+  },
+  {
+    "id": 22436,
+    "title": "Fernando Alonso has no advice for Max Verstappen’s Daytona debut",
+    "source_url": "https://www.motorsportweek.com/2026/12/15/fernando-alonso-max-verstappen-daytona-advice/",
+    "summary": "Fernando Alonso believes Max Verstappen does not need any advice in what is to be the four-time Formula 1 champion’s maiden attempt at the 24 Hours of Daytona.\nVerstappen is set to participate in his first-ever endurance race at the iconic Daytona Sportscar layout for the 24 Hours of Daytona in January.\nThe 29-year-old will race alongside his Verstappen Racing team-mates Dani Juncadella and Jules Gounon in the GTD Pro category in the Mercedes-AMG GT3.\nAlonso knows a thing or two about competing at Daytona, having taking the overall win in 2019 with the Wayne Taylor Racing No.\n“I don’t think he needs any advice,” Alonso told media including Motorsport Week at the Abu Dhabi Grand Prix.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "fernando-alonso-has-no-advice-for-max-verstappens-daytona-debut-motorsport-week",
+    "extraction_method": "newspaper4k",
+    "source_name": "motorsportweek.com"
+  },
+  {
     "id": 22354,
     "title": "The Black Box Problem: Digital Evidence and the Future of Autonomous Vehicle Litigation",
     "source_url": "https://texaslawbook.net/the-black-box-problem-digital-evidence-and-the-future-of-autonomous-vehicle-litigation/",
@@ -603,6 +922,17 @@
     "slug": "sen-moreno-urges-dealers-to-advocate-for-the-connected-vehicle-security-act-cbt-news",
     "extraction_method": "newspaper4k",
     "source_name": "cbtnews.com"
+  },
+  {
+    "id": 22414,
+    "title": "Senator Blocks Chinese Car Ban As Mercedes-Benz Faces The Firing Line",
+    "source_url": "https://www.motor1.com/news/818685/rand-paul-chinese-car-ban/",
+    "summary": "The Kentucky Republican twice blocked fast-track Senate approval of a bill the House passed unanimously on December 9.\nAutomakers with more than 20 percent Chinese ownership would be restricted through 2029.\nLawmakers backing the bill argue unrestricted Chinese automakers could otherwise capture enough US market share to force domestic plant closures.\nThey've raised the same connected-car data concerns that led to a 2025 federal rule already limiting Chinese automakers' access to the US market.\nThe Alliance for Automotive Innovation, which represents Mercedes-Benz among other major automakers, has praised Congress for moving on the ban.",
+    "category": "Connected Car",
+    "published_date": "2026-12-14T09:30:00+00:00",
+    "slug": "senator-blocks-chinese-car-ban-as-mercedes-benz-faces-the-firing-line-motor1com",
+    "extraction_method": "newspaper4k",
+    "source_name": "motor1.com"
   },
   {
     "id": 22365,
@@ -246299,6 +246629,17 @@
     "slug": "the-pipeline-bidens-solar-plan-apg-bets-on-smart-cities-i-squareds-hydrogen-debut-infrastructure",
     "extraction_method": "newspaper4k",
     "source_name": "infrastructureinvestor.com"
+  },
+  {
+    "id": 22433,
+    "title": "Ferrari unveil state-of-the art simulator at Fiorano to help develop all-new 2022 F1 car | Formula 1®",
+    "source_url": "https://www.formula1.com/it-IT/latest/article/ferrari-unveil-cutting-edge-simulator-at-fiorano-to-help-develop-all-new.zYL1LUv9GnlSZozHgMuyT",
+    "summary": "The state-of-the-art Fiorano facility – produced exclusively for Ferrari – is at the \"cutting edge\", say the team, and is the result of a collaboration between Ferrari and UK-based company Dynisma, headed by ex-Ferrari engineer Ashley Warne.\nREAD MORE: Aston Martin announce second technical hire from Red Bull within a week, as restructure continues Gianmaria Fulgenzi, Ferrari's head of supply chain, said: \"Simulation and digital technology are going to play an ever more important role in the development of a Formula 1 car and we believe we have made the best possible choice, focusing on creating a tool that will enable us to make a generational leap in this sector.\n\"To produce it, we chose Dynisma, a young and dynamic company.\nIt has taken two years to complete this project and now we are ready to start using it on the 674 project, which is the name given to the car that will be produced based on the new technical regulations that come into force in 2022.\"",
+    "category": "Sim Racing",
+    "published_date": "2021-07-07T11:52:17.726000+00:00",
+    "slug": "ferrari-unveil-state-of-the-art-simulator-at-fiorano-to-help-develop-all-new-2022-f1-car-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
   },
   {
     "id": 19677,
