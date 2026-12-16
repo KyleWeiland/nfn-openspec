@@ -1,8 +1,8 @@
 # Proposal
 
 **Status: in progress.** Decided 2026-12-15. The token exists and was checked on
-2026-12-16; the workflow change is done. The EventBridge rule, the alarm and the docs
-are still open (see `tasks.md`).
+2026-12-16; the workflow change is done. The EventBridge rule exists and the docs are
+updated; the first-run check, the alarm and three on-time runs are still open (see `tasks.md`).
 
 ## Why
 
@@ -22,7 +22,7 @@ best-effort on GitHub's side and nothing in the repository can change that.
 ## What Changes
 
 - An AWS EventBridge scheduled rule calls GitHub's `workflow_dispatch` API for
-  `daily-build.yml` at 11:00 UTC every day. Setup is in `setup.md`.
+  `daily-build.yml` at 11:00 UTC every day. Setup is in `docs/external-scheduler.md`.
 - `daily-build.yml` loses its `schedule:` trigger entirely and gains a `scheduled`
   boolean input, so a run started by EventBridge commits as
   `chore: daily article update [skip ci]` like scheduled runs do today.
@@ -45,5 +45,5 @@ best-effort on GitHub's side and nothing in the repository can change that.
   (about $0.20 per million at the time of writing), so one call a day is effectively
   nothing. Confirm on the AWS bill after the first month.
 - **New failure mode:** if the token expires or is revoked, no run starts, so the
-  `pipeline-failure` issue (which needs a run) never opens. `setup.md` covers a
+  `pipeline-failure` issue (which needs a run) never opens. `docs/external-scheduler.md` covers a
   CloudWatch alarm on failed invocations and a renewal reminder.
