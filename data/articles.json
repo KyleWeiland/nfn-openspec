@@ -44,6 +44,17 @@
     "source_name": "businesskorea.co.kr"
   },
   {
+    "id": 22488,
+    "title": "Give the gift of speed this Christmas with these experiences",
+    "source_url": "https://www.motorist.sg/article/6782/give-the-gift-of-speed-this-christmas-with-these-experiences",
+    "summary": "The good news for flustered Christmas shoppers is that bookings and gift vouchers are already available ahead of its opening.\nEntry-level experiences include the Co-Pilot programme, which allows participants to experience the circuit from the passenger seat alongside a Porsche Certified Instructor.\nBest for: Porsche enthusiasts, aspiring track drivers and anyone who appreciates performance cars that scratch that hard-driving itch.\nThe inaugural edition featured seven-year-old Shane, who made his full-sized car racing debut with a specially modified vehicle to accommodate him.\nWebsite: https://s5tech.cc/topspeed/ Give them something to remember this Christmas For car enthusiasts, the best gifts often involve getting closer to the motoring machines they adore.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-16T13:20:22+08:00",
+    "slug": "give-the-gift-of-speed-this-christmas-with-these-experiences-motorist-singapore",
+    "extraction_method": "newspaper4k",
+    "source_name": "motorist.sg"
+  },
+  {
     "id": 22474,
     "title": "BeamNG.drive 0.41 Adds North Cascades and Snow Driving",
     "source_url": "https://boxthislap.org/beamng-drive-0-41-north-cascades/",
@@ -132,6 +143,17 @@
     "source_name": "dentons.com"
   },
   {
+    "id": 22484,
+    "title": "QphoX raises 25M euros to connect and scale quantum computers",
+    "source_url": "https://gamesbeat.com/qphox-raises-26-8m-to-connect-and-scale-quantum-computers/",
+    "summary": "QphoX, the quantum interconnect company, today announced that it has raised 25 million euros ($29 million at the time of closing) in funding.\nQphoX is a quantum interconnect company that builds optical interconnects for quantum computers.\nQphoX’s technology also connects quantum systems to the classical control electronics and memory modules needed to support scalable quantum computing.\n“We are developing an indispensable centerpiece of quantum computing and networking infrastructure,” said Simon Groeblacher, CEO and co-founder of QphoX, in a statement.\nWith its quantum interconnect installations, QphoX is now working with users on entangling qubits between previously isolated quantum processors (QPUs) for the first time in the industry.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-16T13:00:00+00:00",
+    "slug": "qphox-raises-25m-euros-to-connect-and-scale-quantum-computers-gamesbeat",
+    "extraction_method": "newspaper4k",
+    "source_name": "gamesbeat.com"
+  },
+  {
     "id": 22447,
     "title": "Wayve and WMG Build the Safety Bridge Autonomous Driving Needs",
     "source_url": "https://futurumgroup.com/insights/wayve-and-wmg-build-the-safety-bridge-autonomous-driving-needs/",
@@ -174,6 +196,17 @@
     "slug": "europe-commits-225m-to-6g-as-focus-shifts-towards-deployment-iot-insider",
     "extraction_method": "newspaper4k",
     "source_name": "iotinsider.com"
+  },
+  {
+    "id": 22486,
+    "title": "Energy Digital",
+    "source_url": "https://energydigital.com/news/rwe-johnson-controls-partner-on-river-source-heat-pumps",
+    "summary": "Using heat from the Amer River, Johnson Controls’ YORK heat pumps will provide up to 67MW of heating capacity.\nMeanwhile, Johnson Controls will design, engineer, manufacture and deliver the YORK heat pump packages, which will operate with a natural refrigerant.\nRichard Lek President of EMEA at Johnson Controls Johnson Controls also continues its robust European manufacturing footprint through the project, with the heat pumps set to be manufactured in Nantes, France.\nJohnson Controls - key partners – Armada: Johnson Controls has invested in Armada and signed a global framework agreement covering modular data centre systems.\n– NVIDIA: In February 2026, Johnson Controls began publishing reference design guides for 1GW AI data centres aligned with NVIDIA’s DSX architecture.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-16T11:08:55+00:00",
+    "slug": "energy-digital-energy-digital",
+    "extraction_method": "newspaper4k",
+    "source_name": "energydigital.com"
   },
   {
     "id": 22452,
@@ -229,6 +262,28 @@
     "slug": "from-a-broken-headlight-to-remote-carjacking-automaker-breaches-connected-cars-face-a-new-multi",
     "extraction_method": "newspaper4k",
     "source_name": "digitimes.com"
+  },
+  {
+    "id": 22477,
+    "title": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems",
+    "source_url": "https://www.telefonica.com/en/communication-room/blog/artificial-intelligence-cybersecurity-protecting-data-protecting-autonomous-systems/",
+    "summary": "Artificial intelligence expands cybersecurity capabilities, but it also requires protecting models, agents, data, access, and decisions through governance, traceability, security by design, and human oversight.\nArtificial intelligence systems themselves also need protection during their development, training, deployment, and operation.\nArtificial Intelligence and the Economics of Cyberattacks Throughout 2025, the challenge centered on managing a growing and automated attack surface.\nCybersecurity with AI and AI Security Artificial intelligence can be useful for analyzing signals, detecting anomalies, automating tasks, and prioritizing incidents.\nProtecting the Artificial Intelligence Supply Chain AI security does not end with the model.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-16T08:30:00+00:00",
+    "slug": "artificial-intelligence-and-cybersecurity-from-protecting-data-to-protecting-autonomous-systems",
+    "extraction_method": "newspaper4k",
+    "source_name": "telefonica.com"
+  },
+  {
+    "id": 22479,
+    "title": "Bunnings and Woolworths store feature under fire as 'stakes' rise after data breach",
+    "source_url": "https://au.news.yahoo.com/bunnings-and-woolworths-store-feature-under-fire-as-stakes-rise-after-data-breach-083000204.html",
+    "summary": "\"I think the context that we find ourselves in now completely elevates the stakes of any kind of facial recognition scheme rollout,\" she told Yahoo News Australia.\nJust eight days before it detected a cyber attack, Bunnings announced plans to roll out facial recognition across most Australian stores from February, promising to delete unmatched shoppers' biometric data within two seconds.\nGetUp launched a petition following the Woolworths cyber attack asking CEO Amanda Bardwell to scrap the facial recognition trial.\nDespite the government's push to limit data collection, retail industry representative Chris Rodwell used the same press conference to defend the introduction of facial recognition technology.\n\"The conflation of these cyber risks with the use of facial recognition technology is completely unjustified,\" he said.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-16T08:30:00+00:00",
+    "slug": "bunnings-and-woolworths-store-feature-under-fire-as-stakes-rise-after-data-breach-yahoo-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "au.news.yahoo.com"
   },
   {
     "id": 22432,
@@ -330,6 +385,17 @@
     "source_name": "abc13.com"
   },
   {
+    "id": 22481,
+    "title": "FIFA Intercontinental Cup Qatar 2026 features frictionless stadium access technology",
+    "source_url": "https://www.qatar-tribune.com/article/269952/sports/fifa-intercontinental-cup-qatar-2026-features-frictionless-stadium-access-technology",
+    "summary": "Tribune News Network Doha As part of its commitment towards offering premium hospitality experience, the FIFA Intercontinental Cup Qatar 2026 Local Organizing Committee (LOC) is introducing frictionless access control technology to high-profile guests attending the much-anticipated match featuring European champions Paris Saint-Germain and South African side Mamelodi Sundowns F.C.\nIntroduced for the first time at a major football tournament, the cutting-edge technology will provide a seamless, highly personalised and streamlined end-to-end experience for guests.\nUpon arrival, facial recognition technology will automatically grant them access, eliminating the need to show a ticket.\nThe delivery of the FIFA Intercontinental Cup Qatar 2026 is being supported by Ooredoo, leading national telecommunications company; Aspetar, world-leading orthopaedic and sports medicine hospital; BYD Qatar, leading multinational automobile manufacturer and Q-Vision, prominent Qatari event production company.\nFor official tournament updates follow @roadtoqatar on social media.Facial recognition system offers streamlined guest experience at Ahmad Bin Ali Stadium",
+    "category": "Image Recognition",
+    "published_date": "2026-12-16T00:29:00+03:00",
+    "slug": "fifa-intercontinental-cup-qatar-2026-features-frictionless-stadium-access-technology-qatar-tribune",
+    "extraction_method": "newspaper4k",
+    "source_name": "qatar-tribune.com"
+  },
+  {
     "id": 22439,
     "title": "EACON signs strategic cooperation agreement with battery wide body truck OEM Great Wall Heavy Industry",
     "source_url": "https://im-mining.com/2026/12/16/eacon-signs-strategic-cooperation-agreement-with-battery-wide-body-truck-oem-great-wall-heavy-industry/",
@@ -385,6 +451,50 @@
     "source_name": "idtechex.com"
   },
   {
+    "id": 22478,
+    "title": "Toward clinically trustworthy oral lesion classification via distribution-aware imbalance correction and site supervision on smartphone images",
+    "source_url": "https://www.nature.com/articles/s41598-026-77535-0",
+    "summary": "CNN and transformer architectures for oral lesion classification Convolutional neural networks (CNNs) have formed the backbone of automated oral lesion analysis30,35.\nEarly studies demonstrated the effectiveness of architectures such as ResNet, DenseNet, and EfficientNet36,37 for lesion classification from intraoral photographs.\nVinayahalingam et al.41similarly observed improved multi-class OPMD classification using ViT-based models, while hybrid CNN–Transformer approaches have shown further gains.\nIn oral lesion classification, anatomical site information is routinely recorded during image acquisition and is available in datasets such as SMART-OM.\nSite-aware long-tail oral lesion classification network SALOC-Net overview SALOC-Net (Site-Aware Long-tail Oral Lesion Classification Network) is a ResNet50-based multi-task framework for four-class oral lesion classification.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-16T00:00:00",
+    "slug": "toward-clinically-trustworthy-oral-lesion-classification-via-distribution-aware-imbalance",
+    "extraction_method": "newspaper4k",
+    "source_name": "nature.com"
+  },
+  {
+    "id": 22482,
+    "title": "Asimily Named a Leader in IDC MarketScape for Worldwide Medical Device Cybersecurity Solutions 2026-2027",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3422484/0/en/asimily-named-a-leader-in-idc-marketscape-for-worldwide-medical-device-cybersecurity-solutions-2026-2027.html",
+    "summary": "SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Asimily, a provider of proactive cyber asset defense solutions, today announced that it has been named a Leader in the IDC MarketScape: Worldwide Medical Device Cybersecurity Solutions 2026–2027 Vendor Assessment (doc #US53015425, December 2026).\nHospitals and health systems depend on thousands of connected devices, including medical, IoT, OT and IT devices, such as infusion pumps, imaging systems, patient monitors, IP cameras, HVACs, building management systems, printers and others.\nAsimily gives healthcare security, networking and clinical engineering teams a unified inventory of every connected device and the systems around it.\nAbout IDC MarketScape IDC MarketScape vendor assessment model is designed to provide an overview of the competitive fitness of technology and service suppliers in a given market.\nHeadquartered in Sunnyvale, California, Asimily is trusted globally by leading organizations across industries including healthcare, manufacturing, utilities, government, critical infrastructure, and enterprise organizations.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-16T00:00:00",
+    "slug": "asimily-named-a-leader-in-idc-marketscape-for-worldwide-medical-device-cybersecurity-solutions-2026",
+    "extraction_method": "newspaper4k",
+    "source_name": "globenewswire.com"
+  },
+  {
+    "id": 22483,
+    "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+    "source_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+    "summary": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing.\nQphoX’s technology also connects quantum systems to the classical control electronics and memory modules needed to support scalable quantum computing.\n“We are developing an indispensable centerpiece of quantum computing and networking infrastructure,” said Simon Groeblacher, CEO and co-founder of QphoX.\n“The interconnect not only reduces the time to modular, fault-tolerant systems, it is also key to making quantum computing affordable for customers and profitable for developers.\nThe product has recently been installed at several customer facilities and demonstrated in collaboration with Bluefors, a leading provider of cryogenic systems to the quantum industry.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-16T00:00:00",
+    "slug": "qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers-the-quantum-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "thequantuminsider.com"
+  },
+  {
+    "id": 22485,
+    "title": "Government sets out safeguards for AI use in public services",
+    "source_url": "https://www.thinkdigitalpartners.com/news/2026/12/16/government-sets-out-safeguards-for-ai-use-in-public-services/",
+    "summary": "Loader Please wait while your request is being verified...",
+    "category": "Smart Cities",
+    "published_date": "2026-12-16T00:00:00",
+    "slug": "government-sets-out-safeguards-for-ai-use-in-public-services-think-digital-partners",
+    "extraction_method": "newspaper4k",
+    "source_name": "thinkdigitalpartners.com"
+  },
+  {
     "id": 22442,
     "title": "USF researchers study self-driving vehicles in severe weather",
     "source_url": "https://www.tampabay28.com/news/local-news/usf-researchers-study-self-driving-vehicles-in-severe-weather",
@@ -405,6 +515,17 @@
     "slug": "ghl-geopark-keeps-national-recognition-targets-unesco-listing-newswav",
     "extraction_method": "newspaper4k",
     "source_name": "newswav.com"
+  },
+  {
+    "id": 22480,
+    "title": "FIFA Intercontinental Cup introduces facial recognition access for VIP guests",
+    "source_url": "https://www.qatar-tribune.com/article/269918/latest-news/fifa-intercontinental-cup-introduces-facial-recognition-access-for-vip-guests",
+    "summary": "DOHA The FIFA Intercontinental Cup Qatar 2026 Local Organising Committee (LOC) is introducing frictionless access control technology for high-profile guests attending the much-anticipated clash between European champions Paris Saint-Germain (PSG) and South African side Mamelodi Sundowns FC.\nIntroduced for the first time at a major football tournament, the technology aims to provide guests with a seamless, personalised and streamlined hospitality experience.\nUnder the new system, guests will register their biometric information before travelling to the venue.\nUpon arrival, facial recognition technology will automatically verify their identity and grant them access to the stadium, eliminating the need to present a physical or digital ticket.\nThe initiative is part of the LOC's commitment to enhancing the hospitality experience through innovative technology and more efficient venue access procedures.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-15T22:03:00+03:00",
+    "slug": "fifa-intercontinental-cup-introduces-facial-recognition-access-for-vip-guests-qatar-tribune",
+    "extraction_method": "newspaper4k",
+    "source_name": "qatar-tribune.com"
   },
   {
     "id": 22422,
@@ -1197,6 +1318,17 @@
     "slug": "toyota-learns-the-autonomous-driving-buzzwords-but-is-it-actually-competing-cleantechnica",
     "extraction_method": "newspaper4k",
     "source_name": "cleantechnica.com"
+  },
+  {
+    "id": 22487,
+    "title": "GovAI Coalition, San Jose State Partner on AI Training",
+    "source_url": "https://www.govtech.com/artificial-intelligence/govai-coalition-san-jose-state-partner-on-ai-training",
+    "summary": "The Civic AI Professional Certificate, a joint effort by the GovAI Coalition and San Jose State University in California, is a 12-week program starting in spring 2027.\nSan Jose State is a natural partner and place for advancing AI governance and education, said Cynthia Teniente-Matson, president and CEO for San Jose State University.\nSan Jose State worked with the city of San Jose in 2025 to develop a 10-week city-led training initiative called the AI Upskilling Program.\n“In San Jose we know that the best possible way to protect our workers from change is to invest in their skills and knowledge,” Mahan said.\n*The GovAI Coalition Summit is hosted in partnership with Government Technology.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-15T00:00:00",
+    "slug": "govai-coalition-san-jose-state-partner-on-ai-training-govtech",
+    "extraction_method": "newspaper4k",
+    "source_name": "govtech.com"
   },
   {
     "id": 22354,
