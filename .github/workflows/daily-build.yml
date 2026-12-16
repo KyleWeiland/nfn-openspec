@@ -1,15 +1,17 @@
 name: Daily Article Update and Deployment
 
 on:
-  # Daily at 05:17 UTC. Off the top of the hour on purpose: GitHub queues scheduled
-  # runs behind everyone else's `0 * * * *` jobs, and ours were starting 7-16 hours
-  # late (and skipped outright on 2026-12-01).
-  schedule:
-    - cron: '17 5 * * *'
-
-  # Allow manual trigger
+  # No `schedule:` trigger on purpose. GitHub started our scheduled runs 4 to 20 hours
+  # late, so an AWS EventBridge rule dispatches this workflow at 11:00 UTC every day
+  # with `scheduled: true` (openspec/changes/external-scheduler/setup.md). Manual runs
+  # leave `scheduled` off.
   workflow_dispatch:
     inputs:
+      scheduled:
+        description: 'Daily run started by the external scheduler (leave off for manual runs)'
+        required: false
+        type: boolean
+        default: false
       skip_fetch:
         description: 'Skip fetching new articles (rebuild only)'
         required: false
@@ -96,8 +98,8 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            # Determine commit message based on trigger type and skip_fetch input
-            if [ "${{ github.event_name }}" = "schedule" ]; then
+            # Determine commit message from the scheduled and skip_fetch inputs
+            if [ "${{ inputs.scheduled }}" = "true" ]; then
               COMMIT_MSG="chore: daily article update [skip ci]"
             elif [ "${{ inputs.skip_fetch }}" = "true" ]; then
               COMMIT_MSG="chore: manual rebuild [skip ci]"
@@ -162,7 +164,7 @@ jobs:
       LABEL: pipeline-failure
       RESULT: ${{ contains(needs.*.result, 'failure') && 'failure' || needs.deploy.result }}
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-      EVENT: ${{ github.event_name }}
+      EVENT: ${{ inputs.scheduled && 'eventbridge' || github.event_name }}
       SHA: ${{ github.sha }}
 
     steps:

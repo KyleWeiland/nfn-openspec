@@ -1,7 +1,8 @@
 # Proposal
 
-**Status: deferred.** Decided 2026-12-15; blocked on a GitHub token from the repository
-owner (see `setup.md`, "Token"). Nothing in this change is implemented yet.
+**Status: in progress.** Decided 2026-12-15. The token exists and was checked on
+2026-12-16; the workflow change is done. The EventBridge rule, the alarm and the docs
+are still open (see `tasks.md`).
 
 ## Why
 

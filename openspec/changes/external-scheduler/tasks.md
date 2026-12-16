@@ -1,19 +1,19 @@
 # Tasks
 
-Deferred until the token exists. Order matters: 1.x merges before the EventBridge rule
+Order matters: 1.x merges before the EventBridge rule
 sends the `scheduled` input.
 
 ## 0. Token
 
-- [ ] 0.1 Kyle creates the fine-grained token per `setup.md` and shares it with Andrew
-- [ ] 0.2 Andrew checks it with the `curl` call in `setup.md` (expect 204)
+- [x] 0.1 Kyle creates the fine-grained token per `setup.md` and shares it with Andrew
+- [x] 0.2 Andrew checks it with the `curl` call in `setup.md` (expect 204)
 
 ## 1. Workflow
 
-- [ ] 1.1 Remove the `schedule:` trigger and its comment from `.github/workflows/daily-build.yml`
-- [ ] 1.2 Add a `scheduled` boolean input (default `false`) to `workflow_dispatch`
-- [ ] 1.3 Commit message: `chore: daily article update [skip ci]` when `inputs.scheduled` is true; the `skip_fetch` and manual messages otherwise
-- [ ] 1.4 Report the trigger in the `pipeline-failure` issue as `eventbridge` when `inputs.scheduled` is true
+- [x] 1.1 Remove the `schedule:` trigger and its comment from `.github/workflows/daily-build.yml`
+- [x] 1.2 Add a `scheduled` boolean input (default `false`) to `workflow_dispatch`
+- [x] 1.3 Commit message: `chore: daily article update [skip ci]` when `inputs.scheduled` is true; the `skip_fetch` and manual messages otherwise
+- [x] 1.4 Report the trigger in the `pipeline-failure` issue as `eventbridge` when `inputs.scheduled` is true
 - [ ] 1.5 Verify the YAML parses and a manual run without inputs still behaves as before
 
 ## 2. EventBridge
