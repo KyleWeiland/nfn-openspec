@@ -11,6 +11,413 @@
     "source_name": "nature.com"
   },
   {
+    "id": 22542,
+    "title": "S. Korea to deploy 3,000 self-driving vehicles for nationwide trials in 2027",
+    "source_url": "https://english.kyodonews.net/articles/-/94954",
+    "summary": "SEOUL - South Korea plans to deploy 3,000 self-driving vehicles across five to six cities next year to accelerate the development and commercialization of autonomous driving technology, the transport ministry said Thursday.\nThe Ministry of Land, Infrastructure and Transport outlined its plans to expand the country's autonomous driving test fleet 15-fold from the current 200 vehicles operating in the southwestern city of Gwangju.\nThe ministry plans to deploy 1,000 vehicles across Gwangju's five districts and another 2,000 in four to five additional cities to be selected by March next year.\nThe ministry unveiled the roadmap in Gwangju and signed a cooperation agreement with 14 organizations, including Hyundai Motor Co., Kia Corp. and local taxi operators, to support the testing program.\nThrough large-scale testing, the government aims to narrow the technology gap with leading countries, such as the United States and China.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-18T12:00:00+09:00",
+    "slug": "s-korea-to-deploy-3000-self-driving-vehicles-for-nationwide-trials-in-2027-japan-wire-by-kyodo-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "english.kyodonews.net"
+  },
+  {
+    "id": 22579,
+    "title": "Seeking measurable outcomes from urban governance",
+    "source_url": "https://en.vneconomy.vn/seeking-measurable-outcomes-from-urban-governance.htm",
+    "summary": "The direction is particularly relevant as Vietnam moves to implement its national smart city development orientation for 2026-2030, with a vision to 2035.\nRethinking urban governance The IMD Smart City Index 2026 ranked Hanoi 97th and Ho Chi Minh City 105th among 148 cities in the world.\nIt has also piloted urban digital twins in Giang Vo ward and Minh Chau commune to support planning and management.\nNew opportunities for urban services The potential of smart city technologies also extends to urban planning, cultural preservation, and tourism.\nUltimately, Vietnam’s smart city ambitions will depend on whether local governments can connect technology investment with measurable improvements in how cities function.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-18T11:05:05",
+    "slug": "seeking-measurable-outcomes-from-urban-governance-vietnam-economic-times",
+    "extraction_method": "newspaper4k",
+    "source_name": "en.vneconomy.vn"
+  },
+  {
+    "id": 22562,
+    "title": "Images - Ivy Sting 8: Target Recognition Drone Testing",
+    "source_url": "https://www.dvidshub.net/image/10164985/ivy-sting-8-target-recognition-drone-testing",
+    "summary": "A U.S. Army Soldier assigned to the 4th Infantry Division, flies an unmanned aircraft during a drone technology demonstration as part of Ivy Sting 8 on Fort Carson, Colo., Dec. 10, 2026.\nThe exercise provides U.S. Army Soldiers an opportunity to evaluate emerging UAS technologies with Next Generation Command and Control (NGC2) to enhance situational awareness, strengthen battlefield coordination, and improve operational effectiveness.\n(U.S. Army photo by Staff Sgt.\nKayla Cheesman)",
+    "category": "Image Recognition",
+    "published_date": "2026-12-18T11:02:52",
+    "slug": "images-ivy-sting-8-target-recognition-drone-testing-dvids",
+    "extraction_method": "newspaper4k",
+    "source_name": "dvidshub.net"
+  },
+  {
+    "id": 22554,
+    "title": "Don't Wait for Your Worst Day: Why Every Executive Team Should Conduct a Cybersecurity Tabletop Exercise",
+    "source_url": "https://www.bakerdonelson.com/dont-wait-for-your-worst-day-why-every-executive-team-should-conduct-a-cybersecurity-tabletop-exercise",
+    "summary": "Cybersecurity Is Not Just an IT Problem Cybersecurity incident response is often treated as an IT responsibility.\nPractice Before the Pressure Is Real An executive cybersecurity tabletop exercise gives leadership a practical opportunity to rehearse those decisions before the pressure is real.\nMaking the Most of Your Tabletop Exercise A tabletop exercise should be more than an annual compliance checkbox.\nThe real measure of a successful tabletop exercise is not how smoothly the exercise goes.\nThe best time to schedule your tabletop exercise is before you need it.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-18T11:02:32",
+    "slug": "dont-wait-for-your-worst-day-why-every-executive-team-should-conduct-a-cybersecurity-tabletop",
+    "extraction_method": "newspaper4k",
+    "source_name": "bakerdonelson.com"
+  },
+  {
+    "id": 22536,
+    "title": "This Texas freight run for Ikea now happens without a driver",
+    "source_url": "https://www.dallasnews.com/business/technology/article/driverless-long-haul-trucks-hit-roads-dallas-22583973.php",
+    "summary": "A required part of this site couldn’t load.\nThis may be due to a browser extension, network issues, or browser settings.\nPlease check your connection, disable any ad blockers, or try using a different browser.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-18T11:01:18",
+    "slug": "this-texas-freight-run-for-ikea-now-happens-without-a-driver-dallas-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "dallasnews.com"
+  },
+  {
+    "id": 22565,
+    "title": "congatec Launches a Remote and Secure BIOS Software Platform",
+    "source_url": "https://www.bisinfotech.com/conga-connect-core-simplifies-bios-management-of-distributed-embedded-systems/",
+    "summary": "congatec – a leading provider of embedded and edge computing technology – is expanding its aReady.IOT portfolio with conga-connect Core, a hardware-oriented software platform for secure remote BIOS updates.\nWith conga-connect Core, congatec provides its customers with a centralized platform for hardware-related fleet management and secure updates for distributed embedded systems.\nWith conga-connect Core, we provide our customers with a ready-to-use software building block that significantly simplifies this task.\nFlexible integration into existing device management As a hardware-oriented software platform, conga-connect Core complements existing IoT, cloud and device management solutions.\nIt’s introduced under the aReady.IOT portfolio as an EU-hosted platform for secure, traceable remote over-the-air BIOS updates with minimal resource overhead.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-18T10:46:26+00:00",
+    "slug": "congatec-launches-a-remote-and-secure-bios-software-platform-bisinfotech",
+    "extraction_method": "newspaper4k",
+    "source_name": "bisinfotech.com"
+  },
+  {
+    "id": 22577,
+    "title": "Smart-City Simulation Finds PPO Favors Edge in Task Offloading",
+    "source_url": "https://bioengineer.org/smart-city-simulation-finds-ppo-favors-edge-in-task-offloading/",
+    "summary": "The researchers developed RegionalEdgeSimPy, a Python simulation environment for routing tasks among Edge, Regional and Cloud computing tiers.\nThe training reward combined several considerations: whether a task went to its preferred tier, delay, memory use, CPU use and storage use.\nThe paper also reports transmission and processing costs by tier and task priority.\nThe allocation procedure also makes fallback behavior consequential: if the policy’s selected server lacks capacity, priority 1 tasks try Regional then Cloud; priority 2 tasks try Cloud then Edge; and priority 3 tasks try Edge then Regional.\nStudy details and references Subject of Research: Simulation of PPO-based task offloading across Edge, Regional and Cloud computing tiers for smart-city workloads.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-18T10:40:37+00:00",
+    "slug": "smart-city-simulation-finds-ppo-favors-edge-in-task-offloading-bioengineerorg",
+    "extraction_method": "newspaper4k",
+    "source_name": "bioengineer.org"
+  },
+  {
+    "id": 22546,
+    "title": "US Congress sends Trump bill to bar Chinese cars for at least 15 years",
+    "source_url": "https://pressinsider.com/policy/us-congress-sends-trump-bill-to-bar-chinese-cars-for-at-least-15-years/",
+    "summary": "The US House of Representatives voted 405 to 7 on Thursday to send President Donald Trump legislation that would shut Chinese carmakers out of the American market for at least 15 years.\nThe Senate’s changes raised the share of Chinese ownership that triggers the restrictions to 25% from 2027, falling to 20% in 2030.\nThe Connected Vehicle Security Act targets imports, manufacturing and sales of connected vehicles as well as specified software and hardware.\nTime for Detroit Chinese carmakers have won buyers overseas with electric models priced well below many of the alternatives available to American drivers.\nThe vote came days after Trump hosted Chinese President Xi Jinping in Florida.",
+    "category": "Connected Car",
+    "published_date": "2026-12-18T09:50:00+00:00",
+    "slug": "us-congress-sends-trump-bill-to-bar-chinese-cars-for-at-least-15-years-press-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "pressinsider.com"
+  },
+  {
+    "id": 22552,
+    "title": "NIST proposes security overlays using SP 800-53 controls to address cybersecurity risks across super intelligence systems",
+    "source_url": "https://industrialcyber.co/nist/nist-proposes-security-overlays-using-sp-800-53-controls-to-address-cybersecurity-risks-across-super-intelligence-systems/",
+    "summary": "The second, IR 8605A, proposes a starting set of SP 800-53 controls to address cybersecurity and privacy risks associated with predictive SI systems.\nThis multivolume publication includes IR 8605, Control Overlays for Securing SI Systems: Overview and Methodology, IR 8605A, Controls for Securing Predictive SI Systems, IR 8605B, Controls for Securing Generative SI Systems (planned), IR 8605C, Controls for Developing Secure SI Systems (planned), and IR 8605D, Controls for Securing Agentic SI Systems (planned).\nIR 8605A leverages a structured approach to address unique predictive SI attack surfaces across the predictive SI system life cycle.\nDesigned to supplement existing implemented controls within an authorization boundary, the Securing Predictive SI Systems overlay addresses unique cybersecurity and privacy risks associated with the design, development, integration, and use of predictive SI systems.\nConfiguration changes for predictive SI systems extend beyond traditional software and infrastructure changes to address modifications to SI-specific artifacts.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-18T09:37:26+00:00",
+    "slug": "nist-proposes-security-overlays-using-sp-800-53-controls-to-address-cybersecurity-risks-across",
+    "extraction_method": "newspaper4k",
+    "source_name": "industrialcyber.co"
+  },
+  {
+    "id": 22574,
+    "title": "Black Kite expands post-quantum readiness capabilities with new susceptibility index and assessment framework",
+    "source_url": "https://industrialcyber.co/news/black-kite-expands-post-quantum-readiness-capabilities-with-new-susceptibility-index-and-assessment-framework/",
+    "summary": "Black Kite, vendor of third-party cyber risk management, announced expansion of its first-to-market Post-Quantum Readiness capabilities, initially introduced in October 2026, with the launch of its proprietary Post-Quantum Susceptibility Index (PQSI).\nWith some experts predicting that quantum computers could break today’s widely used encryption as early as 2028, recent industry developments have heightened the urgency of post-quantum readiness.\nAlongside the index, Black Kite is introducing a Post-Quantum Readiness (PQR) assessment framework and reporting capabilities.\nOur expanded Post-Quantum Readiness capabilities enable organizations to measure exposure, prioritize action, and help address security gaps across their supply chains.”\nUsers can gain visibility into a company’s externally observed cryptographic readiness and generate a free Post-Quantum Readiness report.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-18T09:35:15+00:00",
+    "slug": "black-kite-expands-post-quantum-readiness-capabilities-with-new-susceptibility-index-and-assessment",
+    "extraction_method": "newspaper4k",
+    "source_name": "industrialcyber.co"
+  },
+  {
+    "id": 22576,
+    "title": "Commuter app data shows how cities move",
+    "source_url": "https://www.smartcitiesworld.net/news/commuter-app-data-shows-how-cities-move-13552",
+    "summary": "A survey of more than 70,000 transit riders combined with big data analysis reveals the trends and differences in commute times, wait times, transfers and transit improvement factors.\nCommuter app Moovit’s 2026 Global Public Transport Report is based on millions of trip requests by Moovit app users and a survey of more than 70,000 transit riders.\nThe report shows how people use public transport in cities around the world, with insights into network efficiency and accessibility.\nImproving the future of mobility The 2026 report focuses on 37 major metropolitan areas in 16 countries.\n“As cities continue to grow and evolve, understanding the daily experiences of transit riders is crucial to improving the future of mobility,” said Ziv Kabaretti, VP product of Moovit.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-18T09:11:00+00:00",
+    "slug": "commuter-app-data-shows-how-cities-move-smart-cities-world",
+    "extraction_method": "newspaper4k",
+    "source_name": "smartcitiesworld.net"
+  },
+  {
+    "id": 22558,
+    "title": "AI facial recognition linked to 16 wrongful arrests in US",
+    "source_url": "https://www.ajupress.com/view/20261218084053944",
+    "summary": "SEOUL, December 18 (AJP) - At least 16 people in the United States have been wrongfully arrested in recent years after police relied on faulty AI facial recognition results, raising concerns over the growing use of the technology in criminal investigations, The Wall Street Journal reported Thursday, citing criminal justice organizations.\nOne case involved Robert Dillon, a Florida fisherman arrested in 2024 after facial recognition software identified him as a 93 percent match to a suspect accused of attempting to lure a child from a McDonald's restaurant, despite his being more than 480 kilometers away at the time.\nThe charges were later dropped.\nIn a separate case, a federal judge in Kentucky warned against blindly relying on facial recognition technology, comparing it to using a fortune-telling toy to make investigative decisions.\nTags: United States, Artificial Intelligence, AI, Facial Recognition, Wrongful Arrest, Police, Law Enforcement, Criminal Justice, Technology, AI Errors, Civil Liberties, Surveillance, Privacy, Florida, Kentucky, Wall Street Journal Copyright ⓒ Aju Press All rights reserved.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-18T08:42:48+09:00",
+    "slug": "ai-facial-recognition-linked-to-16-wrongful-arrests-in-us-aju-press",
+    "extraction_method": "newspaper4k",
+    "source_name": "ajupress.com"
+  },
+  {
+    "id": 22551,
+    "title": "CyManII announces $3.5M funding opportunity to strengthen manufacturing cybersecurity",
+    "source_url": "https://news.utsa.edu/2026/12/cymanii-announces-3-5m-funding-opportunity-to-strengthen-manufacturing-cybersecurity/",
+    "summary": "Through this funding opportunity, CyManII aims to strengthen the cybersecurity of the manufacturing systems and processes behind critical components and materials.\nAreas of interest include battery manufacturing, energy storage, semiconductors, power electronics, critical minerals, advanced materials and additive manufacturing.\nThe funding opportunity encourages collaboration among manufacturers, technology providers, systems integrators, startups, colleges and universities, DOE national laboratories and other industry partners.\nCyManII develops and deploys advanced cybersecurity technologies, workforce training and innovative solutions to protect U.S. manufacturing and critical infrastructure.\nThrough collaboration with industry, academia, national laboratories and government partners, the institute works to strengthen the cybersecurity and competitiveness of American manufacturing.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-18T08:00:13+00:00",
+    "slug": "cymanii-announces-35m-funding-opportunity-to-strengthen-manufacturing-cybersecurity-ut-san-antonio",
+    "extraction_method": "newspaper4k",
+    "source_name": "news.utsa.edu"
+  },
+  {
+    "id": 22575,
+    "title": "Bitcoin Developers Propose 'Waystone' to Counter Quantum Computers as Price Slips Below $45,000 Again",
+    "source_url": "https://finance.biggo.com/news/c0bc6732-9ee4-4c6f-8ac7-6838d71380d7",
+    "summary": "Developers have published a proposal to harden the Bitcoin network's security architecture against the threat of quantum computers.\nThe developers' preemptive security design comes as concerns about advances in quantum computing weigh on investor sentiment.\nCracking it with ordinary computers is effectively impossible, but critics warn that security could be rendered useless once sufficiently powerful quantum computers emerge.\nAt the heart of Waystone are two new signature technologies to replace existing signatures and an address type to carry them.\nThe idea was that if quantum computers came close to breaking P-521, a future soft-fork upgrade would freeze spending through that method, forcing users to migrate to SHRINCS.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-18T07:55:16+00:00",
+    "slug": "bitcoin-developers-propose-waystone-to-counter-quantum-computers-as-price-slips-below-45000-again",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.biggo.com"
+  },
+  {
+    "id": 22561,
+    "title": "Fresno City Council introduces rules for how police can use license plate reader cameras",
+    "source_url": "https://abc30.com/post/fresno-city-council-introduces-rules-how-police-can-use-license-plate-reader-cameras/20173774/",
+    "summary": "FRESNO, Calif. (KFSN) -- A policy introduced to the Fresno City Council on Thursday sets rules for how automated license plate readers can be used in the city of Fresno, clearing the way for police to turn on dozens of new cameras.\nEarlier this month, council members approved a contract with Axon that included funding for 88 new license plate reader cameras.\n\"We need to make sure that if we are moving forward with the tools, they are accompanied by the rules,\" former Fresno City Councilmember Annalisa Perea said.\nLicense plate data can only be used for authorized law enforcement purposes, not for personal or private reasons.\nBefore any new license plate reader program begins, the public must get a chance to comment at a regular city council meeting.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-18T07:36:16+00:00",
+    "slug": "fresno-city-council-introduces-rules-for-how-police-can-use-license-plate-reader-cameras-abc30",
+    "extraction_method": "newspaper4k",
+    "source_name": "abc30.com"
+  },
+  {
+    "id": 22580,
+    "title": "Da Nang bets on drones, AI and digital twins to become a global smart city",
+    "source_url": "https://vietnamnet.vn/en/da-nang-bets-on-drones-ai-and-digital-twins-to-become-a-global-smart-city-2586324.html",
+    "summary": "On December 17, the Da Nang Department of Science and Technology, in collaboration with the University of Da Nang and the Danang International Institute of Technology (DNIIT), held the 2026 International Symposium on Smart Cities: Creativity and Experience (ISSCEI 2026).\nFollowing administrative restructuring, Da Nang now covers nearly 11,860 square kilometres, with a population of more than 3.07 million and 94 commune-level administrative units.\nIn urban digital twin development, Da Nang aims to move beyond monitoring and displaying information towards predictive modelling and simulation before decisions are made.\nIn the data economy, Da Nang is seeking research into public data valuation methods, AI applications to improve data quality and measures to protect privacy.\nTo translate research into real-world applications, Da Nang has adopted a business-led model that strengthens collaboration between government agencies, researchers and enterprises.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-18T07:34:00+07:00",
+    "slug": "da-nang-bets-on-drones-ai-and-digital-twins-to-become-a-global-smart-city-báo-vietnamnet",
+    "extraction_method": "newspaper4k",
+    "source_name": "vietnamnet.vn"
+  },
+  {
+    "id": 22544,
+    "title": "Congress Approves Ban On Chinese Cars, Awaiting Trump's Final Approval",
+    "source_url": "https://www.motor1.com/news/819289/connected-vehicle-security-act-scope/",
+    "summary": "Congress just told Chinese automakers to stay out, and the bill goes much further than the cars themselves.\nThe headline number is a 15-year ban on importing, selling or manufacturing Chinese vehicles in the US.\nThat's a wider net than \"Chinese cars\" alone.\nAutomakers pushed for this fight themselves, a position documented when domestic manufacturers asked Congress to ban Chinese connected cars for good, and echoed when some automakers pushed for a permanent ban.\nChina's government summoned General Motors and other US automakers over the proposed ban shortly before Beijing confronted US automakers directly over the legislation.",
+    "category": "Connected Car",
+    "published_date": "2026-12-18T07:00:00+00:00",
+    "slug": "congress-approves-ban-on-chinese-cars-awaiting-trumps-final-approval-motor1com",
+    "extraction_method": "newspaper4k",
+    "source_name": "motor1.com"
+  },
+  {
+    "id": 22573,
+    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+    "source_url": "https://cryptonews.net/news/bitcoin/33918362/",
+    "summary": "Bitcoin developers introduced a new proposal Thursday to strengthen the network against future quantum computers.\nIt is called \"Waystone,\" which developer Pieter Wuille described as analogous to a stone by a road that marks the route and how far you have come.\nWuille’s Waystone proposal aims to aise security while keeping Bitcoin easy to use.\nThese signatures are generated via an algorithm called secp256k1, which ordinary computers cannot crack in as of today.\nIt already exists as a draft known as BIP-360 (Bitcoin Improvement Proposal 360), but it is not active on Bitcoin.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-18T06:08:05+00:00",
+    "slug": "bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers-cryptonewsnet",
+    "extraction_method": "newspaper4k",
+    "source_name": "cryptonews.net"
+  },
+  {
+    "id": 22555,
+    "title": "401(k) Outages Spotlight Growing Cybersecurity Insurance Needs",
+    "source_url": "https://www.thedailyupside.com/retirement/insurance-and-annuities/401k-outages-spotlight-growing-cybersecurity-insurance-needs/",
+    "summary": "Multiple major retirement plan recordkeepers have had client-facing platform outages this month as a result of AI-powered cyberattacks and security incidents.\n37% had a separate cybersecurity insurance policy.\n“Premiums may unfortunately go up as a result of all of this, but you still need the coverage,” Buckmann said.\nThe Department of Labor updated its cybersecurity guidance in 2024.\nThe guidance addresses considerations for selecting and monitoring service providers — including reviewing information security practices, audit results, insurance coverage and contractual protections.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-18T05:03:00+00:00",
+    "slug": "401k-outages-spotlight-growing-cybersecurity-insurance-needs-the-daily-upside",
+    "extraction_method": "newspaper4k",
+    "source_name": "thedailyupside.com"
+  },
+  {
+    "id": 22567,
+    "title": "Kookmin University researchers co-develop post-quantum digital signature technology",
+    "source_url": "https://www.koreatimes.co.kr/southkorea/education/20261218/kookmin-university-researchers-co-develop-post-quantum-digital-signature-technology",
+    "summary": "Titled “FX96: 96-bit Fixed-Point Arithmetic for Falcon Signing on Microcontrollers,” the paper presents a quantum-resistant digital signature technology designed to protect small devices, particularly those used in defense applications, from future quantum computing threats.\nSeo and Kim served as corresponding authors, while Kookmin University researcher Kim Young-beom was co-first author.\nThey are conducting joint research through Kookmin University’s Glocal Lab Institute for Defense Technology Protection, established in 2025 under the Education Ministry’s Glocal Lab Program.\nAmong post-quantum digital signature schemes, Falcon is known for its compact signature size, making it suitable for resource-constrained devices such as internet of things (IoT) sensors and defense equipment.\nThis enabled the first practical implementation of a side-channel-resistant Falcon signature scheme on a resource-constrained device.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-18T04:07:03+00:00",
+    "slug": "kookmin-university-researchers-co-develop-post-quantum-digital-signature-technology-the-korea-times",
+    "extraction_method": "newspaper4k",
+    "source_name": "koreatimes.co.kr"
+  },
+  {
+    "id": 22550,
+    "title": "Congress Passes the Connected Vehicle Security Act",
+    "source_url": "https://www.americanmanufacturing.org/blog/congress-passes-the-connected-vehicle-security-act/",
+    "summary": "With overwhelming bipartisan support, lawmakers have passed the Connected Vehicle Security Act, legislation that will effectively prohibit Chinese automobiles from entering the United States until at least 2042.\nSaid Alliance for American Manufacturing President Scott Paul: “Congress has delivered a major victory for American workers and national security.\nWe’ve seen what happens when unfair trade is allowed to devastate American manufacturing.\nNow, the United States can return its full attention to growing our domestic auto chain and investing in the American workers who define its strength.”\nWe should not, however, expose American manufacturing workers to another China Shock like this.",
+    "category": "Connected Car",
+    "published_date": "2026-12-18T03:35:41+00:00",
+    "slug": "congress-passes-the-connected-vehicle-security-act-alliance-for-american-manufacturing",
+    "extraction_method": "newspaper4k",
+    "source_name": "americanmanufacturing.org"
+  },
+  {
+    "id": 22540,
+    "title": "Temporal shifts in human perception of automated vehicles",
+    "source_url": "https://www.nature.com/articles/s41467-026-81148-6",
+    "summary": "We focused on two shared-control scenarios: one featured a human as the primary driver and machine as the secondary driver (‘Human–Machine’), another that reversed these roles, machine as primary and human as secondary drivers (‘Machine–Human’).\nPublic perception surveys (China, 2020–2023) We collected data in a 4-wave, yearly-spaced survey in China (2020–2023; N = 4898 participants).\nFor instance, the ‘control-centric’ pattern we observed is much clearer in the human–machine configuration (human taking the primary control) and weaker in the machine–human configuration (machine taking the primary control).\nWhile our study provides a thorough analysis of the systematic shift in public perception of AVs, we acknowledge several limitations.\nProcedure We adopted a randomised 2 × 2 between-subjects design with two factors: car type (Machine–Human [machine as the primary driver] vs. Human–Machine [human as the primary driver]) and industry representative (car vs. car manufacturer).",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-18T00:00:00",
+    "slug": "temporal-shifts-in-human-perception-of-automated-vehicles-nature",
+    "extraction_method": "newspaper4k",
+    "source_name": "nature.com"
+  },
+  {
+    "id": 22541,
+    "title": "Tesla Seeks California’s Blessing to Test Driverless Cars",
+    "source_url": "https://www.claimsjournal.com/news/national/2026/12/18/341903.htm",
+    "summary": "Tesla Inc. is seeking approval to begin testing driverless vehicles in California, a key step in the carmaker’s effort to become a dominant robotaxi provider nationwide.\nThe company last month applied with the state’s Department of Motor Vehicles for a driverless testing permit, which is currently under review, the agency told Bloomberg in a statement.\nTesla Chief Executive Officer Elon Musk is betting that autonomous driving, robotics and artificial intelligence will differentiate Tesla from the world’s leading automakers.\nThe carmaker currently has approval to test autonomous vehicles with a human safety driver in the state.\nOnly half a dozen companies currently have approval by the state’s DMV to test autonomous vehicles without a safety driver, including Nuro, Waymo and Zoox.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-18T00:00:00",
+    "slug": "tesla-seeks-californias-blessing-to-test-driverless-cars-claims-journal",
+    "extraction_method": "newspaper4k",
+    "source_name": "claimsjournal.com"
+  },
+  {
+    "id": 22569,
+    "title": "Hacking Penalties to Double to 20 Years in Korea Security Overhaul",
+    "source_url": "https://en.sedaily.com/business/2026/12/18/hacking-penalties-to-double-to-20-years-in-korea-security",
+    "summary": "Corporate responsibility for personal information protection will also grow.\nThe aim is to block products without proper information protection systems from entering the domestic market.\n\"There is currently no information protection certification for devices used in Korea,\" Choi said.\nSystems holding the personal information of more than 1 million people, such as the driver's license information system and the postal logistics system, will be designated and managed as intensively managed systems.\nThe Personal Information Protection Commission recommended that manufacturers install functions indicating recording that people nearby can recognize, and that they respond to attempts to cover or disable those indicators.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-18T00:00:00",
+    "slug": "hacking-penalties-to-double-to-20-years-in-korea-security-overhaul-seoul-economic-daily",
+    "extraction_method": "newspaper4k",
+    "source_name": "en.sedaily.com"
+  },
+  {
+    "id": 22571,
+    "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+    "source_url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+    "summary": "Insider Brief Quobly and STMicroelectronics presented a joint paper at IEDM 2026 detailing a platform that integrates silicon spin qubits and their control and readout electronics using a commercial semiconductor manufacturing process.\nThe paper builds on Quobly’s results and details the platform behind them: QSOI®, Quobly’s quantum technology developed with STMicroelectronics on ST’s commercial 28nm FD-SOI process: a full CMOS platform for quantum processor unit (QPU) design, manufactured on 300mm wafers.\nQSOI® adapts a commercial process to silicon qubits and their control electronics QSOI® builds on STMicroelectronics’ commercial 28nm FD-SOI manufacturing process.\n“Scaling silicon spin qubit processors means developing the qubits and the electronics around them as one architecture.\nLearn more: Quobly demonstrates key quantum operations on single industrial silicon chip, advancing toward large–scale quantum computing – September 16, 2026",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-18T00:00:00",
+    "slug": "quobly-details-a-full-cmos-platform-for-silicon-quantum-processors-the-quantum-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "thequantuminsider.com"
+  },
+  {
+    "id": 22535,
+    "title": "Vanguard Truck Centers Will Maintain and Launch Volvo’s Autonomous VNLs",
+    "source_url": "https://www.act-news.com/news/vanguard-truck-centers-will-maintain-and-launch-volvos-autonomous-vnls/",
+    "summary": "Volvo Autonomous Solutions will service its autonomous trucks through the Volvo dealer network, naming Vanguard Truck Centers as the dealer partner responsible for maintenance and uptime support on the Volvo VNL Autonomous.\nVanguard facilities will also serve as launch points for autonomous trucks.\n“Our dealer partners are essential to making autonomous transport a reality,” said Sam Freni, CEO of Volvo Autonomous Solutions US.\nTom Ewing, CEO of Vanguard Truck Centers, said his company is proud to partner with V.A.S.\nas autonomous freight moves from vision to reality, and that Vanguard will supply the facilities, technicians and service expertise the operation requires.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-17T21:35:51+00:00",
+    "slug": "vanguard-truck-centers-will-maintain-and-launch-volvos-autonomous-vnls-advanced-clean-tech-act-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "act-news.com"
+  },
+  {
+    "id": 22553,
+    "title": "Multiple systems offline at State Department amid cybersecurity concerns: Official - ABC News",
+    "source_url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
+    "summary": "The State Department has taken some of its systems offline following concerns about a potential data breach, according to an official familiar with the matter.\nThe official said the incident had not majorly disrupted the State Department’s functioning, and that it appears that no data was inappropriately accessed.\nEarlier this month, a vulnerability discovered within Microsoft's .NET software framework -- which is dubbed NemesIIS -- resulted in hackers targeting more than 80 federal, state, and local government agencies, according to a report by Infrawatch, a London-based cybersecurity company.\n\"As a result of the recent NemesIIS zero-day vulnerability disclosure, the Department of State was extremely aggressive in patching and implementing additional security measures which protected Department information,” a State Department spokesperson said in response to questions about a report from Reuters, which first reported that multiple systems had been taken offline.\nAt this point, it’s not clear which State Department systems have been impacted or when they’ll be fully restored.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-17T21:26:35+00:00",
+    "slug": "multiple-systems-offline-at-state-department-amid-cybersecurity-concerns-official-abc-news-breaking",
+    "extraction_method": "newspaper4k",
+    "source_name": "abcnews.com"
+  },
+  {
+    "id": 22572,
+    "title": "Physicists discover a new way to control nuclear spins in silicon",
+    "source_url": "https://www.rochester.edu/newscenter/qudits-nuclear-spin-control-silicon-quantum-computing-737712/",
+    "summary": "These tiny nuclear magnets can affect nearby electrons, which researchers use as qubits, or units of information in a quantum computer.\nWhen nuclear magnets in a material such as silicon point in different directions, they can interfere unpredictably with the electrons’ behavior.\nLetting electrons take the lead Researchers typically use external magnetic fields to control nuclear magnets, much like the magnetic fields used in magnetic resonance imaging (MRI) machines.\nNichol and his team, however, found a different approach: using moving electrons to control and align the nuclear magnets around them, causing them to spin together.\nInside a silicon semiconductor chip, the researchers carefully timed electrical pulses to move the electrons, harnessing this interaction to make the nuclear spins align and spin together.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-17T19:05:14+00:00",
+    "slug": "physicists-discover-a-new-way-to-control-nuclear-spins-in-silicon-university-of-rochester",
+    "extraction_method": "newspaper4k",
+    "source_name": "rochester.edu"
+  },
+  {
+    "id": 22539,
+    "title": "Truckers applaud Congress’ passage of foreign connected vehicle ban",
+    "source_url": "https://www.freightwaves.com/news/truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban",
+    "summary": "The Owner-Operator Independent Drivers Association (OOIDA), which represents nearly 150,000 small-business truckers, welcomed the legislation’s passage, citing concerns about technology used in driverless commercial vehicles.\n“OOIDA and the nearly 150,000 small-business truckers we represent applaud the House and Senate’s passage of the Connected Vehicle Security Act.\nThis legislation sets an important precedent by telling autonomous vehicle manufacturers to stop deploying vulnerable, unsafe technology on our nation’s roads.”\nOOIDA also sent a letter supporting the legislation to House and Senate leaders on Dec. 4.\nThe legislation would restrict the importation, manufacturing and sale of covered connected vehicles and related technologies tied to designated foreign entities of concern.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-17T18:26:54+00:00",
+    "slug": "truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban-freightwaves",
+    "extraction_method": "newspaper4k",
+    "source_name": "freightwaves.com"
+  },
+  {
+    "id": 22547,
+    "title": "Cybercab Autonomous Service Ended Near Austin TX After 2 Weeks in Service",
+    "source_url": "https://www.autoconnectedcar.com/2026/12/cybercab-autonomous-service-ended-near-austin-tx-after-2-weeks-in-service/",
+    "summary": "Two weeks after Tesla extended its robotaxi service north of Austin, a driverless Cybercab struck a guardrail end cap on a Round Rock roadway, and the company pulled the service from the area.\nThe episode has nonetheless drawn the attention of federal safety regulators and revived comparisons to a fatal Tesla crash from 2018.\nTesla Cybercab Hits a Barrier on RM 620 The crash occurred on Tuesday, Dec. 15, 2026.\nAccording to the Round Rock Police Department, the Cybercab was traveling westbound on RM 620 when it struck the barrier.\nTesla Robotaxi App Marks Round Rock as Service Blocked Within a day of the crash, Tesla’s Robotaxi app began listing destinations in the new northern service area as “service blocked.”",
+    "category": "Connected Car",
+    "published_date": "2026-12-17T17:58:25-08:00",
+    "slug": "cybercab-autonomous-service-ended-near-austin-tx-after-2-weeks-in-service-auto-connected-car-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "autoconnectedcar.com"
+  },
+  {
+    "id": 22537,
+    "title": "Autonomous Vehicles Need More Than Sensors: They Need a Living Understanding of the Road",
+    "source_url": "https://inrix.com/blog/autonomous-vehicles-need-more-than-sensors-they-need-a-living-understanding-of-the-road/",
+    "summary": "The autonomous vehicle industry just got a hard lesson in what sensors can and cannot do.\nWe combine real-time and historical insights on traffic, incidents, road conditions, curb activity, safety patterns and roadway operations to provide the context that sensors alone cannot deliver.\nIt means understanding which corridors carry higher crash risk, and when.\nThink of it as another critical layer in the autonomous driving ecosystem.\nBecause the future of autonomous driving isn’t just about seeing the road.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-17T17:30:19+00:00",
+    "slug": "autonomous-vehicles-need-more-than-sensors-they-need-a-living-understanding-of-the-road-inrix",
+    "extraction_method": "newspaper4k",
+    "source_name": "inrix.com"
+  },
+  {
+    "id": 22549,
+    "title": "MichAuto Applauds Connected Vehicle Security Act Passing US Congress",
+    "source_url": "https://www.detroitchamber.com/michauto-applauds-connected-vehicle-security-act-passing-us-congress/",
+    "summary": "“The impact of the future of connected vehicles was identified by the Chamber and MichAuto early on as a major issue.\nWe proudly worked with Sen. Slotkin, Rep. Dingell, and Rep. Moolenaar before introduction to help get the fix right.\nWe are excited that today our hard work, dedication, and continued advocacy resulted in the passage of the Connected Vehicle Security Act.\nIt is a critical step in protecting our national security, economic security, and the future of the American automotive industry.”\nSandy K. Baruah, President and Chief Executive Officer, Detroit Regional Chamber; Glenn Stevens Jr., Executive Director of MichAuto at the Detroit Regional Chamber",
+    "category": "Connected Car",
+    "published_date": "2026-12-17T16:46:49+00:00",
+    "slug": "michauto-applauds-connected-vehicle-security-act-passing-us-congress-detroit-regional-chamber",
+    "extraction_method": "newspaper4k",
+    "source_name": "detroitchamber.com"
+  },
+  {
+    "id": 22559,
+    "title": "Met facial recognition tech scans 5.4m faces in 2026",
+    "source_url": "https://www.bbc.com/news/articles/cj3vgqg04nd5o",
+    "summary": "The Metropolitan Police's facial recognition cameras scanned about 5.4 million faces across London this year, leading to 1,781 arrests from 362 deployments, BBC analysis of the force's records has found.\nThat is 65% more deployments, 66% more arrests and 37% more faces scanned than in the same period last year.\nThe cameras check faces against a watchlist of people wanted by the courts or the police, and others such as registered sex offenders subject to conditions.\nIn the same period last year, 3.9 million faces were scanned across 219 deployments, leading to 1,071 arrests.\nListen to the best of BBC Radio London on Sounds and follow BBC London on Facebook, X and Instagram.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-17T16:08:22.464000+00:00",
+    "slug": "met-facial-recognition-tech-scans-54m-faces-in-2026-bbc",
+    "extraction_method": "newspaper4k",
+    "source_name": "bbc.com"
+  },
+  {
+    "id": 22563,
+    "title": "What CEOs talked about in Q4 2026: Interest rates, cybersecurity, and superintelligence",
+    "source_url": "https://iot-analytics.com/what-ceos-talked-about-in-q4-2026-interest-rates-cybersecurity-and-superintelligence/",
+    "summary": "AI agents and physical AI gained attention, while ‘superintelligence’ remained rare, though it grew from a small base.\nAfter 3 quarters in which wars, oil, and tariffs were forefront in the minds of CEOs, Q4 2026 was geared toward interest rates and inflation, according to IoT Analytics’ 100-page What CEOs Talked About Q4 2026 report (published December 2026).\nAI agents and physical AI AI agent mentions rose by almost a third.\n1.3% of companies mentioned open source in Q4 2026 (-46% QoQ), down from a record 2.4% in Q3 2026.\nFurther analysis Below in our Insights+ section, we share more analysis from the What CEOs Talked About Q4 2026 report, including:",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-17T16:04:41+00:00",
+    "slug": "what-ceos-talked-about-in-q4-2026-interest-rates-cybersecurity-and-superintelligence-iot-analytics",
+    "extraction_method": "newspaper4k",
+    "source_name": "iot-analytics.com"
+  },
+  {
+    "id": 22564,
+    "title": "Self-learning AI worms could pose a new threat to existing cyber defenses",
+    "source_url": "https://www.thebrighterside.news/post/self-learning-ai-worms-could-pose-a-new-threat-to-existing-cyber-defenses/",
+    "summary": "Researchers built Akvan, a decentralized AI-powered worm that can adapt its attacks and spread across vulnerable IoT devices without a central server or reliable kill switch.\nWriter: Shy Cohen/ Editor: Joseph Shavit Published Dec 17, 2026 3:07 PM PST",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-17T15:07:00-08:00",
+    "slug": "self-learning-ai-worms-could-pose-a-new-threat-to-existing-cyber-defenses-the-brighter-side-of-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "thebrighterside.news"
+  },
+  {
+    "id": 22560,
+    "title": "Police Are Still Wrongfully Arresting People Due to Faulty AI Facial Recognition",
+    "source_url": "https://www.gadgetreview.com/police-are-still-wrongfully-arresting-people-due-to-faulty-ai-facial-recognition",
+    "summary": "In too many documented cases, investigators have treated those suggestions as conclusions , a pattern that echoes broader concerns about the use of surveillance app technology against individuals without adequate oversight.\n“Without any independent investigation corroborating that erroneous match, Montgomery County police obtained a warrant for Ms. Williams’ arrest.”\nThe ACLU described her as the fourteenth publicly known person in the United States wrongfully arrested due to an erroneous facial-recognition result.\nA facial-recognition result is a starting point for an investigation, not a substitute for one.\nInvestigators should be required to independently verify location, timing, and alibi before seeking an arrest warrant based on a facial-recognition result.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-17T14:22:45-05:00",
+    "slug": "police-are-still-wrongfully-arresting-people-due-to-faulty-ai-facial-recognition-gadget-review",
+    "extraction_method": "newspaper4k",
+    "source_name": "gadgetreview.com"
+  },
+  {
+    "id": 22568,
+    "title": "SuperCom Wins 5th Electronic Monitoring Contract in Alabama to Support New County Program",
+    "source_url": "https://ca.finance.yahoo.com/news/supercom-wins-5th-electronic-monitoring-140000717.html",
+    "summary": "The contract is the Company's 5th in the state since mid-2024 and establishes a new program for the county.\nThe sheriff's office selected SuperCom following live trials of the Company's technology and customer support.\nThe program will run on SuperCom's PureOne all-in-one GPS monitoring solution, with initial deployment expected to begin in January 2027.\nSuperCom's IoT solutions combine proprietary wearable devices, communications technology, and monitoring software to deliver real-time electronic monitoring for public safety.\nIts PureSecurity Suite, including the PureOne GPS monitoring solution and the PureProtect domestic violence monitoring solution, is deployed in government programs across Europe and North America.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-17T14:00:00+00:00",
+    "slug": "supercom-wins-5th-electronic-monitoring-contract-in-alabama-to-support-new-county-program-yahoo",
+    "extraction_method": "newspaper4k",
+    "source_name": "ca.finance.yahoo.com"
+  },
+  {
     "id": 22510,
     "title": "Coming soon: UK police bring facial recognition to London’s West End",
     "source_url": "https://www.scmp.com/news/world/europe/article/3378400/uk-police-bring-facial-recognition-londons-west-end-curb-street-crime?module=top_story&pgtype=section",
@@ -66,6 +473,17 @@
     "source_name": "kaspersky.com"
   },
   {
+    "id": 22543,
+    "title": "Tesla Seeks California Permit to Test Driverless Cars on Public Roads",
+    "source_url": "https://www.lawcommentary.com/articles/tesla-california-driverless-car-testing-permit",
+    "summary": "The California Department of Motor Vehicles (DMV) confirmed on December 16, 2026, that Tesla submitted its application for a driverless testing permit in November.\nTesla currently holds a California permit to test autonomous vehicle technology with a human safety driver present.\nCompanies must respond to emergency personnel within 30 seconds, while local emergency officials can direct autonomous vehicles to stay out of active emergency zones.\nCalifornia's regulatory distinction between autonomous vehicles and driver assistance systems has previously put Tesla at odds with state authorities.\nApproval of Tesla's pending California application would allow the company to begin driverless testing under conditions established by the DMV.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-17T09:20:00-08:00",
+    "slug": "tesla-seeks-california-permit-to-test-driverless-cars-on-public-roads-law-commentary",
+    "extraction_method": "newspaper4k",
+    "source_name": "lawcommentary.com"
+  },
+  {
     "id": 22501,
     "title": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing",
     "source_url": "https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing/",
@@ -75,6 +493,17 @@
     "slug": "dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required",
     "extraction_method": "newspaper4k",
     "source_name": "industrialcyber.co"
+  },
+  {
+    "id": 22578,
+    "title": "Could Climate-Smart Roofs Help Tropical Cities Beat the Heat?",
+    "source_url": "https://www.azocleantech.com/news.aspx?newsID=36958",
+    "summary": "New research suggests that rethinking these exposed spaces could cool tropical cities while easing the strain on building energy systems.\nStudy: Climatic roofs for scalable urban cooling and energy resilience in tropical cities.\nClick here to download a free PDF copy of this page Climatic Roofs Climatic roofs regulate the balance of surface energy by coordinating convective, radiative, and latent heat fluxes to maintain thermodynamic equilibrium with the atmospheric boundary layer.\nFindings Overall, multi-city evidence showed that in tropical environments, climatic roofs must be the key framework for heat-mitigation planning.\nClimatic roofs for scalable urban cooling and energy resilience in tropical cities.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-17T09:07:00-05:00",
+    "slug": "could-climate-smart-roofs-help-tropical-cities-beat-the-heat-azocleantech",
+    "extraction_method": "newspaper4k",
+    "source_name": "azocleantech.com"
   },
   {
     "id": 22504,
@@ -165,6 +594,17 @@
     "source_name": "vietnam.vn"
   },
   {
+    "id": 22557,
+    "title": "Metropolitan Police Install Fixed Facial Recognition Cameras in London’s West End: 13 outlets compared",
+    "source_url": "https://newscord.org/article/metropolitan-police-install-static-live-facial-recognition-cameras-in-londons-we--Story_20261217_UKpolicebringfacialrd891318e",
+    "summary": "Cameras Installed The Metropolitan Police has installed fixed live facial recognition cameras on lampposts in Leicester Square and Villiers Street, bringing the technology to permanent sites in London’s West End for the first time, although officers are expected to begin using them in the new year rather than continuously.\nThe cameras will scan people passing through their field of view and compare their faces with images on a police watchlist; Leicester Square draws tourists and film premieres, while Villiers Street connects Charing Cross and Embankment stations.\nMet Commissioner Sir Mark Rowley said, “London is becoming a harder place for criminals to hide,” as the force said the sites were selected using local crime figures and the fixed equipment would let officers operate without specialist camera vans.\nNew West End Company chief executive Dee Corsi said, “We as a business community are really excited to see the static cameras being trialled now in the West End,” while Rowley said officers would keep using technology to find wanted offenders; ianVisits reported that the Met would review both sites and the cameras’ results.\nReporting for this sectionReutersianVisits",
+    "category": "Image Recognition",
+    "published_date": "2026-12-17T04:27:18.073000+00:00",
+    "slug": "metropolitan-police-install-fixed-facial-recognition-cameras-in-londons-west-end-13-outlets",
+    "extraction_method": "newspaper4k",
+    "source_name": "newscord.org"
+  },
+  {
     "id": 22500,
     "title": "US Senate Approves Ban On Cars Made By Chinese Automakers",
     "source_url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
@@ -251,6 +691,72 @@
     "slug": "quantum-logic-raises-11-million-to-develop-cryogenic-quantum-electronics-the-quantum-insider",
     "extraction_method": "newspaper4k",
     "source_name": "thequantuminsider.com"
+  },
+  {
+    "id": 22538,
+    "title": "Ikea begins daily driverless trucking service with Kodiak AI in Texas",
+    "source_url": "https://www.digitalcommerce360.com/2026/12/17/ikea-driverless-trucks-from-kodiak/",
+    "summary": "Ikea and Kodiak AI followed through with previously announced plans to begin using the technology provider’s driverless truck service for a daily route between Houston and Dallas.\n6 in the Europe Database, Digital Commerce 360’s ranking of the largest online retailers in the region by their annual ecommerce sales.\nHow Ikea is using Kodiak AI’s driverless trucks “This is a defining breakthrough for Physical AI and a clear demonstration that driverless long-haul freight has moved from promise to reality,” said Don Burnette, founder and CEO at Kodiak AI.\nKodiak owns the trucks that it uses for the Ikea service.\nIts systems have been used in 37 trucks separate from the Ikea service.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-17T00:00:00",
+    "slug": "ikea-begins-daily-driverless-trucking-service-with-kodiak-ai-in-texas-digital-commerce-360",
+    "extraction_method": "newspaper4k",
+    "source_name": "digitalcommerce360.com"
+  },
+  {
+    "id": 22545,
+    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "source_url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+    "summary": "Congress passed a bill Thursday banning Chinese vehicles from the United States for at least the next 15 years, sending the legislation to President Donald Trump to be signed into law.\nLegislators and companies have argued the restrictions are necessary because of security concerns about connected vehicles and what they describe as unfair business practices by Chinese automakers.\nOpponents of the bill have contended it runs counter to free market principles and will limit U.S. innovation and competitiveness.\nThat's despite Trump earlier this year expressing an openness to allowing Chinese automakers into the U.S. as a way to boost manufacturing and jobs.\nGlobal market share for Chinese brands jumped nearly 70% from 2020 to 2025, according to market research and consulting firm GlobalData.",
+    "category": "Connected Car",
+    "published_date": "2026-12-17T00:00:00",
+    "slug": "congress-passes-bill-banning-chinese-vehicles-in-us-sends-to-trump-cnbc",
+    "extraction_method": "newspaper4k",
+    "source_name": "cnbc.com"
+  },
+  {
+    "id": 22548,
+    "title": "Congress passes Moreno's ban on Chinese cars, sending bill to Trump",
+    "source_url": "https://spectrumnews1.com/oh/columbus/news/2026/12/17/moreno-chinese-car-ban-passes",
+    "summary": "WASHINGTON, D.C. — Congress has approved legislation that would in effect ban the sale of Chinese-made cars in the U.S., sending the measure to President Donald Trump, who is expected to sign it.\nThe bill would ban American sales of vehicles or vehicle connectivity and automated-driving software manufactured by a Chinese, Russian, North Korean or Iranian company.\nTo address Paul’s concerns, the Senate unanimously approved the bill with an amendment that would exempt cars made by Mercedes-Benz, which is nearly 20% owned by Chinese interests.\n“President Trump has done more for the U.S. auto industry than any president.”\nThe new law adds tension to the U.S.-China relationship, just days after Trump met with Chinese President Xi Jinping at the G20 summit in Florida.",
+    "category": "Connected Car",
+    "published_date": "2026-12-17T00:00:00",
+    "slug": "congress-passes-morenos-ban-on-chinese-cars-sending-bill-to-trump-spectrum-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "spectrumnews1.com"
+  },
+  {
+    "id": 22556,
+    "title": "Police Are Wrongfully Arresting People Due to Flawed AI Facial Recognition",
+    "source_url": "https://petapixel.com/2026/12/17/police-are-wrongfully-arresting-people-due-to-flawed-ai-facial-recognition/",
+    "summary": "Law enforcement agencies are increasingly relying on AI-powered facial recognition technology and making severe mistakes because of it.\nWhen the American Civil Liberties Union (ACLU) wrote about expanding police reliance on facial recognition technology in April, it reported that more than a dozen Americans had been falsely arrested after police misidentified suspects using faulty facial recognition software.\n“What happened to Ms. Williams is outrageous and is unfortunately a predictable consequence of police using facial recognition technology,” the ACLU wrote.\nThe ACLU also listed Florida resident Robert Dillon among those wrongfully arrested due to faulty facial recognition technology.\nToday, the Wall Street Journal published a feature about Dillon and others arrested because of flaws in AI facial recognition.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-17T00:00:00",
+    "slug": "police-are-wrongfully-arresting-people-due-to-flawed-ai-facial-recognition-petapixel",
+    "extraction_method": "newspaper4k",
+    "source_name": "petapixel.com"
+  },
+  {
+    "id": 22566,
+    "title": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production",
+    "source_url": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/",
+    "summary": "Both the nRF93M1-LABA and the nRF91M1 modules are now in volume production.\n“Adding standardised cellular connectivity to any new or existing design has never been easier,” says Martin Lesund, the technical product manager at Nordic Semiconductor.\n“The nRF93M1 and nRF91M1 combine pre-certified modules, Nordic’s AI-accelerated developer experience, and nRF Cloud in one.\nDevelopers can evaluate the nRF91M1 on the nRF9151 SMA DK by running the Serial Modem application.\nDevelopers can pair the nRF91M1 smart modem module with an external host MCU of their choice.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-17T00:00:00",
+    "slug": "nordic-nrf93m1-and-nrf91m1-smart-modem-modules-now-in-mass-production-iot-now",
+    "extraction_method": "newspaper4k",
+    "source_name": "iot-now.com"
+  },
+  {
+    "id": 22570,
+    "title": "Preparing for a Quantum Leap in Scientific Quantum Computing",
+    "source_url": "https://www.newswise.com/doescience/preparing-for-a-quantum-leap-in-scientific-quantum-computing",
+    "summary": "These capabilities have recently been put to the test inside the TRC’s Quantum Computer Deployment Lab, which is now home to a 20-qubit IQM Radiance quantum computer.\nDubbed Pathfinder, it is the first commercial quantum computer installed in the United States by Finland-based IQM Quantum Computers.\nAll the publicly available quantum computers in the world today are considered part of the noisy intermediate-scale quantum (NISQ) era of quantum computing.\nIn the meantime, Pathfinder will serve as an important vehicle to bring that anticipated quantum computing power to scientists.\nHow quantum computing is different Quantum computers are at a critical juncture in their short history.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-17T00:00:00",
+    "slug": "preparing-for-a-quantum-leap-in-scientific-quantum-computing-newswise",
+    "extraction_method": "newspaper4k",
+    "source_name": "newswise.com"
   },
   {
     "id": 22515,
@@ -180719,6 +181225,17 @@
     "source_name": "formula1.com"
   },
   {
+    "id": 22581,
+    "title": "How Round 10 of the Sim Racing World Championship panned out",
+    "source_url": "https://www.formula1.com/fr-FR/latest/article/ferraris-fahssi-seals-dramatic-last-lap-victory-in-round-10-of-the-2026-f1-sim-racing-world-championship.6wyTly1Xyb7xQzQengCtCG.6wyTly1Xyb7xQzQengCtCG.6wyTly1Xyb7xQzQengCtCG.6wyTly1Xyb7xQzQengCtCG",
+    "summary": "Here is a recap of Wednesday’s action... Mexico – Qualifying It was another tight Qualifying session around the Autodromo Hermanos Rodriguez, with McLaren's Jake Benham suffering an early Q1 exit by just one thousandth of a second.\nUlas Ozyildirim, polesitter from Round 7 in Belgium, had a scare late in the first session, clipping the kerbs hard through the esses and scraping through in P15 – a nervy start to the session.\nBirthday boy Fahssi set an early benchmark with his banker lap, closely followed by Bari Broumand as it looked like we were set for a Ferrari one-two.\nThe top five were covered by just a tenth, with Broumand, Fahssi, Istvan Puki and Alfie Butcher just behind Ozyildirim after a breathless Qualifying session.\nLawrence struggled on his mediums, dropping back in the latter stages, but P9 was a good effort after his difficult Qualifying session.",
+    "category": "Sim Racing",
+    "published_date": "2026-05-28T09:40:40.073000+00:00",
+    "slug": "how-round-10-of-the-sim-racing-world-championship-panned-out-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 6099,
     "title": "<b>IoT</b> Power Requirements – 2026",
     "source_url": "https://omdia.tech.informa.com/om144718/iot-power-requirements--2026",
@@ -241945,6 +242462,17 @@
     "source_name": "nature.com"
   },
   {
+    "id": 22586,
+    "title": "Formula 1 things to do: 11 ways for fans to get their F1 fix during April",
+    "source_url": "https://www.formula1.com/fr-FR/latest/article/11-ways-for-fans-to-get-their-f1-fix-during-april.6OAe1H1EWJpL8hvPLuJ1Cs",
+    "summary": "After an action-packed start to the 2026 Formula 1 season, racing will take a break in April until the Miami Grand Prix weekend arrives on May 1-3.\nWhile the on-track action pauses for now, here are 11 ways to still get your F1 fix all April long... For the homebody If you'd rather enjoy the April downtime from the comfort of your sofa, we've got you covered.\nEnjoy the thrill of F1 Sim Racing April is also the perfect time to discover – or dive deeper into – the F1 Sim Racing World Championship.\nThe 2026 season features 12 rounds across four events, combining the energy of a live esports festival with the intensity of studio-based competition.\nBundle up, stick your headphones on, and continue to get your F1 fix in April.",
+    "category": "Sim Racing",
+    "published_date": "2026-04-04T07:38:39.511000+00:00",
+    "slug": "formula-1-things-to-do-11-ways-for-fans-to-get-their-f1-fix-during-april-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 532,
     "title": "Aiarty Background Remover and Video Enhancer Upgraded with Enhanced RAW ...",
     "source_url": "https://www.blufftontoday.com/press-release/story/66184/aiarty-background-remover-and-video-enhancer-upgraded-with-enhanced-raw-support-and-stable-video-rendering/",
@@ -244066,6 +244594,17 @@
     "slug": "gmr-001-hypercar-launches-in-le-mans-ultimate-with-online-competition",
     "extraction_method": "trafilatura",
     "source_name": "newsroom.genesis.com"
+  },
+  {
+    "id": 22582,
+    "title": "How Event 1 of the Sim Racing World Championship panned out",
+    "source_url": "https://www.formula1.com/nl-NL/latest/article/2026-f1-sim-racing-world-championship-all-the-key-moments-from-event-1-at.pK8VLsouby28rvWMjrgQR.pK8VLsouby28rvWMjrgQR",
+    "summary": "Round 1: China The season kicked off at the Shanghai International Circuit in China, with plenty watching the drivers on stage in Birmingham for the first Qualifying session of the year.\nIn standard Sim Racing fashion, the margins were razor thin, with the top nine separated by just over two tenths of a second.\nRasmussen was in no mood to repeat last year’s poor championship start, holding off Ozyildirim on the final few laps to convert pole into an opening race victory.\nThe Dane looked comfortable throughout as he carved through the field on his medium-to-hard strategy – with Ozyildirim and Alfie Butcher making up the rest of the podium.\nAlpine’s Lawrence looked in good shape on the alternative strategy, but he failed to get past the Dutchman before going wide in Turn 14, dropping him back to P7.",
+    "category": "Sim Racing",
+    "published_date": "2026-04-02T08:40:08.818000+00:00",
+    "slug": "how-event-1-of-the-sim-racing-world-championship-panned-out-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
   },
   {
     "id": 303,
@@ -247346,6 +247885,17 @@
     "source_name": "deloitte.com"
   },
   {
+    "id": 22583,
+    "title": "Who are the 2026 F1 Sim Racing World Championship drivers? Full driver and team guide",
+    "source_url": "https://www.formula1.com/pt-BR/latest/article/who-are-the-2026-f1-sim-racing-world-championship-drivers.7rg5EQkhSOhTZM5uHypsLu.7rg5EQkhSOhTZM5uHypsLu",
+    "summary": "Racing Bulls Tom Manley | #2 | Great Britain With a podium already on the board, it only seems a matter of time before Manley achieves his first race win.\nCould he make it happen in 2026 with Racing Bulls?\nJoni Tormala | #51 | Finland At 70 race starts, Tormala is undoubtedly a championship veteran who knows sim racing and the circuits as well as anyone.\nHe returns to Racing Bulls this season, a team he raced for previously under the AlphaTauri banner between 2020–2024.\nFew drivers bring more experience to the grid, and we can’t wait to see what he does with it... Ulas Ozyildirim | #95 | Turkey Ozyildirim lines up for Racing Bulls again this year, ready to make his presence felt after achieving a brilliant pole in China last season – will he be able to convert it to a long-awaited podium in 2026?",
+    "category": "Sim Racing",
+    "published_date": "2026-03-25T12:09:31.182000+00:00",
+    "slug": "who-are-the-2026-f1-sim-racing-world-championship-drivers-full-driver-and-team-guide-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 22471,
     "title": "How the 2026 F1 Sim Racing Championship works",
     "source_url": "https://www.formula1.com/nl-NL/latest/article/2026-f1-sim-racing-world-championship-what-it-is-how-it-works-and-why-you.10PQVfjB1HUaltYRFKRWDf.10PQVfjB1HUaltYRFKRWDf.10PQVfjB1HUaltYRFKRWDf.10PQVfjB1HUaltYRFKRWDf.10PQVfjB1HUaltYRFKRWDf.10PQVfjB1HUaltYRFKRWDf",
@@ -247643,6 +248193,17 @@
     "source_name": "foxnews.com"
   },
   {
+    "id": 22584,
+    "title": "WATCH: First look at the new Las Vegas Strip Circuit gameplay on F1 23",
+    "source_url": "http://www.formula1.com/it-IT/latest/article/watch-first-look-at-the-new-las-vegas-street-circuit-gameplay-on-f1-23.56FKdhDnPv35a3R6udt2q4",
+    "summary": "Formula 1 will be racing in Las Vegas for the first time this year and you can get a first glimpse of the track where all the action will be taking place by riding onboard for a simulation of the first three laps on the soon to be released F1 23 game.\nThe official game is set to be released on June 16 and you can get a first glimpse of what the circuit and the start of the race look like in F1 23 – but also what it looks like when the drivers go toe to toe in the real race weekend in the penultimate Grand Prix of the year in November.\nWATCH: Launch date and new features confirmed for F1 23 game – plus watch the official trailer here The Grand Prix, which is set to be 50 laps over a 306km race distance, will be at a circuit that is 6.12km long.\nThat makes it the third-longest track on the calendar, after Spa and Jeddah, and it has two DRS zones, and 17 corners.\nClick on the video player above to ride onboard with 'PJ Tierney' for a virtual three-lap race, as he looks to make his way through the field at the new Las Vegas street circuit.",
+    "category": "Sim Racing",
+    "published_date": "2023-05-24T15:07:28.323000+00:00",
+    "slug": "watch-first-look-at-the-new-las-vegas-strip-circuit-gameplay-on-f1-23-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 19225,
     "title": "Sweden sweeps the winning title of the European Cybersecurity Challenge",
     "source_url": "https://www.enisa.europa.eu/news/sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge",
@@ -247652,6 +248213,17 @@
     "slug": "sweden-sweeps-the-winning-title-of-the-european-cybersecurity-challenge-enisa",
     "extraction_method": "newspaper4k",
     "source_name": "enisa.europa.eu"
+  },
+  {
+    "id": 22587,
+    "title": "EA and Codemasters announce F1 22 release date and brand-new game additions – including F1 Life",
+    "source_url": "https://www.formula1.com/fr-FR/latest/article/ea-and-codemasters-announce-f1-22-release-date-and-brand-new-game-additions.2RmYSL1qgVVcNBWHOQrvU5",
+    "summary": "Codemasters and Electronic Arts have announced the release date for the brand-new official Formula 1 game – F1 22 – which is also available to pre-order now.\n\"We look forward to welcoming our players to the new era of Formula 1,\" said Lee Mather, F1 Senior Creative Director at Codemasters.\nWith new and updated circuits, adaptive AI, 'F1 Life', and expanded gameplay options, there has never been a better time for players to take their seats and live the life of an F1 driver.\"\nImmersive mode allows players to take on risk-reward challenges while broadcast mode includes \"controlled and authentic cinematics\" to enhance the action.\nThe 10-year career mode also returns, as does the two-player career option, and the epic online multiplayer mode.",
+    "category": "Sim Racing",
+    "published_date": "2022-04-21T15:02:18.091000+00:00",
+    "slug": "ea-and-codemasters-announce-f1-22-release-date-and-brand-new-game-additions-including-f1-life",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
   },
   {
     "id": 22339,
@@ -247687,6 +248259,17 @@
     "source_name": "infrastructureinvestor.com"
   },
   {
+    "id": 22585,
+    "title": "Verstappen reveals he did 24hr sim race to make sure 'bruised' body is ready for Hungary",
+    "source_url": "https://www.formula1.com/pt-BR/latest/article/verstappen-reveals-he-did-24hr-sim-race-to-make-sure-bruised-body-is-ready.5zgs9bxbNHvFSuE7N2Exbx.5zgs9bxbNHvFSuE7N2Exbx.5zgs9bxbNHvFSuE7N2Exbx.5zgs9bxbNHvFSuE7N2Exbx.5zgs9bxbNHvFSuE7N2Exbx",
+    "summary": "Ahead of the Hungarian GP, he took part in Sunday's iRacing Spa 24 Hours event, finishing fifth overall with his squad.\nHe said: “I don’t have much to say on all the media hype and to be honest I am not interested in getting involved in any of that.\nI enjoy Hungary as a track and let’s hope there is a little less action on the way to the grid as the mechanics worked some sort of miracle to get my car out for the race last year!”\nhe concluded, referencing his crash at the Hungaroring last season, when his mechanics managed to fix his RB16 with just seconds to spare before the race start.\nVerstappen sits eight points ahead of Hamilton and is eyeing up a first Hungarian Grand Prix victory, having finished second on his last two visits to the track.",
+    "category": "Sim Racing",
+    "published_date": "2021-07-27T16:35:04.100000+00:00",
+    "slug": "verstappen-reveals-he-did-24hr-sim-race-to-make-sure-bruised-body-is-ready-for-hungary-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 22433,
     "title": "Ferrari unveil state-of-the art simulator at Fiorano to help develop all-new 2022 F1 car | Formula 1®",
     "source_url": "https://www.formula1.com/it-IT/latest/article/ferrari-unveil-cutting-edge-simulator-at-fiorano-to-help-develop-all-new.zYL1LUv9GnlSZozHgMuyT",
@@ -247720,6 +248303,17 @@
     "source_name": "techtarget.com"
   },
   {
+    "id": 22589,
+    "title": "WATCH: Highlights and best bits as George Russell makes it 3 wins in a row in the Virtual Azerbaijan GP | Formula 1®",
+    "source_url": "https://www.formula1.com/it-IT/latest/article/watch-highlights-and-best-bits-as-russell-makes-it-3-wins-in-a-row-in-the.BHQX0Blm4YP96KLCZ5mQm",
+    "summary": "Russell's hat-trick He finished third on his Virtual GP debut in April on the Melbourne Australian Grand Prix track, fourth in the Chinese Virtual GP and then second in the race around Brazil's Interlagos circuit, but since then George Russell has topped the podium at all three Virtual races in Spain, Monaco and now Azerbaijan.\nREAD MORE: Russell makes it two wins in a row with dominant victory in the Virtual Monaco Grand Prix After his last win Russell said he was determined to improve after a difficult first race in the series.\nAnd coming into this event the Ferrari driver was leading Russell 99 points to 96 in the unofficial Virtual GP 'championship' standings.\nIt means that heading into the final Virtual Grand Prix at Canada next week, Russell is out in front.\nBut he could still be caught should he fail to score and if Leclerc rediscovers his form to win.",
+    "category": "Sim Racing",
+    "published_date": "2020-06-08T08:13:15.235000+00:00",
+    "slug": "watch-highlights-and-best-bits-as-george-russell-makes-it-3-wins-in-a-row-in-the-virtual-azerbaijan",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 22531,
     "title": "Leclerc, Albon and Russell join the grid for this weekend’s F1 Esports Virtual Grand Prix",
     "source_url": "https://www.formula1.com/pt-BR/latest/article/leclerc-albon-and-russell-join-the-grid-for-this-weekends-f1-esports-virtual.6kI9lrstvszWDhPOeEqSsc.6kI9lrstvszWDhPOeEqSsc.6kI9lrstvszWDhPOeEqSsc.6kI9lrstvszWDhPOeEqSsc.6kI9lrstvszWDhPOeEqSsc.6kI9lrstvszWDhPOeEqSsc",
@@ -247751,6 +248345,17 @@
     "slug": "this-maglev-heart-could-keep-cardiac-patients-alive-ieee-spectrum",
     "extraction_method": "newspaper4k",
     "source_name": "spectrum.ieee.org"
+  },
+  {
+    "id": 22588,
+    "title": "Formula 1 launches Esports Series in China in search of first Chinese F1 Esports stars",
+    "source_url": "https://www.formula1.com/fr-FR/latest/article/formula-1-launches-esports-series-in-china-in-search-of-first-chinese-f1.b0CjBSXWEBAdC1oNndt3u.b0CjBSXWEBAdC1oNndt3u",
+    "summary": "Formula 1, the pinnacle of motorsport, is taking the F1 New Balance Esports Series to China for the first time.\nThe F1 New Balance Esports Series China Championship is the first regional competition of the series and will last from August to end of the year.\nThe China Championship will open with qualifications across the Eastern, Northern, Southern and Midwestern regions of China in search of the country’s top sim racing talents.\nThe champion and runner-up of the China Championship will join other talents in the 2020 F1 Esports Pro Draft for the chance to compete for a seat with an official F1 Esports Team.\nWe cannot wait to meet our first ever Chinese F1 Esports qualifiers and welcome them to our 2020 Pro Draft.”",
+    "category": "Sim Racing",
+    "published_date": "2019-07-25T08:13:33.765000+00:00",
+    "slug": "formula-1-launches-esports-series-in-china-in-search-of-first-chinese-f1-esports-stars-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
   },
   {
     "id": 17878,
