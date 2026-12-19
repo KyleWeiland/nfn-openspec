@@ -44,11 +44,11 @@ Work on the `astro-7-upgrade` branch. Read `design.md` first: the table under
 
 - [x] 5.1 Run `npm audit` in `site/` and record the before and after counts in the PR description (done: 15 before, 4 moderate after)
 - [x] 5.2 Run `openspec validate astro-7-upgrade --strict` and verify it passes
-- [ ] 5.3 Open the PR with the baseline commit, the three comparison summaries, the negative-control result and the explained difference groups, and verify all three Dependency Check jobs pass (`site-build`, and `import-check` now running the comparison's tests)
-- [ ] 5.4 After the day's scheduled run has finished, merge, run `workflow_dispatch` on `daily-build.yml` with `skip_fetch: true`, and verify both jobs succeed
-- [ ] 5.5 On https://nofrills.news verify the home page, a category page and its page 2 (following the pagination links), an old article URL, one non-ASCII article URL and a 404 URL all behave as before, with `·` separators still spaced and summaries still clamped
-- [ ] 5.6 Verify the next scheduled run succeeds and no `pipeline-failure` issue is open
-- [ ] 5.7 Close Dependabot PR #16 with a note pointing at this change if `@astrojs/check` moved past 0.9.12's problem; otherwise leave it open and note why on the PR
+- [x] 5.3 Open the PR with the baseline commit, the three comparison summaries, the negative-control result and the explained difference groups, and verify all three Dependency Check jobs pass (`site-build`, and `import-check` now running the comparison's tests) (done: PR #27)
+- [x] 5.4 After the day's scheduled run has finished, merge, run `workflow_dispatch` on `daily-build.yml` with `skip_fetch: true`, and verify both jobs succeed (done: merged 2026-12-14; run 49364360117 at 18:46 UTC succeeded)
+- [x] 5.5 On https://nofrills.news verify the home page, a category page and its page 2 (following the pagination links), an old article URL, one non-ASCII article URL and a 404 URL all behave as before, with `·` separators still spaced and summaries still clamped (done: checked on the live site on 2026-12-14)
+- [x] 5.6 Verify the next scheduled run succeeds and no `pipeline-failure` issue is open (done: scheduled run 49691035177 on 2026-12-16 01:15 UTC succeeded; no issue open)
+- [x] 5.7 Close Dependabot PR #16 with a note pointing at this change if `@astrojs/check` moved past 0.9.12's problem; otherwise leave it open and note why on the PR (done: Dependabot closed PR #16 itself when #27 merged)
 
 ## Workflow follow-up
 
