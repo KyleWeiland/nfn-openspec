@@ -63,7 +63,7 @@ lxml==6.2.1
     # via
     #   lxml-html-clean
     #   newspaper4k
-lxml-html-clean==0.4.7
+lxml-html-clean==0.4.8
     # via
     #   -r requirements.in
     #   lxml
