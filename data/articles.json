@@ -11,6 +11,424 @@
     "source_name": "nature.com"
   },
   {
+    "id": 23021,
+    "title": "Korean automakers balk at cyber crackdown as self-driving rivals race ahead",
+    "source_url": "https://www.kedglobal.com/automobiles/newsView/ked202612310013",
+    "summary": "Hyundai Motor expands autonomous driving push beyond EVs to gasoline, hybrid models Motional in partnership with Uber offers an autonomous driving service on Hyundai Motor's IONIQ 5 vehicle in Los Angeles&nbsp; Hyundai Motor Group has begun developing autonomous driving technology for gasoline-powered and hybrid vehicles, extending its self-driving ambitions beyond electric ve China’s Pony.ai robotaxis to run in S.Korea in two years to target lagging driverless market Pony.ai's seventh-generation robotaxi (Courtesy of Pony.ai) Chinese self-driving company Pony AI Inc.&rsquo;s (Pony.ai) robotaxis are set to run in South Korea, marking the first time a commercial autonomous vehicle from China will operate in the home market of automotive giant Hyundai Motor Co Auto powerhouse South Korea falls behind in driverless tech race A pedestrian crosses in front of an Amazon-owned Zoox driverless robotaxi on August 03, 2026 in San Francisco, California (Courtesy of Getty Images via AFP and Yonhap) A passenger stepping into a robotaxi in Las Vegas no longer needs to look for the driver.\nThere isn&rsquo;t one.Amazon.com Inc. Socar races to carve out Korea’s self-driving rental market (Courtesy of Socar) South Korean mobility platform operator Socar Inc. is seeking to establish self-driving vehicle rentals as a business distinct from robotaxis before regulators build the country&rsquo;s autonomous transport framework around the taxi industry.Socar said Monday that its autono Korea’s struggling taxi fleet operators embrace autonomous driving tech in partnership with transport platform Tmoney An IONIQ 5-based self-driving car run by Motional, a US mobility joint venture between Hyundai Motor and Aptiv In a strategic reversal, South Korea&rsquo;s struggling corporate taxi industry is embracing autonomous driving technology, betting that participation in the emerging robotaxi ecosyste Hyundai Motor’s IONIQ 5 robotaxi passes US driver’s license test ▲ IONIQ 5 robotaxi &ndash; Hyundai gets its driver's license Soon, it will no longer be the stuff of sci-fi movies for a robocop to stop a self-driving car for speeding and for the human-less autonomous vehicle to pull over and say &ldquo;Here&rsquo;s my driver&rsquo;s license.&rdquo;Hyundai Mo",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-31T19:19:47+09:00",
+    "slug": "korean-automakers-balk-at-cyber-crackdown-as-self-driving-rivals-race-ahead-ked-global",
+    "extraction_method": "newspaper4k",
+    "source_name": "kedglobal.com"
+  },
+  {
+    "id": 23044,
+    "title": "Base Compute launches local AI cyber defence platform",
+    "source_url": "https://securitybrief.com.au/story/base-compute-launches-local-ai-cyber-defence-platform",
+    "summary": "Base Compute has released Superfluid Defence, an open-source cyber security platform that uses local AI agents to detect attacks.\nDr Lukas Wesemann, Chief Executive Officer of Base Compute, said the pace of attacks was exposing a gap between automated threats and human-led defence.\nTesting results Base Compute said it tested the platform on historical attack data.\nIt also blocked 21 out of 21 prompt-injection attempts, Base Compute said.\nExisting systems Base Compute said the platform is intended to work with existing security infrastructure rather than replace it.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-31T17:32:00+13:00",
+    "slug": "base-compute-launches-local-ai-cyber-defence-platform-securitybrief-australia",
+    "extraction_method": "newspaper4k",
+    "source_name": "securitybrief.com.au"
+  },
+  {
+    "id": 23049,
+    "title": "Japan proposes grading only quantum computer makers that can build in the country",
+    "source_url": "https://tokyobrief.com/articles/japan-quantum-computer-evaluation-program-draft",
+    "summary": "Japan's Ministry of Economy, Trade and Industry (METI) on December 28 opened consultation on a draft scorecard for domestically made quantum computers.\nTwo scores, multiplied Admitted vendors would be assessed on technology and on their contribution to Japan's quantum industry, each using five-level scales.\nTo avoid conflicts of interest and leaks of other companies' technology, the draft says hardware companies' executives and employees should not sit on the review committee.\nBut Japan has few quantum specialists, and METI says it may be unable to secure enough experts to set the technology measures.\nIt would propose measures used in the program to IEC/ISO JTC 3, the joint international committee for quantum technology standards, and adopt measures approved there.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-31T14:55:29.944000+09:00",
+    "slug": "japan-proposes-grading-only-quantum-computer-makers-that-can-build-in-the-country-tokyo-brief",
+    "extraction_method": "newspaper4k",
+    "source_name": "tokyobrief.com"
+  },
+  {
+    "id": 23059,
+    "title": "Powering Connectivity Infrastructure: Unicel’s role in enabling a smarter, faster and more connected world",
+    "source_url": "https://tele.net.in/forum/powering-connectivity-infrastructure-unicels-role-in-enabling-a-smarter-faster-and-more-connected-world-12968862",
+    "summary": "As networks become more intelligent and interconnected, robust physical connectivity infrastructure is becoming increasingly critical.\nStrengthening the foundation of 5G networks 5G represents more than an upgrade in wireless communication.\nUnicel’s fibre connectivity products, RF interconnection solutions and customised cable assemblies can support the connectivity requirements of these distributed network architectures.\nAs urban environments become increasingly digital, dependable connectivity infrastructure will be essential to delivering seamless mobile experiences.\nAlthough 6G standards and technologies are still evolving, future networks will require highly reliable, scalable and technologically advanced connectivity infrastructure.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-31T12:54:17+05:30",
+    "slug": "powering-connectivity-infrastructure-unicels-role-in-enabling-a-smarter-faster-and-more-connected",
+    "extraction_method": "newspaper4k",
+    "source_name": "tele.net.in"
+  },
+  {
+    "id": 23052,
+    "title": "Fujitsu Bets 300 Billion Yen on Quantum Computing Amid U.S.-China Race",
+    "source_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285073",
+    "summary": "Fujitsu plans to progressively improve the performance of its quantum computers in collaboration with RIKEN, Japan's national research institute.\nFollowing the launch of its first quantum computer in 2023, the company unveiled a 256-qubit device in 2025.\nTo address this limitation, Fujitsu plans to combine quantum computing with technologies from Fugaku, the supercomputer whose development it helped lead.\nGiven the technological uncertainties and the need for long-term research, Fujitsu has called on the Japanese government to provide greater support.\nIn December 2026, the company developed basic software capable of integrating and controlling robots made by different manufacturers.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-31T12:12:03+09:00",
+    "slug": "fujitsu-bets-300-billion-yen-on-quantum-computing-amid-us-china-race-businesskorea",
+    "extraction_method": "newspaper4k",
+    "source_name": "businesskorea.co.kr"
+  },
+  {
+    "id": 23056,
+    "title": "Northern Italy at night",
+    "source_url": "https://www.esa.int/fi/media/northern-italy-at-night-en-229357",
+    "summary": "Käytämme evästeitä, jotka ovat välttämättömiä, jotta pääset verkkosivustollemme ja/tai tarjoatte palveluitamme, mahdollistavat verkkosivustomme sisällön jakamisen sosiaalisen median tililläsi sekä mahdollistavat verkkosivustomme suorituskyvyn mittaamisen ja parantamisen.\nKäytämme evästeitä, jotka ovat välttämättömiä, jotta pääset verkkosivustollemme ja/tai tarjoatte palveluitamme, mahdollistavat verkkosivustomme sisällön jakamisen sosiaalisen median tililläsi sekä mahdollistavat verkkosivustomme suorituskyvyn mittaamisen ja parantamisen.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-31T11:03:44",
+    "slug": "northern-italy-at-night-esa-2",
+    "extraction_method": "newspaper4k",
+    "source_name": "esa.int"
+  },
+  {
+    "id": 23033,
+    "title": "UA 'cannot confirm' if student, faculty data stolen in cybersecurity breach",
+    "source_url": "https://www.tucsonsentinel.com/local/report/123026_ua_cybersecurity/ua-cannot-confirm-if-student-faculty-data-stolen-cybersecurity-breach/",
+    "summary": "University of Arizona officials on Wednesday couldn't confirm if students' and faculty's personal or financial data was compromised after a week of handling the fallout of a Christmas Eve \"cybersecurity incident.\"\nThough Banner University Medical Center's patient portal has been down since Dec. 23, the hospital denied it was related to the UA cybersecurity breach.\nNorthern Arizona University also announced a similar incident on its campus, but it's unclear if it's related to the breach at UA.\nSchool officials including President Suresh Garimella, Chief Information Officer Elliot Cheu and Provost Patricia Prelock held a video \"briefing\" posted Tuesday to UA's Youtube channel.\nThe cybersecurity incident comes nearly two decades after the Arizona Auditor General first flagged vulnerabilities in the school's information technology security protocols.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-31T11:02:33",
+    "slug": "ua-cannot-confirm-if-student-faculty-data-stolen-in-cybersecurity-breach-tucson-sentinel",
+    "extraction_method": "newspaper4k",
+    "source_name": "tucsonsentinel.com"
+  },
+  {
+    "id": 23022,
+    "title": "The Eve of Full-Scale L3 Autonomous Driving Rollout: Key Milestones, Regulatory Updates, and Industry Impacts",
+    "source_url": "https://eu.36kr.com/en/p/4135410649376258",
+    "summary": "Since BYD obtained the first L3 test license in China in July 2023, 25 domestic vehicle brands have obtained test licenses in 9 cities.\nIn July 2023, the first L3 test license for highways and expressways in China was issued to BYD in Shenzhen.\n▲ Jin Yuzhi has a seemingly \"arrogant\" but basically factual description of the intelligent driving system provided by his team — it is not \"far ahead\", but \"always leading\"!\nAt this stage, GAC QiJing has obtained road test permission in Guangzhou, with a total of 450,000 kilometers of verified mileage.\nAccording to the provisions in GB 44721, the L3 system put into use must be equivalent to a qualified and focused driver who is driving.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-31T11:01:56",
+    "slug": "the-eve-of-full-scale-l3-autonomous-driving-rollout-key-milestones-regulatory-updates-and-industry",
+    "extraction_method": "newspaper4k",
+    "source_name": "eu.36kr.com"
+  },
+  {
+    "id": 23017,
+    "title": "Minus Zero Shuts Down After Five Years Amid Business Challenges",
+    "source_url": "https://www.siliconindia.com/news/startups/minus-zero-shuts-down-after-five-years-amid-business-challenges-nid-243651-cid-19.html",
+    "summary": "Bengaluru-based Minus Zero is winding down after five years of developing self-driving technology, as its founders struggled to turn the innovation into a sustainable business.\nBengaluru-based autonomous driving startup Minus Zero is shutting down after five years of developing self-driving technology.\nIn March 2024, it partnered with commercial vehicle manufacturer Ashok Leyland to explore self-driving technology for trucks operating in controlled environments.\nThe move could allow other developers and companies to access and build on its work in autonomous driving.\nThe closure highlights the challenges facing autonomous driving startups, where developing advanced technology remains only one part of the business.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-31T11:01:32",
+    "slug": "minus-zero-shuts-down-after-five-years-amid-business-challenges-siliconindia",
+    "extraction_method": "newspaper4k",
+    "source_name": "siliconindia.com"
+  },
+  {
+    "id": 23016,
+    "title": "A 300-strong fleet of driverless mining trucks braves temperatures of -30 C in North China",
+    "source_url": "https://www.globaltimes.cn/page/202612/1377219.shtml",
+    "summary": "A 300-strong fleet of driverless mining trucks braves temperatures of -30 C in North China By: Global Times | Published: Dec 30, 2026 10:28 PM 300 driverless mining trucks are shuttling back and forth in Hulun Buir, North China’s Inner Mongolia Autonomous Region, where temperatures have dropped below -30 C this December.\n“Sometimes, if one road is blocked, we just try another.\nThere’s always a better road ahead,” said Lin Yang, a 38-year-old mining truck driver.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-31T11:01:30",
+    "slug": "a-300-strong-fleet-of-driverless-mining-trucks-braves-temperatures-of-30-c-in-north-china-global",
+    "extraction_method": "newspaper4k",
+    "source_name": "globaltimes.cn"
+  },
+  {
+    "id": 23030,
+    "title": "US Lists Which Cybersecurity Standards Are Most At Risk From AI Cracking",
+    "source_url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+    "summary": "The National Security Agency (NSA) has issued a follow-up to its bombshell announcement on AI and cybersecurity.\nIt is urging companies to upgrade their encryption standards to Post-Quantum Cryptography (PQC) \"with an increased sense of urgency and prioritization.\"\nIt also posted a list of which cryptographic standards are at the highest risk of being cracked by AI (if they haven't been already).\nAt the same time, the National Institute of Standards and Technology (NIST) posted a timeline of when these standards will be deprecated.\nAt the start of December, the NSA and Cybersecurity and Infrastructure Security Agency (CISA) published a statement on the risks of AI to common cybersecurity standards.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-31T10:42:58+00:00",
+    "slug": "us-lists-which-cybersecurity-standards-are-most-at-risk-from-ai-cracking-engadget",
+    "extraction_method": "newspaper4k",
+    "source_name": "engadget.com"
+  },
+  {
+    "id": 23026,
+    "title": "Trump Chinese Cars Ban: What the New Law Blocks and Can China Fight It?",
+    "source_url": "https://www.diplomacyandlaw.com/post/trump-chinese-cars-ban",
+    "summary": "Excluding lower-cost Chinese vehicles could reduce consumer choice, although the longer-term consequences for vehicle prices and competition remain uncertain.\nAs of December 31, 2026, no Chinese WTO complaint specifically challenging the new legislation has been confirmed.\nReferences Afonso, C. (2026) ‘Trump Signs 15-Year Ban on Chinese Cars, Even for EVs Built in the U.S.’, EV, 31 December [online].\nConnected Vehicle Security Act of 2026 (2026) H.R.\nReuters (2026c) ‘Trump Signs Legislation to Ban Chinese Cars Through at Least 2042’, 31 December [online].",
+    "category": "Connected Car",
+    "published_date": "2026-12-31T10:28:40.826000+00:00",
+    "slug": "trump-chinese-cars-ban-what-the-new-law-blocks-and-can-china-fight-it-diplomacy-and-law",
+    "extraction_method": "newspaper4k",
+    "source_name": "diplomacyandlaw.com"
+  },
+  {
+    "id": 23038,
+    "title": "Collecting Eggs Without Disturbing Ducks: How Robotic Collection Equipment Could Transform Duck Farming",
+    "source_url": "https://avinews.com/en/collecting-eggs-without-disturbing-ducks-how-robotic-collection-equipment-could-transform-duck-farming/",
+    "summary": "To address this challenge, researchers are developing autonomous collection equipment capable of navigating poultry houses, identifying floor-laid eggs, and transporting them to designated collection points.\nRobotic egg collection is emerging as a practical engineering direction for reducing manual labor while improving egg recovery in alternative poultry housing systems.\nThe results demonstrated that autonomous navigation, egg recognition, and mechanical collection could be integrated into a single system.\nFrom PoultryBot To Next-Generation Collection Systems The development of automated floor-egg collection equipment builds on earlier research involving mobile robots in poultry houses.\nWhat Could This Mean For Commercial Poultry Equipment?",
+    "category": "Image Recognition",
+    "published_date": "2026-12-31T10:00:19+02:00",
+    "slug": "collecting-eggs-without-disturbing-ducks-how-robotic-collection-equipment-could-transform-duck",
+    "extraction_method": "newspaper4k",
+    "source_name": "avinews.com"
+  },
+  {
+    "id": 23025,
+    "title": "Trump signs 15-year ban on China-linked connected vehicle technology",
+    "source_url": "https://www.trtworld.com/article/5948dcaccbd1",
+    "summary": "US President Donald Trump signed legislation on Wednesday banning the import, manufacture, sale and resale of connected vehicles linked to China, Russia, Iran and North Korea for 15 years.\nThe Connected Vehicle Security Act of 2026 (H.R.\n8730) also prohibits related software and vehicle connectivity system hardware components associated with the four countries from entering US interstate commerce.\nRelatedTRT World - Did Trump just give China a free pass to dominate the global EV market?\nTo ease supply-chain adjustments, the law delays hardware prohibitions until model year 2032, with certain electric vehicle battery systems eligible for a delay until model year 2034.",
+    "category": "Connected Car",
+    "published_date": "2026-12-31T08:03:04.278000+00:00",
+    "slug": "trump-signs-15-year-ban-on-china-linked-connected-vehicle-technology-trt-world",
+    "extraction_method": "newspaper4k",
+    "source_name": "trtworld.com"
+  },
+  {
+    "id": 23058,
+    "title": "LMC to bring 1.15L streetlights under Smart City monitoring | Hindustan Times",
+    "source_url": "https://www.hindustantimes.com/cities/lucknow-news/lmc-to-bring-1-15l-streetlights-under-smart-city-monitoring-101798655283473.html",
+    "summary": "“CCMS units were already installed in these streetlights, but they were not integrated with the Smart City system.\nWe are now connecting them with the central control room to improve monitoring and make repair work easier,” Prabhat said.\nPrabhat added that the LMC had also repaired around 5,000 dysfunctional CCMS units to restore their monitoring capabilities.\nMore than one lakh lights yet to be covered Despite the ongoing exercise, the proposed January target will cover only a portion of the city’s streetlighting network.\nWith more than 2.15 lakh streetlights installed across Lucknow, over one lakh lights will still remain outside the proposed 1.15-lakh integration target.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-31T07:40:00+05:30",
+    "slug": "lmc-to-bring-115l-streetlights-under-smart-city-monitoring-hindustan-times-hindustan-times",
+    "extraction_method": "newspaper4k",
+    "source_name": "hindustantimes.com"
+  },
+  {
+    "id": 23028,
+    "title": "Trump Signs US Chinese Car Ban Into Law Until at Least 2042",
+    "source_url": "https://carsauce.com/news/trump-signs-us-chinese-car-ban-law-2042",
+    "summary": "US President Donald Trump has signed legislation banning Chinese cars from the United States until at least 2042, Reuters reported, citing a White House official.\nSupporters argue connected Chinese vehicles could collect sensitive driver data, creating national security risks, and that low-priced, subsidised Chinese cars would threaten American jobs.\nA rule introduced under President Joe Biden in 2025 already effectively barred most Chinese carmakers, while Chinese electric cars face US tariffs exceeding 100 per cent.\nTrump said in September that he would not oppose Chinese carmakers building vehicles in the US.\nSupporters of the US legislation pointed to Australia as an example of how quickly Chinese carmakers can gain market share.",
+    "category": "Connected Car",
+    "published_date": "2026-12-31T06:20:10.099000+00:00",
+    "slug": "trump-signs-us-chinese-car-ban-into-law-until-at-least-2042-carsauce",
+    "extraction_method": "newspaper4k",
+    "source_name": "carsauce.com"
+  },
+  {
+    "id": 23060,
+    "title": "Opinion: Why sim racing was better in the old days… kind of",
+    "source_url": "https://traxion.gg/why-sim-racing-was-better-in-the-old-days/",
+    "summary": "Modern sims also seem to be perpetually unfinished or in Early Access — never quite complete.\nBut then I thought: ‘When was the last time we had a brand-new sim, especially one that wasn’t released via Steam Early Access?’\nApplying the phrase ‘things were better in the old days’ to my specific 2026 sim racing enjoyment doesn’t quite tally, then, since we’re largely still in the old days.\nI guess the upshot is that, as sim racers, we’re spoilt for choice today, so if driving an older sim makes you happy, then do it, because it’s probably quite good.\nAnd if you want to drive a newer sim, then it’s also probably quite good.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-31T06:00:00+00:00",
+    "slug": "opinion-why-sim-racing-was-better-in-the-old-days-kind-of-traxiongg",
+    "extraction_method": "newspaper4k",
+    "source_name": "traxion.gg"
+  },
+  {
+    "id": 23031,
+    "title": "Woolworths Hack Puts Australian Cybersecurity Stocks In Focus",
+    "source_url": "https://finance.yahoo.com/technology/ai/articles/woolworths-hack-puts-australian-cybersecurity-051027730.html",
+    "summary": "This article unpacks three Australian cybersecurity stocks exposed to that story and explains how the Woolworths hack could influence their investment case, both on the upside and the downside.\nInfotrust (ASX:ITS) Overview: Infotrust provides Australian cybersecurity and secure managed technology services that help organisations protect data, applications and critical IT infrastructure.\nFirstWave Cloud Technology (ASX:FCT) Overview: FirstWave Cloud Technology sells cloud-based cybersecurity and network monitoring software that helps keep digital services secure and online across global markets.\nMarket Cap: A$11 million FirstWave Cloud Technology fits this cybersecurity screen because its tools monitor networks, detect threats and help keep online channels available when attacks hit.\nIf that cash runway comes under pressure, go straight to the FirstWave Cloud Technology financial health report for a clear look at how FirstWave Cloud Technology funds its next leg of growth.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-31T05:10:27+00:00",
+    "slug": "woolworths-hack-puts-australian-cybersecurity-stocks-in-focus-yahoo-finance",
+    "extraction_method": "newspaper4k",
+    "source_name": "finance.yahoo.com"
+  },
+  {
+    "id": 23055,
+    "title": "Kazakhstan’s Digital Transformation Reaches Regions Through Startups and Smart Infrastructure",
+    "source_url": "https://astanatimes.com/2026/12/kazakhstans-digital-transformation-reaches-regions-through-startups-and-smart-infrastructure/",
+    "summary": "ASTANA – Kazakhstan is expanding regional IT hubs, supporting artificial intelligence startups and investing in digital infrastructure as it seeks to transform all 20 regions into technology-driven economies.\nOver the past two years, Startup Orda received approximately 2,000 applications, with 381 startup projects completing the program.\nSmart City projects target 70% of the population by 2028 Smart City technologies currently cover approximately one-quarter of Kazakhstan’s urban population.\nThe initiative follows common architectural standards intended to ensure that regional digital systems can work together without duplicating functions.\nRegional Smart Data Centers are being established to collect and analyze information, while digital twins and integrated management platforms are expected to support decision-making.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-31T05:00:11+00:00",
+    "slug": "kazakhstans-digital-transformation-reaches-regions-through-startups-and-smart-infrastructure-the",
+    "extraction_method": "newspaper4k",
+    "source_name": "astanatimes.com"
+  },
+  {
+    "id": 23050,
+    "title": "Breakthrough Lets Physicists 'See' an Atom's Quantum State Without Shining Light on It",
+    "source_url": "https://www.sciencealert.com/breakthrough-lets-physicists-see-an-atoms-quantum-state-without-shining-light-on-it",
+    "summary": "The qubit in this experiment is a Rydberg atom, an enlarged atom given extra energy that makes it more sensitive to its surroundings.\nThe researchers placed it in a cloud of rubidium atoms, with another atom cloud nearby.\nBy shining light through the neighboring cloud, the one without the Rydberg atom, the researchers created polaritons.\n\"There are different timescales for running a quantum computer, among which is having to read out qubits for error correction,\" says physicist Vladan Vuletić, from MIT.\n\"It's the time-limiting step of the future operation of such a quantum computer.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-31T05:00:00+00:00",
+    "slug": "breakthrough-lets-physicists-see-an-atoms-quantum-state-without-shining-light-on-it-sciencealert",
+    "extraction_method": "newspaper4k",
+    "source_name": "sciencealert.com"
+  },
+  {
+    "id": 23024,
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "source_url": "https://www.bbc.com/news/articles/cr622xg3x9z9o",
+    "summary": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.\nIt comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.\nAlso on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US.\nFrom 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.\nIt came after the president launched a national security probe in February 2025 into copper imports.",
+    "category": "Connected Car",
+    "published_date": "2026-12-31T04:30:42.214000+00:00",
+    "slug": "trump-signs-legislation-to-ban-chinese-cars-from-us-market-bbc",
+    "extraction_method": "newspaper4k",
+    "source_name": "bbc.com"
+  },
+  {
+    "id": 23035,
+    "title": "Top 10 police technology stories of 2026",
+    "source_url": "https://www.computerweekly.com/news/366655758/Top-10-police-technology-stories-of-2026",
+    "summary": "In 2026, Computer Weekly’s police technology revolved heavily around the deployment of facial recognition technologies.\nThe expansion of LFR to Immigration Enforcement also took place ahead of the government’s promised legislation for the technology.\nThis followed on from then home secretary Yvette Cooper telling a Lords committee in July 2025 that the government intended to create “a proper, clear governance framework” to regulate the use of facial recognition technology by police.\nParticipants consistently assessed police and law enforcement use of facial recognition technology through the lens of whether they trust the police to use their powers fairly and proportionately.”\nThis expansion is especially concerning given that there is still no specific law authorising the use of this technology.”",
+    "category": "Image Recognition",
+    "published_date": "2026-12-31T04:15:00+00:00",
+    "slug": "top-10-police-technology-stories-of-2026-computer-weekly",
+    "extraction_method": "newspaper4k",
+    "source_name": "computerweekly.com"
+  },
+  {
+    "id": 23037,
+    "title": "Dutch Traffic Camera Feeds Go Dark Over Spy Risk; Private Cameras Stay Open to Russian Hacks",
+    "source_url": "https://www.techtimes.com/articles/333204/20261231/dutch-traffic-camera-feeds-go-dark-over-spy-risk-private-cameras-stay-open-russian-hacks.htm",
+    "summary": "Rijkswaterstaat, the national road and water authority, is removing 26 streams, and the Port of Rotterdam Authority is ending two port streams.\nNine other public port webcams, which the authority does not own, will continue to stream, though it is removing its links to them.\nA spokesperson told Dutch broadcaster NOS that the public cameras serve no strictly necessary purpose for the agency.\nA small number of Dutch cameras on military logistics routes were compromised, and the organizations running them were warned.\n45,386 Dutch Cameras Were Reachable Online in July Count Internet-scanning firm Censys counted 45,386 publicly reachable Dutch cameras.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-31T03:00:42-05:00",
+    "slug": "dutch-traffic-camera-feeds-go-dark-over-spy-risk-private-cameras-stay-open-to-russian-hacks-tech",
+    "extraction_method": "newspaper4k",
+    "source_name": "techtimes.com"
+  },
+  {
+    "id": 23041,
+    "title": "Frequency-Aware Network Improves Book Spine Segmentation on Two Benchmarks",
+    "source_url": "https://bioengineer.org/frequency-aware-network-improves-book-spine-segmentation-on-two-benchmarks/",
+    "summary": "The Book Spine Dataset contains 661 high-resolution RGB shelf images, each at 4096 by 2160 pixels, with 15,454 annotated spine instances in total.\nAblations on the Book Spine Dataset examined which parts of the architecture contributed to the measured results.\nThe authors also grouped test images by spine orientation and density on the Book Spine Dataset.\nStudy details and references Subject of Research: A frequency-aware neural network for segmenting book spines in bookshelf images Article Title: HFVP-Net: frequency-aware book spine segmentation via spatial-frequency fusion and structure-aware decoding Article References: Zhang, B., & Sun, L. (2026).\nHFVP-Net: frequency-aware book spine segmentation via spatial-frequency fusion and structure-aware decoding.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-31T02:56:42+00:00",
+    "slug": "frequency-aware-network-improves-book-spine-segmentation-on-two-benchmarks-bioengineerorg",
+    "extraction_method": "newspaper4k",
+    "source_name": "bioengineer.org"
+  },
+  {
+    "id": 23039,
+    "title": "Eligible drivers will soon be able to renew driver's license online, Texas Department of Public Safety says",
+    "source_url": "https://abc13.com/story/texans-have-option-renew-drivers-license-online-starting-january-2027-texas-dps-says/20210398/",
+    "summary": "The Texas Department of Public Safety is revamping how Texans will renew their driver’s license starting Jan. 2027.\nDrivers in Texas will soon be able to renew their license online.\nTexas DPS said this is part of an effort to modernize and renew driver’s licenses and state ID cards.\nAfter the security checks, eligible drivers will be connected with a license specialist to complete the transaction, Texas DPS’ website states.\nAfter completing the process, eligible drivers will receive a temporary driver’s license/ID while DPS processes and mails the permanent card, DPS said.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-31T02:23:47+00:00",
+    "slug": "eligible-drivers-will-soon-be-able-to-renew-drivers-license-online-texas-department-of-public",
+    "extraction_method": "newspaper4k",
+    "source_name": "abc13.com"
+  },
+  {
+    "id": 23014,
+    "title": "Isuzu Announces Updated Cummins DEF Software for F-Series Trucks",
+    "source_url": "https://www.truckinginfo.com/news/isuzu-announces-updated-cummins-def-software-for-f-series-trucks",
+    "summary": "Isuzu Commercial Truck of America announced that updated selective catalytic reduction (SCR) inducement programming from Cummins for Isuzu F-Series trucks.\n“This enhancement from Cummins will deliver a lot of benefits in the industry while delivering practical solutions that improve the Isuzu ownership experience.\nThese updates for the inducement enhancement are not covered under the Cummins engine warranty.\nCurrent Eligible Owners: The optional software update is available for model-year 2022–2026 Isuzu F-Series trucks equipped with the Cummins B6.7 diesel engine.\nNew Customers: The updated programming has been incorporated into all 2027 model-year Isuzu F-Series trucks equipped with the Cummins B6.7 diesel engine, beginning with January 2026 production.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-31T02:10:32.254000+00:00",
+    "slug": "isuzu-announces-updated-cummins-def-software-for-f-series-trucks-heavy-duty-trucking",
+    "extraction_method": "newspaper4k",
+    "source_name": "truckinginfo.com"
+  },
+  {
+    "id": 23019,
+    "title": "Waymo pauses all autonomous rides in San Francisco due to recent storms",
+    "source_url": "https://secretsanfrancisco.com/san-francisco-waymo-paused-storm/",
+    "summary": "San Francisco has been experiencing a lot of stormy weather over the past few days, with it expected to continue through the new year.\nRain, wind, high tides, and even some flooding are all in the forecast, and as a result, Waymo has paused operations.\nWaymo paused in San Francisco Waymo, one of the popular autonomous vehicles used by many San Franciscans daily, paused operations on Tuesday morning due to the storm.\nThe National Weather Service issued a Flood Watch, which will be in effect until Friday Night.\nAdditionally, high surf is expected in San Francisco until 10 a.m. on New Year’s Day.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-31T00:01:05+00:00",
+    "slug": "waymo-pauses-all-autonomous-rides-in-san-francisco-due-to-recent-storms-secret-san-francisco",
+    "extraction_method": "newspaper4k",
+    "source_name": "secretsanfrancisco.com"
+  },
+  {
+    "id": 23023,
+    "title": "How Self-Driving Cars Navigate the Streets of Las Vegas",
+    "source_url": "https://lasvegasweekly.com/native/focal-point-positioning-and-stmicroelectronics/2026/dec/31/how-self-driving-cars-navigate-vegas-streets/",
+    "summary": "Powered by Focal Point Positioning Driverless taxis now carry passengers along the Strip.\nBehind every ride is a challenge: pinpointing the car’s position.\nIf you’ve walked the Strip lately, you may have seen a car glide past with nobody at the wheel.\nIt’s physical AI in action: machines that sense, decide and act in the real world.\nMaking Vehicle Positioning More Precise STMicroelectronics, whose Teseo chips are built into vehicles from carmakers around the world, has teamed up with Focal Point Positioning to tackle the problem.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-31T00:00:00",
+    "slug": "how-self-driving-cars-navigate-the-streets-of-las-vegas-las-vegas-weekly",
+    "extraction_method": "newspaper4k",
+    "source_name": "lasvegasweekly.com"
+  },
+  {
+    "id": 23042,
+    "title": "Yearender: As AI gets smarter, China's schools look beyond answers",
+    "source_url": "https://english.news.cn/20261231/ca769075613e45999bc0e056def07b59/c.html",
+    "summary": "At the policy level, China released an AI literacy framework for primary and secondary schools in late November.\nEDUCATING IN AI AGE Amid the rapid development of AI, a growing number of countries are bringing AI literacy into primary and secondary education.\nThe expansion of AI education comes as China's AI industry continues to grow.\nLocal governments and schools are also exploring approaches to AI education across the country.\nIn Beijing, a local curriculum framework for AI education in primary and secondary schools identifies AI ethics and social responsibility as one of the three pillars of AI literacy, alongside AI awareness and thinking, and AI application and innovation.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-31T00:00:00",
+    "slug": "yearender-as-ai-gets-smarter-chinas-schools-look-beyond-answers-xinhua",
+    "extraction_method": "newspaper4k",
+    "source_name": "english.news.cn"
+  },
+  {
+    "id": 23047,
+    "title": "French National Quantum Update: December 2026",
+    "source_url": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/",
+    "summary": "Pasqal signed a seven-year agreement with Vietnam’s FPT Corporation to deploy a quantum computer at FPT’s AI Factory in Vietnam and distribute quantum computing services across Asia.\nAlice & Bob also joined the HPE-led Quantum Scaling Alliance, an international effort to address technical barriers to building larger quantum computers.\nThe non-exhaustive list below covers selected developments in France’s quantum sector in December 2026.\nAlice & Bob Joins HPE-Led Quantum Scaling Alliance Alice & Bob, leader in fault-tolerant quantum computing, today announced it has joined the Quantum Scaling Alliance (QSA).\nThe three-year project, coordinated by Pasqal, combines quantum algorithm architecture with neutral atom quantum hardware and is the only quantum computing project in the European Defence Fund’s 2025 program.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-31T00:00:00",
+    "slug": "french-national-quantum-update-december-2026-the-quantum-insider",
+    "extraction_method": "newspaper4k",
+    "source_name": "thequantuminsider.com"
+  },
+  {
+    "id": 23063,
+    "title": "Automobilista 2’s 1971 Le Mans and third historic endurance car DLC released",
+    "source_url": "https://traxion.gg/automobilista-2s-1971-le-mans-and-third-historic-endurance-car-pack-released/",
+    "summary": "Following the news that ‘Version 1.7’ for Automobilista 2 will release across five waves, and the 18th December launch for the first, now it’s time for the second.\n1.7.1 has been released today, 30th December 2026, and with it altered wind dynamics for all drivers as a base-level refinement, altering how weather rolls in and visibly affecting trackside foliage.\nDynamic AI lines have been added to 11 tracks (list below).\nThe option to be towed to pitlane for repairs was on the original roadmap, however, the feature has missed this update.\nA free car, the Milano M52, which looks to be a facsimile of a Ferrari F12 M, has also been added.",
+    "category": "Sim Racing",
+    "published_date": "2026-12-30T20:32:34+00:00",
+    "slug": "automobilista-2s-1971-le-mans-and-third-historic-endurance-car-dlc-released-traxiongg",
+    "extraction_method": "newspaper4k",
+    "source_name": "traxion.gg"
+  },
+  {
+    "id": 23036,
+    "title": "5 Seahawks players receive Pro Bowl recognition",
+    "source_url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/5-seattle-seahawks-receive-pro-bowl-honors-2026",
+    "summary": "The NFL’s 88-player Pro Bowl roster consists of 44 players from each conference.\nThe NFL scrapped the Pro Bowl Games this season and will no longer stage any sort of Pro Bowl competition between the AFC and NFC.\nThat means there won’t be any more Pro Bowl replacement selections, which had diluted the value of being named a Pro Bowler in recent years.\nHe’s just the fourth offensive player since 1970 to receive Pro Bowl honors in each of his first nine seasons.\nThis is the second Pro Bowl selection of Dickson’s nine-year career, and the first since his 2018 rookie campaign.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-30T19:50:20-08:00",
+    "slug": "5-seahawks-players-receive-pro-bowl-recognition-seattle-sports",
+    "extraction_method": "newspaper4k",
+    "source_name": "sports.mynorthwest.com"
+  },
+  {
+    "id": 23043,
+    "title": "The TSA shortcut that gets you through security faster",
+    "source_url": "https://travel.yahoo.com/advice/safety/articles/tsa-shortcut-gets-security-faster-180745861.html",
+    "summary": "Now there's a way to move through security even faster: TSA PreCheck Touchless ID.\nWhich airports accept Touchless ID TSA PreCheck Touchless ID is now available at 65 airports nationwide, including major hubs like Atlanta, Chicago O'Hare, Dallas-Fort Worth, Denver, Detroit, Las Vegas, Los Angeles, Newark, New York (JFK and LaGuardia), San Francisco, and Seattle.\nHow to set up TSA PreCheck Touchless ID If you enrolled directly in TSA PreCheck and have a valid passport or had your photo taken during enrollment, you're now automatically eligible for Touchless ID.\nAs long as you're eligible, the regular TSA PreCheck indicator is sufficient for the TSA to verify your status.\nYou won't need to scan the QR code from the MyTSA PreCheck ID app when using Touchless ID.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-30T18:07:45+00:00",
+    "slug": "the-tsa-shortcut-that-gets-you-through-security-faster-yahoo",
+    "extraction_method": "newspaper4k",
+    "source_name": "travel.yahoo.com"
+  },
+  {
+    "id": 23057,
+    "title": "Nigeria wants smart cities, but can its power sector deliver?",
+    "source_url": "https://www.environewsnigeria.com/nigeria-wants-smart-cities-but-can-its-power-sector-deliver/",
+    "summary": "As every other modern country, Nigeria wants to transit to contemporary lifestyle of electric mobility, Artificial Intelligence (AI), data centres and digitally connected cities.\nAliyu recommended starting electric mobility with buses, tricycles, motorcycles and delivery vans, supported by solar near parking facilities.\nAccording to YIN president, Ms. Joy Buba, if Nigeria powers youth innovation, it will in turn power the cities.\nWithout local manufacturing, technician training and affordable financing, Nigeria also risks becoming only a market for imported electric vehicles and components.\nATDEW 2026 demonstrated that smart cities are built not only with technology, but with power, people, governance and execution.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-30T17:08:04+00:00",
+    "slug": "nigeria-wants-smart-cities-but-can-its-power-sector-deliver-environews-nigeria",
+    "extraction_method": "newspaper4k",
+    "source_name": "environewsnigeria.com"
+  },
+  {
+    "id": 23027,
+    "title": "Congress Votes to Bar Chinese Cars, Auto Tech: What It Means for US Troops Overseas",
+    "source_url": "https://www.military.com/congress-votes-to-bar-chinese-cars-auto-tech-what-it-means-for-us-troops-overseas",
+    "summary": "The House agreed to the Senate's version of the Connected Vehicle Security Act, H.R.\nIt covers the import, manufacture, sale and resale of connected vehicles and their software and hardware.\nThat rule, issued in January 2025, already restricts the import and sale of certain connected vehicles and parts linked to China or Russia.\nKadena's BYD Ban In October, Kadena Air Base on Okinawa, Japan, barred vehicles made by Chinese automaker BYD.\nMilitary.com found no published department-wide policy on Chinese-brand or connected vehicles at U.S. installations.",
+    "category": "Connected Car",
+    "published_date": "2026-12-30T17:03:03+00:00",
+    "slug": "congress-votes-to-bar-chinese-cars-auto-tech-what-it-means-for-us-troops-overseas-militarycom",
+    "extraction_method": "newspaper4k",
+    "source_name": "military.com"
+  },
+  {
+    "id": 23034,
+    "title": "Cybersecurity Incident Could Cost RS Group Up to $127M in Sales",
+    "source_url": "https://www.naw.org/mdm/news/cybersecurity-incident-could-cost-rs-group-up-to-127m-in-sales/",
+    "summary": "London-based industrial and electronics distributor RS Group said Dec. 30 that a cybersecurity incident could reduce sales by as much as £100 million ($127 million) for its fiscal year ending March 31, 2027.\nThe distributor is directing affected customers to alternative ordering channels while it brings other services back online in stages over the coming weeks.\n“RS Group takes cyber security and the protection of data extremely seriously,” the company stated to investors.\nRS Group posted sales of £2.88 billion ($3.66 billion) for the fiscal year ended March 31, 2026.\nFort Worth, TX, is home to RS Americas’ headquarters and a regional distribution center.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-30T16:27:18+00:00",
+    "slug": "cybersecurity-incident-could-cost-rs-group-up-to-127m-in-sales-national-association-of-wholesaler",
+    "extraction_method": "newspaper4k",
+    "source_name": "naw.org"
+  },
+  {
+    "id": 23053,
+    "title": "Post-quantum computing: The future is suddenly now",
+    "source_url": "https://www.scworld.com/perspective/post-quantum-computing-the-future-is-suddenly-now",
+    "summary": "COMMENTARY: Back in January, I got a few eye rolls when I warned customers, partners and colleagues about quantum computing and post-quantum cryptography (PQC).\nThe National Security Agency advised companies on Dec. 2 to accelerate the move to post-quantum cryptography immediately.\nIt cited both the quantum threat and recent discoveries from frontier AI companies that affect cryptography in use today.\nIt is a “stop treating this as a 2029 problem” moment.\nMaybe the more important date was 2026, when we finally stopped treating post-quantum readiness as somebody else’s future problem.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-30T14:59:58-05:00",
+    "slug": "post-quantum-computing-the-future-is-suddenly-now-sc-media",
+    "extraction_method": "newspaper4k",
+    "source_name": "scworld.com"
+  },
+  {
+    "id": 23018,
+    "title": "Logistics Manager: 2026 in review",
+    "source_url": "https://www.logisticsmanager.com/logistics-manager-2026-in-review/",
+    "summary": "As 2026 draws to a close, the editorial team behind Logistics Manager magazine reflects on a transformative year for the industry.\nChanging global trade policies, geopolitical uncertainty and mounting cost pressures continued to test supply chain resilience.\nSupply Chain Excellence Awards Around 800 industry professionals gathered at Grosvenor House in London on 5 November 2026 to celebrate the 30th Supply Chain Excellence Awards.\nSupply Chain Excellence Awards MEA The second edition of the Supply Chain Excellence Awards Middle East & Africa celebrated its winners in an online ceremony in May.\nSupply Chain Excellence Awards APAC The winners of the Supply Chain Excellence Awards APAC were revealed at a ceremony in Singapore on 1 December, bringing together more than 80 industry professionals.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-30T14:38:47+00:00",
+    "slug": "logistics-manager-2026-in-review-logistics-manager",
+    "extraction_method": "newspaper4k",
+    "source_name": "logisticsmanager.com"
+  },
+  {
     "id": 22983,
     "title": "CalmCar and Shum Yip Operations Form Partnership, Drive L4 Autonomous Driving in Property Management",
     "source_url": "https://autonews.gasgoo.com/articles/icv/calmcar-and-shum-yip-operations-form-partnership-drive-l4-autonomous-driving-in-property-management-2138160164842602497",
@@ -20,6 +438,39 @@
     "slug": "calmcar-and-shum-yip-operations-form-partnership-drive-l4-autonomous-driving-in-property-management",
     "extraction_method": "newspaper4k",
     "source_name": "autonews.gasgoo.com"
+  },
+  {
+    "id": 23040,
+    "title": "TSA launches its own digital ID and expands access to biometric screening",
+    "source_url": "https://www.biometricupdate.com/202612/tsa-launches-its-own-digital-id-and-expands-access-to-biometric-screening",
+    "summary": "The agency announced Tuesday that MyTSA PreCheck ID allows eligible travelers to create and store a government-issued digital credential on their smartphones that serves as both identification and proof of PreCheck membership.\nAvailable through a free app on Apple’s App Store and Google Play, the digital ID can be used at PreCheck lanes at more than 340 U.S. airports.\nTSA’s separate PreCheck Touchless ID program uses facial recognition to identify travelers without requiring them to present a physical ID, boarding pass, or digital credential.\nTSA says Touchless ID photographs and associated personal information are deleted within 24 hours of scheduled flight departure.\nParticipation in Touchless ID remains voluntary.",
+    "category": "Image Recognition",
+    "published_date": "2026-12-30T13:16:22-05:00",
+    "slug": "tsa-launches-its-own-digital-id-and-expands-access-to-biometric-screening-biometric-update",
+    "extraction_method": "newspaper4k",
+    "source_name": "biometricupdate.com"
+  },
+  {
+    "id": 23046,
+    "title": "GCT Semiconductor Signs Letter of Intent with Munitus Edge for 5G Security and PQ Encryption",
+    "source_url": "https://www.bisinfotech.com/gct-semiconductor-signs-letter-of-intent-with-munitus-edge-for-5g-security-and-pq-encryption/",
+    "summary": "Under the LOI, the companies will evaluate the technical requirements of integrating MEI’s Edge Fortify and Munitus Edge Fortify Connect security technologies and device lifecycle management capabilities with selected GCT chipsets.\n“Munitus Edge looks forward to joining GCT in developing and securing the next generation of 5G, IoT, and AI-edge devices.”\nWhy This Matters Hardware-rooted security and post-quantum cryptography are becoming vital for connected 5G, IoT, and AI-edge systems facing evolving cyber and quantum threats.\nBy evaluating Munitus Edge’s Edge Fortify and Edge Fortify Connect technologies alongside GCT’s chipsets, the companies could strengthen device identity, firmware integrity, and lifecycle management.\nFor GCT, embedded security could differentiate its wireless chips in industrial and edge markets.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-30T11:54:42+00:00",
+    "slug": "gct-semiconductor-signs-letter-of-intent-with-munitus-edge-for-5g-security-and-pq-encryption",
+    "extraction_method": "newspaper4k",
+    "source_name": "bisinfotech.com"
+  },
+  {
+    "id": 23045,
+    "title": "Why Unpatched Edge Devices Pose a Growing Cybersecurity Threat",
+    "source_url": "https://www.infosecurity-magazine.com/news-features/edge-devices-cybersecurity-threat/",
+    "summary": "Edge devices are internet-connected devices that sit at the ‘edge’ of a network, acting as entry points for applications and data between the local network and the wider internet.\nThreat actors are all too aware of this and will regularly attempt to exploit any vulnerabilities in edge devices that they can.\nThreat actors actively target vulnerable edge devices, such as VPNs and firewalls, as potential entry points into corporate networks.\nWith a growing number of vulnerabilities affecting edge devices, security teams must determine which pose the greatest risk and prioritise remediation accordingly.\nFor organizations, while the threat to edge devices remains high and can potentially have far reaching consequences, it’s important to act proportionally to the threat.",
+    "category": "IoT Cyber",
+    "published_date": "2026-12-30T11:30:00+00:00",
+    "slug": "why-unpatched-edge-devices-pose-a-growing-cybersecurity-threat-infosecurity-magazine",
+    "extraction_method": "newspaper4k",
+    "source_name": "infosecurity-magazine.com"
   },
   {
     "id": 23004,
@@ -229,6 +680,61 @@
     "slug": "meet-the-cornerstone-quantum-computing-stock-billionaires-have-piled-into-for-2027-its-not-ionq-2",
     "extraction_method": "newspaper4k",
     "source_name": "fool.com"
+  },
+  {
+    "id": 23015,
+    "title": "Roadwork Ahead: Indiana Lawmakers Preparing To Navigate Tolling, License Plate Readers And Autonomous Vehicles",
+    "source_url": "https://www.inkfreenews.com/2026/12/30/roadwork-ahead-indiana-lawmakers-preparing-to-navigate-tolling-license-plate-readers-and-autonomous-vehicles/",
+    "summary": "A bill Pressel filed for the 2027 session, House Bill 1054, would establish restrictions on law enforcement use of automated license plate readers.\nAutonomous Vehicles Raise New Questions For Lawmakers Autonomous vehicles also emerged as a topic lawmakers expect to revisit, with panelists discussing both the potential benefits of the technology and questions about how quickly Indiana should embrace it.\nINDOT also identifies House Bill 1341, introduced in 2018, as an earlier attempt to establish a broader regulatory framework for autonomous vehicles.\nThey also discussed whether the growing use of electric and autonomous vehicles could create new ways to collect revenue for roads as drivers rely less on gasoline.\nHarris said the state will need to account for changes in how people travel and how vehicles contribute to transportation funding.",
+    "category": "Autonomous Trucks",
+    "published_date": "2026-12-30T00:00:00",
+    "slug": "roadwork-ahead-indiana-lawmakers-preparing-to-navigate-tolling-license-plate-readers-and-autonomous-2",
+    "extraction_method": "newspaper4k",
+    "source_name": "inkfreenews.com"
+  },
+  {
+    "id": 23020,
+    "title": "Tesla and Waymo are prepping self-driving cars for Boston roads. Is the state ready?",
+    "source_url": "https://www.bostonglobe.com/2026/12/30/business/tesla-waymo-autonomous-mapping-boston/",
+    "summary": "Massachusetts isn’t ready for self-driving cars, but the cars are getting ready for us.\nIn February Waymo, which operates autonomous cars in 15 US cities, announced it was bringing its vehicles to Greater Boston.\nSteered by human drivers for now, the Waymo cars are on a mission to map the region’s famously gnarly streets.\nLike Waymo, Tesla is using human drivers to operate its cars, as they survey the roads.\nTesler cited the example of California, where the state motor vehicle department last month barred Waymo vehicles from driving on freeways, shortly after several Waymo cars illegally drove into a construction zone.",
+    "category": "Autonomous Vehicles",
+    "published_date": "2026-12-30T00:00:00",
+    "slug": "tesla-and-waymo-are-prepping-self-driving-cars-for-boston-roads-is-the-state-ready-the-boston-globe",
+    "extraction_method": "newspaper4k",
+    "source_name": "bostonglobe.com"
+  },
+  {
+    "id": 23032,
+    "title": "Cybersecurity experts raise alarms after hackers steal code for Google's most advanced AI models",
+    "source_url": "https://www.wbur.org/hereandnow/2026/12/30/cybersecurity-google",
+    "summary": "This week, Google disclosed the theft of code from some of its most advanced Gemini models.\nThe company says the hack happened over Christmas Eve and Christmas Day.\nHere & Now's Scott Tong gets the latest from Bloomberg's Jeff Stone.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-30T00:00:00",
+    "slug": "cybersecurity-experts-raise-alarms-after-hackers-steal-code-for-googles-most-advanced-ai-models-wbur",
+    "extraction_method": "newspaper4k",
+    "source_name": "wbur.org"
+  },
+  {
+    "id": 23051,
+    "title": "Quantum computing funds go to UCLA, USC, Cal State Long Beach",
+    "source_url": "https://www.dailynews.com/2026/12/30/quantum-computing-funds-go-to-ucla-usc-cal-state-long-beach/",
+    "summary": "UCLA, USC and Cal State Long Beach are among Southern California institutions participating in quantum research and workforce training initiatives supported by a new $30 million state investment announced Tuesday by Gov.\nThe investment marks the first anniversary of Newsom’s Quantum California initiative, which seeks to expand research, strengthen the state’s quantum industry and prepare students for jobs in advanced computing and related fields.\n“We are grateful for the investment Governor Newsom and the state are making in UC to support California’s quantum research and infrastructure.”\nThe latest funding builds on previous state investments in quantum technology, including $200 million to transform a former Los Angeles shopping mall into UCLA Research Park, which will house the UCLA Center for Quantum Science and Engineering.\nThe governor launched Quantum California in 2025 to bring together universities, research institutions, businesses and investors to expand the state’s role in quantum computing and related technologies.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-30T00:00:00",
+    "slug": "quantum-computing-funds-go-to-ucla-usc-cal-state-long-beach-los-angeles-daily-news",
+    "extraction_method": "newspaper4k",
+    "source_name": "dailynews.com"
+  },
+  {
+    "id": 23054,
+    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "source_url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "summary": "Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.\nWhy it’s noteworthy: The homeowner can live on the whole property, giving owners a way to access some of their home equity without moving.\nWhy it’s noteworthy: Its advice includes cites statutes, regulations, rulings, and cases and its coverage extends to state and municipal rules.\nWhy it’s noteworthy: It puts leases, accounting, and administrative work in a single system designed for managers who oversee many units.\nInterlinked What it does: Interlinked makes software that tracks wildfires and other disasters in real time.",
+    "category": "Smart Cities",
+    "published_date": "2026-12-30T00:00:00",
+    "slug": "the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield-techcrunch",
+    "extraction_method": "newspaper4k",
+    "source_name": "techcrunch.com"
   },
   {
     "id": 23003,
@@ -2715,6 +3221,17 @@
     "slug": "usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during",
     "extraction_method": "newspaper4k",
     "source_name": "techradar.com"
+  },
+  {
+    "id": 23029,
+    "title": "Banks must treat cybersecurity as a national security priority",
+    "source_url": "https://www.tbsnews.net/thoughts/banks-must-treat-cybersecurity-national-security-priority-1640841",
+    "summary": "Bangladesh should treat banking cybersecurity as a national financial-security priority rather than merely an information technology issue.\nFor example, criminals may gain unauthorised access to banking systems through stolen passwords and weak authentication mechanisms.\nTo strengthen the cybersecurity framework of Bangladesh's banking sector, banks should invest in modern cybersecurity technologies, secure network infrastructure, and advanced threat-detection systems.\nTo strengthen the cybersecurity framework of Bangladesh's banking sector, banks should invest in modern cybersecurity technologies, secure network infrastructure, and advanced threat-detection systems.\nBangladesh Bank, commercial banks, and cybersecurity organisations should share information about emerging threats and suspicious activities.",
+    "category": "Cybersecurity",
+    "published_date": "2026-12-23T14:00:00+06:00",
+    "slug": "banks-must-treat-cybersecurity-as-a-national-security-priority-the-business-standard",
+    "extraction_method": "newspaper4k",
+    "source_name": "tbsnews.net"
   },
   {
     "id": 22738,
@@ -5806,6 +6323,17 @@
     "slug": "major-north-american-railway-renews-software-license-and-support-agreement-with-actelis-networks",
     "extraction_method": "newspaper4k",
     "source_name": "manilatimes.net"
+  },
+  {
+    "id": 23048,
+    "title": "What are the disadvantages of quantum computing?",
+    "source_url": "https://www.sdxcentral.com/sdx-explainers/what-are-the-disadvantages-of-quantum-computing/",
+    "summary": "A sufficiently powerful quantum machine could undermine the cryptography much of the internet relies on, so even organizations that never touch quantum computing have a stake.\nErrors limit reliable computation Quantum computers encode information in quantum bits, or qubits, which are vulnerable to environmental disturbances.\nQuantum error correction tackles this by spreading one logical qubit across many physical qubits.\nPractical benefits must justify the effort Quantum computers offer potential advantages for specific problems, rather than computing tasks generally.\nThe bigger worry is that attackers can collect traffic protected by vulnerable public-key systems today and decrypt it once capable quantum computers exist.",
+    "category": "Quantum Computers",
+    "published_date": "2026-12-16T00:00:00",
+    "slug": "what-are-the-disadvantages-of-quantum-computing-sdxcentral",
+    "extraction_method": "newspaper4k",
+    "source_name": "sdxcentral.com"
   },
   {
     "id": 22442,
@@ -185658,6 +186186,17 @@
     "source_name": "formula1.com"
   },
   {
+    "id": 23061,
+    "title": "How Round 10 of the Sim Racing World Championship panned out",
+    "source_url": "https://www.formula1.com/nl-NL/latest/article/ferraris-fahssi-seals-dramatic-last-lap-victory-in-round-10-of-the-2026-f1-sim-racing-world-championship.6wyTly1Xyb7xQzQengCtCG",
+    "summary": "Mexico – Qualifying It was another tight Qualifying session around the Autodromo Hermanos Rodriguez, with McLaren's Jake Benham suffering an early Q1 exit by just one thousandth of a second.\nUlas Ozyildirim, polesitter from Round 7 in Belgium, had a scare late in the first session, clipping the kerbs hard through the esses and scraping through in P15 – a nervy start to the session.\nElsewhere, reigning champion Jarno Opmeer was another high-profile casualty, dropping out in P11, along with Dani Bereznay, Tamas Gal and Duncan Hofland.\nHowever, the Racing Bulls had other ideas, as Ozyildirim and Tom Manley put in cracking laps, with the Turkish driver coming out on top for another pole position.\nThe top five were covered by just a tenth, with Broumand, Fahssi, Istvan Puki and Alfie Butcher just behind Ozyildirim after a breathless Qualifying session.",
+    "category": "Sim Racing",
+    "published_date": "2026-05-28T09:40:40.073000+00:00",
+    "slug": "how-round-10-of-the-sim-racing-world-championship-panned-out-formula-1-6",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 6099,
     "title": "<b>IoT</b> Power Requirements – 2026",
     "source_url": "https://omdia.tech.informa.com/om144718/iot-power-requirements--2026",
@@ -252758,6 +253297,17 @@
     "source_name": "formula1.com"
   },
   {
+    "id": 23064,
+    "title": "'Sebastien was just too fast today' – Vettel loses out to Loeb in Race Of Champions final",
+    "source_url": "https://www.formula1.com/fr-FR/latest/article/sebastien-was-just-too-fast-today-vettel-loses-out-to-loeb-in-race-of.22pEpKQeEAQs8GnorPuSJg",
+    "summary": "Aston Martin’s Sebastian Vettel came away from the Race Of Champions with the runner-up trophy after being beaten by nine-time World Rally Champion Sebastien Loeb in a heavyweight final.\nVettel and his Team Germany team mate Mick Schumacher took on F1 Esports stars Jarno Opmeer and Lucas Blakeley in the preceding Nations Cup final.\nThis year's event kicked off with the Nations Cup on February 5, and there was a shock in store... Nations Cup Opmeer and Blakeley booked their place in the Nations Cup by making it to the final of the ROC's Esports tournament (the former winning out).\nCue a massive coup: Blakeley, Aston Martin's 2021 Esports racer, beat Aston Martin's F1 driver Vettel in a one-on-one race.\nI knew the final was a big stretch and I maybe pushed too hard, but I knew I had to go for it to be close to Seb.",
+    "category": "Sim Racing",
+    "published_date": "2022-02-07T11:41:22.179000+00:00",
+    "slug": "sebastien-was-just-too-fast-today-vettel-loses-out-to-loeb-in-race-of-champions-final-formula-1-2",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
+  },
+  {
     "id": 22964,
     "title": "Digital Door Lock System Market Size, Share & Forecast 2036",
     "source_url": "https://www.factmr.com/report/digital-door-lock-system-market",
@@ -252998,6 +253548,17 @@
     "slug": "jeff-bezos-slammed-by-85-groups-for-selling-facial-recognition-tech-to-the-feds-mashable",
     "extraction_method": "newspaper4k",
     "source_name": "mashable.com"
+  },
+  {
+    "id": 23062,
+    "title": "Pierre Gasly to compete at 2019 Race Of Champions in Mexico | Formula 1®",
+    "source_url": "https://www.formula1.com/es-ES/latest/article/gasly-to-join-vettel-at-race-of-champions.3LBozQTejKaiaY2ko0GOUM",
+    "summary": "Descarga la F1 App oficial Tu compañero definitivo para adentrarte en el mundo de la Formula 1",
+    "category": "Sim Racing",
+    "published_date": "2019-01-11T14:44:19.550000+00:00",
+    "slug": "pierre-gasly-to-compete-at-2019-race-of-champions-in-mexico-formula-1-formula-1",
+    "extraction_method": "newspaper4k",
+    "source_name": "formula1.com"
   },
   {
     "id": 20768,
